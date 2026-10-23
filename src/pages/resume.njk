@@ -50,7 +50,7 @@ eleventyNavigation:
 <main class="max-w-xxl relative mx-auto min-h-screen px-8 py-20">
 
   <!-- Header -->
-  <section class="resume-header flex items-center">
+  <section class="resume-header flex flex-wrap items-center gap-y-3">
     <img
       src="{{ site.defaultImage }}"
       alt="{{ site.author }}"
@@ -82,7 +82,7 @@ eleventyNavigation:
     <button
       type="button"
       onclick="window.print()"
-      class="no-print ml-auto inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
+      class="no-print sm:ml-auto inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
       aria-label="Download resume as PDF"
     >
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -112,9 +112,9 @@ eleventyNavigation:
     <div class="resume-list flex flex-col gap-6">
       {% if section.items and section.items.length %}
         {% for item in section.items %}
-        <div class="resume-item flex{% if item.printHide %} no-print{% endif %}{% if item.compact %} compact{% endif %}">
+        <div class="resume-item flex flex-col sm:flex-row{% if item.printHide %} no-print{% endif %}{% if item.compact %} compact{% endif %}">
           <!-- Date -->
-          <div class="mr-8 w-full max-w-[100px] text-slate-400 dark:text-slate-400">
+          <div class="mb-1 w-full text-slate-400 dark:text-slate-400 sm:mb-0 sm:mr-8 sm:max-w-[100px]">
             {{ item.date or '' }}
           </div>
 
