@@ -210,27 +210,31 @@ module.exports = function(eleventyConfig) {
     );
   });
 
-  // Get git last modified date for a file
-  eleventyConfig.addFilter("gitLastModified", (inputPath) => {
+  // Get git last modified date for a file. Uncommitted changes count as "now".
+  // dataFiles: optional extra src-relative paths (e.g. _data/resume.json) the page renders.
+  eleventyConfig.addFilter("gitLastModified", (inputPath, dataFiles) => {
     try {
       if (!inputPath) return null;
 
-      // Remove the leading ./ and src/ if present
-      let cleanPath = inputPath.replace(/^\.\//, '');
-      if (cleanPath.startsWith('src/')) {
-        cleanPath = cleanPath.substring(4);
+      const toFullPath = (p) => {
+        let cleanPath = p.replace(/^\.\//, '');
+        if (cleanPath.startsWith('src/')) {
+          cleanPath = cleanPath.substring(4);
+        }
+        return path.join(__dirname, 'src', cleanPath);
+      };
+
+      const paths = [inputPath, ...(dataFiles || [])].map(toFullPath);
+      let latest = null;
+
+      for (const filePath of paths) {
+        const dirty = execSync(`git status --porcelain -- "${filePath}"`, { encoding: 'utf-8' }).trim();
+        const committed = execSync(`git log -1 --format=%cI -- "${filePath}"`, { encoding: 'utf-8' }).trim();
+        const date = dirty ? new Date() : (committed ? new Date(committed) : null);
+        if (date && (!latest || date > latest)) latest = date;
       }
 
-      // Construct the full file path
-      const filePath = path.join(__dirname, 'src', cleanPath);
-
-      // Get the last commit date for this file
-      const gitCommand = `git log -1 --format=%cI -- "${filePath}"`;
-      const result = execSync(gitCommand, { encoding: 'utf-8' }).trim();
-
-      if (result) {
-        return new Date(result);
-      }
+      return latest;
     } catch (error) {
       console.error(`Error getting git date for ${inputPath}:`, error.message);
     }
