@@ -1,0 +1,142 @@
+---
+pagination:
+  data: cyberpath.profiles
+  size: 1
+  addAllPagesToCollections: true
+  alias: p
+permalink: "/cybersecurity-path/{{ p.slug }}/"
+eleventyComputed:
+  title: "{{ p.short | safe }} — Cybersecurity Career Path"
+  description: "{{ p.summary | safe }} Skills, certification ladder from Practitioner to Expert, hands-on practice and a portfolio project."
+---
+{%- from "cyberpath/macros.njk" import certList, badge, fwTags -%}
+{%- set cp = cyberpath -%}
+{%- set s = cp.settings -%}
+<link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
+
+<div class="cp cp--{{ s.theme or 'auto' }}">
+
+  <nav class="cp-crumbs" aria-label="Breadcrumb">
+    <a href="{{ s.basePath }}">Cybersecurity Career Path</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}#roles">Roles</a>
+  </nav>
+
+  <header class="cp-hero cp-hero--profile">
+    {{ badge(p, cp.origins) }} <span class="cp-badge cp-badge--cat">{{ cp.categoryNames[p.category] }}</span>
+    {{ fwTags(p, cp.frameworkKeys) }}
+    <h1>{{ p.name }}</h1>
+    <p class="cp-lead">{{ p.summary }}</p>
+    <p class="cp-alt"><strong>Also known as:</strong> {{ p.altTitles | join(" · ") }}</p>
+  </header>
+
+  <aside class="cp-callout">
+    <h2>Where this role stands across frameworks</h2>
+    <ul class="cp-coverage">
+      <li><strong>Dedicated role in:</strong> {{ p.coverage.full | join(", ") if p.coverage.full | length else "none of the national frameworks yet" }}</li>
+      {%- if p.coverage.partly | length %}<li><strong>Partly covered by:</strong> {{ p.coverage.partly | join(", ") }}</li>{% endif %}
+      {%- if p.coverage.missing | length %}<li><strong>Not covered by:</strong> {{ p.coverage.missing | join(", ") }}</li>{% endif %}
+      <li><strong>SFIA 9 skills</strong> (SFIA defines skills, not roles): {% if p.fw.sfia.level == "N" %}no matching skill yet{% else %}{{ p.fw.sfia.text }}{% endif %}</li>
+    </ul>
+    {%- if p.extension %}
+    <p><strong>Why it is on the path:</strong> {{ p.why }}</p>
+    <p><strong>Builds on these core roles:</strong>
+      {%- for b in p.baseProfiles %}
+        {%- for q in cp.profiles %}{% if q.slug == b %} <a href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a>{% endif %}{% endfor %}{% if not loop.last %},{% endif %}
+      {%- endfor %}
+    </p>
+    {%- endif %}
+  </aside>
+
+  <section class="cp-section">
+    <h2>Mission</h2>
+    <p>{{ p.mission }}</p>
+  </section>
+
+  <div class="cp-grid cp-grid--two">
+    <section class="cp-card">
+      <h2>Key skills</h2>
+      <ul class="cp-checklist">{% for x in p.skills %}<li>{{ x }}</li>{% endfor %}</ul>
+    </section>
+    <section class="cp-card">
+      <h2>What you deliver</h2>
+      <ul class="cp-checklist">{% for x in p.deliverables %}<li>{{ x }}</li>{% endfor %}</ul>
+    </section>
+  </div>
+
+  <section class="cp-card cp-xwalk" id="frameworks">
+    <h2>In each framework</h2>
+    <dl>
+      <dt>Where this role comes from</dt><dd><span class="cp-badge cp-origin cp-origin--{{ p.origin }}">{{ cp.origins[p.origin].label }}</span> {{ p.originDetail }}</dd>
+      {%- set lab = {"Y":"Covered","P":"Partly","N":"Missing"} %}
+      {%- for f in cp.frameworkKeys %}{% set c = p.fw[f.key] %}
+      <dt><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.label }}</a></dt>
+      <dd><span class="cp-cov cp-cov--{{ c.level }}">{{ lab[c.level] }}</span> {% if c.text %}{{ c.text }}{% else %}No dedicated {{ f.unit }}{% endif %}</dd>
+      {%- endfor %}
+    </dl>
+    <p class="cp-note">Indicative mapping by {{ s.mentorName }}, not an official equivalence. <a href="{{ s.basePath }}#global">Compare frameworks</a>.</p>
+  </section>
+
+  <section class="cp-section">
+    <h2>Certification ladder</h2>
+    <p class="cp-note">Select a certification to see every role that uses it. <a href="{{ s.basePath }}certifications/">All certifications</a>.</p>
+    <p>Choose one or two per stage — a certificate should confirm skills you already practise, not replace them.</p>
+    <ol class="cp-ladder cp-ladder--certs">
+      <li class="cp-ladder-step cp-stage--foundation">
+        <span class="cp-ladder-num">1</span>
+        <div>
+          <h3>{{ cp.stages[0].name }} <small>{{ cp.stages[0].experience }}</small></h3>
+          <p>Shared by every role: networking, Linux, cloud and a security baseline such as Security+ or ISC2 CC. <a href="{{ s.basePath }}#foundation">See the foundation stage</a>.</p>
+        </div>
+      </li>
+      {%- for st in cp.stages %}{% if not loop.first %}
+      <li class="cp-ladder-step cp-stage--{{ st.id }}">
+        <span class="cp-ladder-num">{{ loop.index }}</span>
+        <div>
+          <h3>{{ st.name }} <small>{{ st.experience }}</small></h3>
+          {{ certList(p.certs[st.id], cp.issuers, s.basePath) }}
+        </div>
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+  </section>
+
+  <div class="cp-grid cp-grid--two">
+    <section class="cp-card">
+      <h2>Hands-on practice</h2>
+      <ul class="cp-checklist">{% for x in p.practice %}<li>{{ x }}</li>{% endfor %}</ul>
+    </section>
+    <section class="cp-card cp-card--project">
+      <h2>Mentoring portfolio project</h2>
+      <p>{{ p.project }}</p>
+      <p class="cp-note">We scope and review this project together during the mentoring.</p>
+    </section>
+  </div>
+
+  <section class="cp-section">
+    <h2>Related roles</h2>
+    <div class="cp-grid cp-grid--roles">
+      {%- for r in p.related %}{% for q in cp.profiles %}{% if q.slug == r %}
+      <a class="cp-card cp-role" href="{{ s.basePath }}{{ q.slug }}/">
+        {{ badge(q, cp.origins) }}
+        <h3>{{ q.name }}</h3>
+        <p>{{ q.summary }}</p>
+      </a>
+      {%- endif %}{% endfor %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="cp-section cp-cta">
+    <h2>Want to become a {{ p.short }}?</h2>
+    <p>I'll help you build a realistic plan for this role, review your portfolio project and prepare you for interviews.</p>
+    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}#roles">Compare all roles</a></p>
+  </section>
+
+  <p class="cp-sources-mini">
+    {%- if p.extension %}
+    Origin: {{ cp.origins[p.origin].label }} — {{ p.originDetail }}.
+    {%- endif %}
+    Role description written for this path by {{ s.mentorName }} and checked against every framework listed under <a href="#frameworks">In each framework</a>.
+    {%- if not p.extension %} The EU ECSF parts are adapted from the <a href="https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework" rel="noopener">ENISA ECSF</a> role profile (© ENISA, CC BY 4.0).{% endif %}
+    The framework mapping is my own reading of the published frameworks, not an official equivalence.
+    Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.
+  </p>
+</div>

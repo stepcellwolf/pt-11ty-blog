@@ -1,0 +1,35 @@
+{#- Shared macros for the Cybersecurity Path pages -#}
+
+{% macro certList(certs, issuers, base) %}
+<ul class="cp-certs">
+  {%- for c in certs %}
+  <li>
+    {%- if c.slug %}
+    <a class="cp-cert-name" href="{{ base }}certifications/{{ c.slug }}/">{{ c.name }}</a>
+    {%- else %}
+    <span class="cp-cert-name">{{ c.name }}</span>{% if c.kind == "other" %} <span class="cp-cert-kind">(not a certification)</span>{% endif %}
+    {%- endif %}
+    {%- if c.issuer %}
+      {%- if issuers[c.issuer] %}
+      <a class="cp-issuer" href="{{ issuers[c.issuer] }}" rel="noopener" target="_blank">{{ c.issuer }}</a>
+      {%- else %}
+      <span class="cp-issuer">{{ c.issuer }}</span>
+      {%- endif %}
+    {%- endif %}
+    {%- if c.note %}<span class="cp-note">— {{ c.note }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{% endmacro %}
+
+{% macro badge(profile, origins) %}
+<span class="cp-badge cp-origin cp-origin--{{ profile.origin }}">{{ origins[profile.origin].label }}</span>
+{%- endmacro %}
+
+{% macro fwTags(profile, keys) %}
+<ul class="cp-fwtags" aria-label="Frameworks that include this role">
+  {%- for f in keys %}{% if f.key != "coalition" %}{% set c = profile.fw[f.key] %}{% if c.level != "N" %}
+  <li class="cp-fwtag cp-fwtag--{{ c.level }}" title="{{ f.label }}: {{ c.text }}">{{ f.short }}{% if c.level == "P" %}<span class="cp-fwtag-p"> (partly)</span>{% endif %}</li>
+  {%- endif %}{% endif %}{% endfor %}
+</ul>
+{% endmacro %}

@@ -1,0 +1,67 @@
+---
+pagination:
+  data: cyberpath.certifications
+  size: 1
+  addAllPagesToCollections: true
+  alias: c
+permalink: "/cybersecurity-path/certifications/{{ c.slug }}/"
+eleventyComputed:
+  title: "{{ (c.name if c.name | length > 52 else c.name + ' — roles it fits') | safe }}"
+  description: "Which cybersecurity roles {{ c.name | safe }} ({{ c.issuer | safe }}) supports, at which career stage, and the next certification to aim for in each role."
+---
+{%- from "cyberpath/macros.njk" import badge -%}
+{%- set cp = cyberpath -%}
+{%- set s = cp.settings -%}
+<link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
+
+<div class="cp cp--{{ s.theme or 'auto' }}">
+
+  <nav class="cp-crumbs" aria-label="Breadcrumb">
+    <a href="{{ s.basePath }}">Cybersecurity Career Path</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}certifications/">Certifications</a>
+  </nav>
+
+  <header class="cp-hero cp-hero--profile">
+    <span class="cp-badge cp-badge--cat">Certification</span>
+    <h1>{{ c.name }}</h1>
+    <p class="cp-lead">Issued by {% if c.issuerUrl %}<a href="{{ c.issuerUrl }}" rel="noopener">{{ c.issuer }}</a>{% else %}{{ c.issuer }}{% endif %}.
+      {%- if c.count %} On this path it supports <strong>{{ c.count }} role{{ "s" if c.count != 1 }}</strong>{% if c.foundation | length %} and is part of the shared foundation{% endif %}.
+      {%- else %} On this path it is part of the <strong>shared foundation</strong> for every role.{% endif %}</p>
+  </header>
+
+  <p><a href="{{ s.basePath }}certifications/#add={{ c.slug }}">Hold other certifications too? Tick them all and see which roles fit you best →</a></p>
+
+  {%- if c.foundation | length %}
+  <aside class="cp-callout">
+    <h2>Foundation for every role</h2>
+    <p>This certification is in the foundation stage ({{ c.foundation | join(", ") }}) that every role on this path shares. If you hold it, you have covered part of stage 1 — <a href="{{ s.basePath }}#foundation">see the foundation stage</a>, then <a href="{{ s.basePath }}#roles">pick a target role</a>.</p>
+  </aside>
+  {%- endif %}
+
+  {%- if c.count %}
+  <section class="cp-section" aria-labelledby="cp-cert-roles">
+    <h2 id="cp-cert-roles">Roles where it fits</h2>
+    <p>Each role lists this certification at one stage of its ladder. If you already hold it, the role's next stage shows what to aim for.</p>
+    <ul class="cp-certroles">
+      {%- for r in c.roles %}
+      <li class="cp-card">
+        <p class="cp-certrole-head">{{ badge(r, cp.origins) }} <span class="cp-badge cp-badge--cat">{{ cp.categoryNames[r.category] }}</span></p>
+        <h3><a href="{{ s.basePath }}{{ r.slug }}/">{{ r.name }}</a></h3>
+        <p><strong>Stage:</strong> {{ r.stageName }}</p>
+        <p><strong>Next step:</strong>
+          {%- if r.next %} {{ r.next.stageName }} —
+            {%- for n in r.next.certs %} {% if n.slug %}<a href="{{ s.basePath }}certifications/{{ n.slug }}/">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %}{% if not loop.last %},{% endif %}{% endfor %}
+          {%- else %} top of this role's ladder — see the <a href="{{ s.basePath }}{{ r.slug }}/">role page</a> for practice and portfolio ideas.{% endif %}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  <section class="cp-section cp-cta">
+    <h2>Already hold {{ c.name }}?</h2>
+    <p>I'll help you turn it into a role: choose the right target, close the skill gaps and prepare for interviews.</p>
+    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/#add={{ c.slug }}">Match all my certifications</a></p>
+  </section>
+
+  <p class="cp-sources-mini">Certifications are a curated selection, not an endorsement. Check the issuer's site for current exam details, prerequisites and prices. Last reviewed: {{ s.lastReviewed }}.</p>
+</div>

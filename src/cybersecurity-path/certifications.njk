@@ -1,0 +1,55 @@
+---
+title: "Certifications — find your cybersecurity role"
+description: "Already certified? Look up your certification and see which cybersecurity roles it supports, at which career stage, and what to aim for next."
+permalink: "/cybersecurity-path/certifications/"
+---
+{%- set cp = cyberpath -%}
+{%- set s = cp.settings -%}
+<link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
+
+<div class="cp cp--{{ s.theme or 'auto' }}">
+
+  <nav class="cp-crumbs" aria-label="Breadcrumb">
+    <a href="{{ s.basePath }}">Cybersecurity Career Path</a> <span aria-hidden="true">/</span> <span>Certifications</span>
+  </nav>
+
+  <header class="cp-hero cp-hero--profile">
+    <h1>Find your role by certification</h1>
+    <p class="cp-lead">Already certified? Tick the certifications you hold and see which roles they fit best, at which stage you are, and what to aim for next. {{ cp.certifications | length }} certifications from {{ cp.certIssuers | length }} issuers — every one has its own page, linked to its roles.</p>
+  </header>
+
+  <section class="cp-card cp-matcher" id="match" aria-labelledby="cp-match-h" hidden>
+    <h2 id="cp-match-h">Your matching roles</h2>
+    <p class="cp-matcher-status" aria-live="polite"></p>
+    <ol class="cp-matches"></ol>
+    <p class="cp-matcher-actions">
+      <button type="button" class="cp-btn cp-btn--ghost cp-more" hidden></button>
+      <button type="button" class="cp-btn cp-btn--ghost cp-clear" hidden>Clear my certifications</button>
+    </p>
+    <p class="cp-note">Your ticks stay in this browser and in the page address, so you can bookmark or share the result. Nothing is sent anywhere.</p>
+  </section>
+
+  <div class="cp-certsearch" hidden>
+    <label for="cp-cert-q">Search certifications</label>
+    <input id="cp-cert-q" type="search" autocomplete="off" placeholder="e.g. CISSP, Security+, ISO 27001, GIAC">
+    <p class="cp-filter-status" aria-live="polite"></p>
+  </div>
+
+  {%- for g in cp.certIssuers %}
+  <section class="cp-section cp-issuer-group" aria-labelledby="cp-iss-{{ loop.index }}">
+    <h2 id="cp-iss-{{ loop.index }}">{{ g.name }} <a class="cp-issuer" href="{{ g.url }}" rel="noopener">issuer site</a></h2>
+    <ul class="cp-certindex">
+      {%- for c in g.certs %}
+      <li data-search="{{ (c.name + ' ' + c.issuer) | lower }}" data-slug="{{ c.slug }}">
+        <a href="{{ s.basePath }}certifications/{{ c.slug }}/">{{ c.name }}</a>
+        <span class="cp-count">{% if c.count %}{{ c.count }} role{{ "s" if c.count != 1 }}{% endif %}{% if c.foundation | length %}{% if c.count %} · {% endif %}foundation{% endif %}</span>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+
+  <p class="cp-sources-mini">Only certifications are listed here. Role pages also mention a few things that are not certifications (degrees, security clearances, training) — those have no page of their own. Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.</p>
+</div>
+<script type="application/json" id="cp-matcher-data">{{ cp.matcherJson | safe }}</script>
+<script>{% include "cyberpath/certs.js" %}</script>
