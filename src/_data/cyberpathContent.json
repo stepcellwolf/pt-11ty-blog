@@ -171,7 +171,7 @@
   ],
   "mentoringSteps": [
     {
-      "title": "Intake call",
+      "title": "First conversation",
       "text": "We talk about your background, motivation and constraints (time, budget, location). No prior security experience required."
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "title": "90-day foundation sprint",
-      "text": "A concrete plan with weekly goals, labs and one foundation certification. We review progress every two weeks."
+      "text": "A concrete plan with weekly goals, labs and one foundation certification. We agree how often to check in on progress."
     },
     {
       "title": "Portfolio project",

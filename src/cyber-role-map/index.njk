@@ -25,7 +25,6 @@ eleventyNavigation:
       {%- endfor %}
       <div><strong>{{ cp.frameworkCount }}</strong><span>frameworks compared</span></div>
       <div><strong>{{ cp.stages | length }}</strong><span>career stages</span></div>
-      <div><strong>1</strong><span>mentor at your side</span></div>
     </div>
     <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="#roles">Explore the roles</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/">Find roles by certification</a></p>
   </header>
@@ -37,6 +36,7 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-how">
     <h2 id="cp-how">How the mentoring works</h2>
+    <p>I mentor as my time allows. When we work together, this is the route we usually follow.</p>
     <ol class="cp-steps">
       {%- for step in cp.mentoringSteps %}
       <li><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>
