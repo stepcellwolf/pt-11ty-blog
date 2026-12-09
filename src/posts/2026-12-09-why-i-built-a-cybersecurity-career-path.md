@@ -1,5 +1,5 @@
 ---
-title: "You want to switch to cybersecurity. But which role?"
+title: "You want to switch to cybersecurity. But which role? Which certificates?"
 date: 2026-12-09
 description: "Find your cybersecurity role and the certificates that get you there, including 11 new roles I added for new EU regulation and emerging technology."
 tags: [cybersecurity, mentoring, career]
