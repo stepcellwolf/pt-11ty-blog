@@ -605,3 +605,11 @@ img {
     transition: all 0.2s ease;
   }
 }
+
+/* Desktop navigation takes over at 80rem (Tailwind xl). The unlayered
+   `button { display: inline-flex }` rule above beats the `xl:hidden` utility. */
+@media (min-width: 80rem) {
+  button[data-mobile-menu-button] {
+    display: none;
+  }
+}
