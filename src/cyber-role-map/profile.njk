@@ -4,9 +4,9 @@ pagination:
   size: 1
   addAllPagesToCollections: true
   alias: p
-permalink: "/cybersecurity-path/{{ p.slug }}/"
+permalink: "/cyber-role-map/{{ p.slug }}/"
 eleventyComputed:
-  title: "{{ p.short | safe }} — Cybersecurity Career Path"
+  title: "{{ p.short | safe }} — The Cyber Role Map"
   description: "{{ p.summary | safe }} Skills, certification ladder from Practitioner to Expert, hands-on practice and a portfolio project."
 ---
 {%- from "cyberpath/macros.njk" import certList, badge, fwTags -%}
@@ -17,7 +17,7 @@ eleventyComputed:
 <div class="cp cp--{{ s.theme or 'auto' }}">
 
   <nav class="cp-crumbs" aria-label="Breadcrumb">
-    <a href="{{ s.basePath }}">Cybersecurity Career Path</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}#roles">Roles</a>
+    <a href="{{ s.basePath }}">The Cyber Role Map</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}#roles">Roles</a>
   </nav>
 
   <header class="cp-hero cp-hero--profile">
@@ -37,7 +37,7 @@ eleventyComputed:
       <li><strong>SFIA 9 skills</strong> (SFIA defines skills, not roles): {% if p.fw.sfia.level == "N" %}no matching skill yet{% else %}{{ p.fw.sfia.text }}{% endif %}</li>
     </ul>
     {%- if p.extension %}
-    <p><strong>Why it is on the path:</strong> {{ p.why }}</p>
+    <p><strong>Why it is on the map:</strong> {{ p.why }}</p>
     <p><strong>Builds on these core roles:</strong>
       {%- for b in p.baseProfiles %}
         {%- for q in cp.profiles %}{% if q.slug == b %} <a href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a>{% endif %}{% endfor %}{% if not loop.last %},{% endif %}
@@ -134,7 +134,7 @@ eleventyComputed:
     {%- if p.extension %}
     Origin: {{ cp.origins[p.origin].label }} — {{ p.originDetail }}.
     {%- endif %}
-    Role description written for this path by {{ s.mentorName }} and checked against every framework listed under <a href="#frameworks">In each framework</a>.
+    Role description written for this map by {{ s.mentorName }} and checked against every framework listed under <a href="#frameworks">In each framework</a>.
     {%- if not p.extension %} The EU ECSF parts are adapted from the <a href="https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework" rel="noopener">ENISA ECSF</a> role profile (© ENISA, CC BY 4.0).{% endif %}
     The framework mapping is my own reading of the published frameworks, not an official equivalence.
     Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.

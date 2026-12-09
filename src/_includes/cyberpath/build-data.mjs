@@ -1,4 +1,4 @@
-// Validation and derived values for the Cybersecurity Path data.
+// Validation and derived values for the Cyber Role Map data.
 // Used by src/_data/cyberpath.js at build time and by tests/check-data.mjs.
 
 const LEVELS = ["Y", "P", "N"];
@@ -107,7 +107,7 @@ export function build(data) {
   if (data.profiles.filter((p) => p.origin === "ecsf").length !== 12) err(`there must be exactly 12 ECSF profiles`);
 
   if (errors.length) {
-    throw new Error(`Cybersecurity Path data has ${errors.length} problem(s):\n - ` + errors.join("\n - "));
+    throw new Error(`Cyber Role Map data has ${errors.length} problem(s):\n - ` + errors.join("\n - "));
   }
 
   // ---- Derived values (never edit these by hand) ----

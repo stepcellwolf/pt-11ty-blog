@@ -1,6 +1,6 @@
 {
   "settings": {
-    "basePath": "/cybersecurity-path/",
+    "basePath": "/cyber-role-map/",
     "mentorName": "Predrag Tasevski",
     "tagline": "Cybersecurity is everyone's responsibility",
     "contactUrl": "mailto:pece@predragtasevski.com",
@@ -58,7 +58,7 @@
       "name": "Practitioner",
       "experience": "1–3 years",
       "roadmapLevel": "Intermediate",
-      "goal": "Pick one target role from this path, get hands-on in that domain and land the first security job. Certifications prove skills you are already practising."
+      "goal": "Pick one target role from this map, get hands-on in that domain and land the first security job. Certifications prove skills you are already practising."
     },
     {
       "id": "professional",
@@ -176,7 +176,7 @@
     },
     {
       "title": "Choose your target role",
-      "text": "We match your strengths to one of the roles on this path. Each role is checked against the workforce frameworks employers use in the EU, the US, the UK, Canada, Australia and Singapore — so you aim at a real job, not a random list of certificates."
+      "text": "We match your strengths to one of the roles on this map. Each role is checked against the workforce frameworks employers use in the EU, the US, the UK, Canada, Australia and Singapore — so you aim at a real job, not a random list of certificates."
     },
     {
       "title": "90-day foundation sprint",

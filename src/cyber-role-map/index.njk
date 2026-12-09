@@ -1,7 +1,7 @@
 ---
-title: "Cybersecurity Career Path — from zero to expert"
-description: "A mentoring path into cybersecurity that combines the workforce frameworks of the EU, US, UK, Canada, Australia and Singapore with SFIA and a current certification roadmap, plus regulation-driven and emerging roles."
-permalink: "/cybersecurity-path/"
+title: "The Cyber Role Map — a cybersecurity career path"
+description: "A cybersecurity career path: find your role and the certifications that lead to it, mapped across EU and international frameworks."
+permalink: "/cyber-role-map/"
 eleventyNavigation:
   key: Mentoring
   order: 5.5
@@ -15,7 +15,8 @@ eleventyNavigation:
 
   <header class="cp-hero">
     <p class="cp-eyebrow">Mentoring programme</p>
-    <h1>Cybersecurity Career Path</h1>
+    <h1>The Cyber Role Map</h1>
+    <p class="cp-lead"><strong>Find your role, then the certificates that get you there.</strong></p>
     <p class="cp-lead">A practical route from zero to cybersecurity expert. It combines the <strong>cybersecurity workforce frameworks used worldwide</strong> — EU ECSF, US NICE and DoD DCWF, UK Cyber Security Council, Canada, Australia, Singapore and SFIA — with an <strong>up-to-date certification roadmap</strong>, and adds the roles needed in 2027 — driven by NIS2, the AI Act, the CRA, DORA, eIDAS 2 and the new horizontal EU rulebook.</p>
     <p class="cp-tagline">“{{ s.tagline }}”</p>
     <div class="cp-stats">
@@ -30,7 +31,7 @@ eleventyNavigation:
   </header>
 
   <section class="cp-section" aria-labelledby="cp-why">
-    <h2 id="cp-why">Why this path</h2>
+    <h2 id="cp-why">Why this map</h2>
     <p>Most people starting in cybersecurity ask the wrong first question: <em>“Which certificate should I get?”</em> The better question is <em>“Which job do I want?”</em> Workforce frameworks answer the second question: the EU, the US, the UK, Canada, Australia and Singapore each define the roles employers hire for. The certification roadmap answers the first. But no single framework covers every role, they use different names for the same job, and the certification chart is a community project that predates many of the newest AI, OT and governance certificates. This page puts all of them side by side, updates them and fills the gaps — especially in governance, where a wave of horizontal EU legislation is creating roles that did not exist three years ago.</p>
   </section>
 
@@ -45,7 +46,7 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-reality">
     <h2 id="cp-reality">Reality check from the community</h2>
-    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this path responds.</p>
+    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds.</p>
     <div class="cp-grid">
       {%- for r in cp.realityCheck %}
       <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
@@ -87,7 +88,7 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-2027">
     <h2 id="cp-2027">What changes in 2027</h2>
-    <p>These are the developments that shape which skills employers will pay for. They are why the path does not stop at any single framework: it includes every role that at least one framework defines, plus {{ cp.origins.regulation.count }} roles driven by new EU regulation and {{ cp.origins.emerging.count }} emerging roles that no framework defines as a dedicated role yet.</p>
+    <p>These are the developments that shape which skills employers will pay for. They are why the map does not stop at any single framework: it includes every role that at least one framework defines, plus {{ cp.origins.regulation.count }} roles driven by new EU regulation and {{ cp.origins.emerging.count }} emerging roles that no framework defines as a dedicated role yet.</p>
     <div class="cp-grid">
       {%- for t in cp.trends2027 %}
       <div class="cp-card cp-card--trend"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>
@@ -118,7 +119,7 @@ eleventyNavigation:
 
   <section class="cp-section" id="global" aria-labelledby="cp-global">
     <h2 id="cp-global">Global view: how the skills frameworks compare</h2>
-    <p>No single framework is the reference. Governments around the world publish their own cybersecurity workforce frameworks, and many now coordinate through an international coalition. This path treats them as equals: every role is checked against all of them, and a role is included when any framework, a new EU law or clear hiring demand calls for it.</p>
+    <p>No single framework is the reference. Governments around the world publish their own cybersecurity workforce frameworks, and many now coordinate through an international coalition. This map treats them as equals: every role is checked against all of them, and a role is included when any framework, a new EU law or clear hiring demand calls for it.</p>
     <div class="cp-grid cp-grid--fw">
       {%- for fw in cp.frameworks %}
       <div class="cp-card cp-fw">
@@ -132,7 +133,7 @@ eleventyNavigation:
     </div>
 
     <h3 class="cp-subhead">Every role against every framework</h3>
-    <p>All {{ cp.profiles | length }} roles on this path, checked against each framework above. Where at least one framework defines a role, the role is established. Where none does, the role is new. Open a role page to see the exact work role, specialism or skill each framework uses.</p>
+    <p>All {{ cp.profiles | length }} roles on this map, checked against each framework above. Where at least one framework defines a role, the role is established. Where none does, the role is new. Open a role page to see the exact work role, specialism or skill each framework uses.</p>
     <div class="cp-table-wrap">
       <table class="cp-table cp-table--cov cp-table--matrix">
         <thead><tr><th scope="col">Role</th><th scope="col">Origin</th>{% for f in cp.frameworkKeys %}<th scope="col"><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.short }}</a></th>{% endfor %}</tr></thead>

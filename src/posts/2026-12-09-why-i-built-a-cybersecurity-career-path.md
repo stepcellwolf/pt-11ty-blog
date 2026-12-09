@@ -1,74 +1,55 @@
 ---
-title: "Why I built a cybersecurity career path for my mentees"
+title: "I got tired of sending the same links, so I built Cyber Role Map"
 date: 2026-12-09
-description: "The people I mentor kept asking me which role fits them and which certificate to get. I put my answers in one place, mapped across EU and international frameworks."
+description: "The Cyber Role Map is my cybersecurity career path for mentees: find your role, then the certificates that get you there."
 tags: [cybersecurity, mentoring, career]
 draft: false
 ---
 
-"Which certificate should I get?"
+I kept sending the same links.
 
-I've heard that question from almost everyone I've mentored. I understand why. A certificate feels concrete. You can buy a book, book an exam and put a date in the calendar.
+Someone I mentor would ask which certificate to get, and off went ENISA's framework, a certification roadmap, and a third list for the role the first two skipped. Then they had to stitch it all together on their own.
 
-But I usually answer with another question. What job do you want to do?
+The links were good. They just didn't talk to each other. One calls a role one thing, the next calls it something else, and a certification chart won't tell you which job it leads to.
 
-That's often where the conversation goes quiet. Not because my mentees lack interest or talent. It's because "cybersecurity" is not one job. Someone who writes risk assessments and someone who breaks into web applications both work in security, and their days look nothing alike.
+So I did the stitching. I call it [The Cyber Role Map](/cyber-role-map/): 32 roles, 8 frameworks and 120 certifications in one place.
 
-## I kept sending the same links
+## Start with the job
 
-Every time I mentored someone, I put together the same kind of package. Here is a framework that describes the roles. Here is a certification roadmap. Here is another list, because the first one doesn't cover the role you're curious about.
+When someone asks me about certificates, I ask them back: what do you want to do all day?
 
-The resources are good. The trouble is that they don't talk to each other. One framework calls a role one thing and the next calls it something else. The certification charts tell you what exists, but not which job it leads to. A mentee had to connect all of that alone, at the exact moment they knew the least.
+Writing risk assessments and breaking into web applications are both security work. They have very little else in common.
 
-So I connected it for them. The result is the [Cybersecurity Career Path](/cybersecurity-path/).
+Pick a role and you'll see its certification ladder, from your first step to expert. Already certified? [Tick what you hold](/cyber-role-map/certifications/) and see which roles fit. Your choices stay in your browser.
 
-## Why not only the EU roles
+A certificate can get you past the first filter. It won't do the job for you, so every role also comes with hands-on practice and a portfolio project.
 
-I live and work with European regulation, so the obvious starting point was the [European Cybersecurity Skills Framework](https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework) (ECSF) from ENISA. Its 12 role profiles are a solid base.
+## Not only Europe
 
-It isn't enough on its own. My mentees don't all stay in one country, and neither do employers. So I put the ECSF next to the frameworks from the [US](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) (NICE and the DoD's DCWF), the UK, Canada, Australia and Singapore, plus SFIA. I treat them as equals.
+I started with ENISA's [European Cybersecurity Skills Framework](https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework). Its 12 roles are a solid base. But careers cross borders, so it now sits next to frameworks from the [US](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center), the UK, Canada, Australia and Singapore, plus SFIA. None of them is the boss of the others.
 
-In total there are 32 roles. Each one says where it comes from, so you can tell an established profile from an emerging one.
+## The jobs still being written
 
-## The roles that are still taking shape
+New laws and new technology move faster than frameworks do.
 
-Frameworks take time to update. New laws and new technology don't wait for them. If I only showed mentees the established roles, I would be preparing them for yesterday's job adverts.
+Some roles exist because of regulation. The Cyber Resilience Act needs people who understand [product conformity](/cyber-role-map/product-conformity/). DORA pushes [operational resilience](/cyber-role-map/operational-resilience/). [Health and medical devices](/cyber-role-map/health-medtech/) and [transport](/cyber-role-map/transport-mobility/) have rules of their own. And someone has to make sense of many of them at once, which is the [integrated compliance officer](/cyber-role-map/integrated-compliance/).
 
-Five roles on the path come from regulation. The frameworks cover them only partly, or not at all:
+Others are just emerging, with no framework or law to define them yet: [AI security](/cyber-role-map/ai-security/), [post-quantum migration](/cyber-role-map/pqc-migration/), [detection engineering](/cyber-role-map/detection-engineer/), [GRC engineering](/cyber-role-map/grc-engineer/), [hybrid threat analysis](/cyber-role-map/hybrid-threats/) and [digital sovereignty](/cyber-role-map/sovereign-cloud/).
 
-- [EU Digital Regulation and Integrated Compliance Officer](/cybersecurity-path/integrated-compliance/), for organisations that face NIS2, DORA, GDPR, the AI Act and more at the same time
-- [Operational Resilience and Crisis Manager](/cybersecurity-path/operational-resilience/), driven by DORA and the CER Directive
-- [Product Cybersecurity Conformity Specialist](/cybersecurity-path/product-conformity/), driven by the Cyber Resilience Act, which applies in full from December 2027
-- [Transport and Mobility Cybersecurity Specialist](/cybersecurity-path/transport-mobility/), for aviation, vehicles and the wider transport sector
-- [Health and Medical Device Cybersecurity Specialist](/cybersecurity-path/health-medtech/), where clinical and security knowledge meet
+Their names may still change. If you're new, look anyway. In a young role, fewer people have a long head start on you.
 
-Six more are emerging roles. No framework or law defines them yet, but the technology and the demand are already here:
+## Why I care
 
-- [AI Security Engineer](/cybersecurity-path/ai-security/)
-- [Post-Quantum Cryptography Migration Specialist](/cybersecurity-path/pqc-migration/)
-- [Hybrid Threat and FIMI Analyst](/cybersecurity-path/hybrid-threats/), where FIMI means foreign information manipulation and interference
-- [Cloud Security and Digital Sovereignty Specialist](/cybersecurity-path/sovereign-cloud/)
-- [Detection Engineer](/cybersecurity-path/detection-engineer/)
-- [GRC Engineer](/cybersecurity-path/grc-engineer/), who automates compliance work instead of maintaining spreadsheets
+The world is short of cybersecurity people. ISC2 put the [global gap at 4.8 million](https://www.isc2.org/insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study) in 2024, and the European Commission [cites 299,000 for the EU](https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy).
 
-Treat the emerging ones with some care. Their names and scope can still change. But if you are starting now, they are worth a look. You may not have to compete with people who've done the job for ten years, because hardly anyone has.
+A web page won't close that. But I've spent more than 15 years in cybersecurity and data protection, and I mentor people coming into it. I can help the next person take a first step without twenty open tabs.
 
-## From role to certificate and back
+## Come and look
 
-Each role has a certification ladder, from your first step to expert level. It works the other way too. If you already hold certificates, you can [tick them and see which roles they fit](/cybersecurity-path/certifications/) and what to aim for next. Your choices stay in your browser.
+[Explore The Cyber Role Map](/cyber-role-map/). If you're stuck between two roles, or you don't see yourself in any of them yet, [write to me](mailto:pece@predragtasevski.com). That's the part a website can't do.
 
-I want to be honest about certificates. They can help you get past the first filter. They don't prove you can do the work. That's why every role also has hands-on practice and a portfolio project. Build something you can show and explain.
+As I always say, cybersecurity is everyone's responsibility. Helping someone into it is part of mine.
 
-## The gap is bigger than my mentoring
+---
 
-I started this for the people I mentor, but the problem is much wider. In its 2024 study, ISC2 estimated a [global shortfall of 4.8 million](https://www.isc2.org/insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study) cybersecurity professionals. For the EU, the European Commission's [Cybersecurity Skills Academy](https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy) cites a gap of 299,000 in the same year.
-
-These are estimates, and a web page won't close them. But I meet people who want to join this field and don't know where to start. I've spent more than 15 years in cybersecurity and data protection, and I mentor people coming into it. I think I can help with that part.
-
-## What it is, and what it isn't
-
-The mapping between frameworks is my own work. It is not an official equivalence. The ECSF profiles are © ENISA, used under CC BY 4.0, and I've summarised and adapted them. The certification levels are inspired by [Paul Jerimy's Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/). The other frameworks belong to their publishers, and each one is linked from the path. Thank you to everyone who published this work openly.
-
-I'll get things wrong, and frameworks and certificates change. If you spot a mistake, please tell me.
-
-And if you're stuck between two roles, or you don't recognise yourself in any of them yet, [write to me](mailto:pece@predragtasevski.com). That conversation is the part a website can't do. As I always say, cybersecurity is everyone's responsibility, and helping the next person into it is part of mine.
+*The mapping between frameworks is my own, not an official equivalence, so tell me if you spot a mistake. The ECSF profiles are © ENISA, used under CC BY 4.0, summarised and adapted. Certification levels are inspired by [Paul Jerimy's Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/). Thank you to everyone who publishes this work openly.*

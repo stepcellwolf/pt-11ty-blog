@@ -4,7 +4,7 @@ pagination:
   size: 1
   addAllPagesToCollections: true
   alias: c
-permalink: "/cybersecurity-path/certifications/{{ c.slug }}/"
+permalink: "/cyber-role-map/certifications/{{ c.slug }}/"
 eleventyComputed:
   title: "{{ (c.name if c.name | length > 52 else c.name + ' — roles it fits') | safe }}"
   description: "Which cybersecurity roles {{ c.name | safe }} ({{ c.issuer | safe }}) supports, at which career stage, and the next certification to aim for in each role."
@@ -17,15 +17,15 @@ eleventyComputed:
 <div class="cp cp--{{ s.theme or 'auto' }}">
 
   <nav class="cp-crumbs" aria-label="Breadcrumb">
-    <a href="{{ s.basePath }}">Cybersecurity Career Path</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}certifications/">Certifications</a>
+    <a href="{{ s.basePath }}">The Cyber Role Map</a> <span aria-hidden="true">/</span> <a href="{{ s.basePath }}certifications/">Certifications</a>
   </nav>
 
   <header class="cp-hero cp-hero--profile">
     <span class="cp-badge cp-badge--cat">Certification</span>
     <h1>{{ c.name }}</h1>
     <p class="cp-lead">Issued by {% if c.issuerUrl %}<a href="{{ c.issuerUrl }}" rel="noopener">{{ c.issuer }}</a>{% else %}{{ c.issuer }}{% endif %}.
-      {%- if c.count %} On this path it supports <strong>{{ c.count }} role{{ "s" if c.count != 1 }}</strong>{% if c.foundation | length %} and is part of the shared foundation{% endif %}.
-      {%- else %} On this path it is part of the <strong>shared foundation</strong> for every role.{% endif %}</p>
+      {%- if c.count %} On this map it supports <strong>{{ c.count }} role{{ "s" if c.count != 1 }}</strong>{% if c.foundation | length %} and is part of the shared foundation{% endif %}.
+      {%- else %} On this map it is part of the <strong>shared foundation</strong> for every role.{% endif %}</p>
   </header>
 
   <p><a href="{{ s.basePath }}certifications/#add={{ c.slug }}">Hold other certifications too? Tick them all and see which roles fit you best →</a></p>
@@ -33,7 +33,7 @@ eleventyComputed:
   {%- if c.foundation | length %}
   <aside class="cp-callout">
     <h2>Foundation for every role</h2>
-    <p>This certification is in the foundation stage ({{ c.foundation | join(", ") }}) that every role on this path shares. If you hold it, you have covered part of stage 1 — <a href="{{ s.basePath }}#foundation">see the foundation stage</a>, then <a href="{{ s.basePath }}#roles">pick a target role</a>.</p>
+    <p>This certification is in the foundation stage ({{ c.foundation | join(", ") }}) that every role on this map shares. If you hold it, you have covered part of stage 1 — <a href="{{ s.basePath }}#foundation">see the foundation stage</a>, then <a href="{{ s.basePath }}#roles">pick a target role</a>.</p>
   </aside>
   {%- endif %}
 

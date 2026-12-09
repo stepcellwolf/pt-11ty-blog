@@ -17,6 +17,10 @@ eleventyNavigation:
         <div class="mx-auto max-w-5xl">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <div class="text-center lg:text-left">
+                    <a href="{{ cyberpath.settings.basePath }}" class="mb-6 inline-flex min-h-[44px] items-center gap-2 rounded-full border border-primary-200 bg-white px-4 py-2 text-sm font-semibold text-primary-700 hover:border-primary-500 dark:border-gray-700 dark:bg-gray-800 dark:text-primary-300">
+                        <span class="rounded-full bg-primary-600 px-2 py-0.5 text-xs text-white">New</span>
+                        The Cyber Role Map: find your role <span aria-hidden="true">→</span>
+                    </a>
                     <h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-100 sm:text-6xl animate-fade-in-up">
                         Hi, I'm <span class="gradient-text">Predrag Tasevski - Pece</span>
                     </h1>
@@ -42,6 +46,29 @@ eleventyNavigation:
     
     <div class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]" aria-hidden="true">
         <div class="relative left-[calc(50%+3rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-primary-400 to-primary-600 opacity-20 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]"></div>
+    </div>
+</section>
+
+<!-- Cyber Role Map CTA -->
+<section class="py-10 sm:py-14 bg-white dark:bg-gray-900" aria-labelledby="cyber-role-map-cta">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-5xl rounded-3xl border border-primary-200 bg-primary-50 px-6 py-10 text-center dark:border-gray-700 dark:bg-gray-800 sm:px-12 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:text-left">
+            <div>
+                <p class="text-sm font-semibold uppercase tracking-wider text-primary-700 dark:text-primary-300">Starting or switching into cybersecurity?</p>
+                <h2 id="cyber-role-map-cta" class="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100">The Cyber Role Map</h2>
+                <p class="mt-3 text-lg text-gray-700 dark:text-gray-300">
+                    Find your role, then the certificates that get you there. {{ cyberpath.profiles | length }} roles, {{ cyberpath.frameworkCount }} frameworks and {{ cyberpath.certifications | length }} certifications in one place.
+                </p>
+            </div>
+            <div class="mt-8 flex flex-col items-center gap-3 lg:mt-0 lg:shrink-0">
+                <a href="{{ cyberpath.settings.basePath }}" class="btn btn-primary">
+                    Find your role <span aria-hidden="true">→</span>
+                </a>
+                <a href="{{ cyberpath.settings.basePath }}certifications/" class="text-sm font-semibold underline text-primary-700 dark:text-primary-300">
+                    Already certified? Start here
+                </a>
+            </div>
+        </div>
     </div>
 </section>
 

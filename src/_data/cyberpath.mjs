@@ -1,4 +1,4 @@
-// Builds the `cyberpath` data object used by the Cybersecurity Path pages.
+// Builds the `cyberpath` data object used by the Cyber Role Map pages.
 //
 // You edit content in cyberpathContent.json. build() in _includes/cyberpath/build-data.mjs:
 //   1. validates it and stops the build with a clear list of problems if anything is wrong;
