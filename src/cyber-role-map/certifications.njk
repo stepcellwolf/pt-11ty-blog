@@ -49,6 +49,12 @@ permalink: "/cyber-role-map/certifications/"
   </section>
   {%- endfor %}
 
+  <section class="cp-section cp-cta" aria-labelledby="cp-missing-h">
+    <h2 id="cp-missing-h">Have I missed a certification?</h2>
+    <p>Write to me and I will add it to the map and link it to the roles it supports.</p>
+    <p><a class="cp-btn" href="{{ s.contactUrl }}?subject=Missing%20certification%20for%20the%20Cyber%20Role%20Map&amp;body=Certification%3A%0AIssuer%3A%0ALink%3A%0ARoles%20it%20supports%20(if%20you%20know)%3A">Suggest a certification</a></p>
+  </section>
+
   <p class="cp-sources-mini">Only certifications are listed here. Role pages also mention a few things that are not certifications (degrees, security clearances, training) — those have no page of their own. Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.</p>
 </div>
 <script type="application/json" id="cp-matcher-data">{{ cp.matcherJson | safe }}</script>

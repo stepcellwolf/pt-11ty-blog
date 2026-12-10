@@ -176,7 +176,7 @@
     },
     {
       "title": "Choose your target role",
-      "text": "We match your strengths to one of the roles on this map. Each role is checked against the workforce frameworks employers use in the EU, the US, the UK, Canada, Australia and Singapore — so you aim at a real job, not a random list of certificates."
+      "text": "We match your strengths to one of the roles on the Cyber Role Map. Each role is checked against the workforce frameworks employers use in the EU, the US, the UK, Canada, Australia and Singapore, so you aim at a real job, not a random list of certificates."
     },
     {
       "title": "90-day foundation sprint",
@@ -184,7 +184,7 @@
     },
     {
       "title": "Portfolio project",
-      "text": "You build the profile's portfolio project — evidence that you can do the job, which matters more to hiring managers than any badge."
+      "text": "You build the role's portfolio project: evidence that you can do the job, which matters more to hiring managers than any badge."
     },
     {
       "title": "First role and beyond",
@@ -1467,6 +1467,10 @@
       ],
       "certs": {
         "practitioner": [
+          {
+            "name": "EC-Council Certified Ethical Hacker (CEH AI)",
+            "issuer": "EC-Council"
+          },
           {
             "name": "eLearnSecurity Junior Penetration Tester (eJPT)",
             "issuer": "INE"
@@ -4069,7 +4073,7 @@
     },
     {
       "title": "Be selective with expensive certs",
-      "text": "Practitioners see CEH mainly as an HR and government-checklist credential, not proof of hands-on skill. For offensive roles, OSCP+ carries more weight. Get CEH only if your target job ads or contracts require it by name."
+      "text": "The most expensive certificate does not get you the salary or the role right away. Start at the entry level for your direction, for example CEH AI for penetration testing, and build experience before advanced ones such as OSCP+."
     },
     {
       "title": "Where demand holds up",

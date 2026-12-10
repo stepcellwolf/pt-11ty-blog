@@ -100,6 +100,19 @@ module.exports = function(eleventyConfig) {
     return array.slice(0, limit);
   });
 
+  // Sort entries with free-text dates ("4 August 2010", "May 2011", "2015"), newest first
+  eleventyConfig.addFilter("newestFirst", (items) => {
+    const months = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+    const sortKey = ({ date = "" }) => {
+      const text = String(date).toLowerCase();
+      const year = Number((text.match(/\b(19|20)\d{2}\b/) || [0])[0]);
+      const month = months.findIndex(name => text.includes(name)) + 1;
+      const day = month ? Number((text.match(/^\s*(\d{1,2})\b/) || [0, 0])[1]) : 0;
+      return year * 10000 + month * 100 + day;
+    };
+    return [...(items || [])].sort((a, b) => sortKey(b) - sortKey(a));
+  });
+
   // Min filter - returns minimum value from array
   eleventyConfig.addFilter("min", (values) => {
     if (!values || !Array.isArray(values) || values.length === 0) return 0;

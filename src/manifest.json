@@ -1,6 +1,6 @@
 {
   "name": "Predrag Tasevski - Cybersecurity & Privacy Executive (CISO)",
-  "short_name": "Pece",
+  "short_name": "Predrag",
   "description": "Personal website and blog of Predrag Tasevski, featuring insights on cybersecurity, policy, compliance, open-source and running topics.",
   "start_url": "/",
   "display": "standalone",
@@ -9,13 +9,13 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/assets/images/favicon-16x16.png",
+      "src": "/assets/images/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/assets/images/favicon-32x32.png",
+      "src": "/assets/images/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

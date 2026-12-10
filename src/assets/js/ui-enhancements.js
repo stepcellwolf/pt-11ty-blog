@@ -172,6 +172,7 @@
       this.progressBar = document.createElement('div');
       this.progressBar.className = 'reading-progress';
       this.progressBar.setAttribute('role', 'progressbar');
+      this.progressBar.setAttribute('aria-label', 'Page scroll progress');
       this.progressBar.setAttribute('aria-valuemin', '0');
       this.progressBar.setAttribute('aria-valuemax', '100');
       document.body.appendChild(this.progressBar);

@@ -15,6 +15,7 @@ permalink: /tags/
 
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
   {%- for tag in collections.tagList %}
+  {%- if tag != "posts" %}
   {%- set tagCount = collections[tag].length %}
   <a href="/tags/{{ tag | slugify }}/" class="group block p-6 bg-gray-50 dark:bg-gray-800 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-all duration-200 hover:shadow-md">
     <div class="flex items-center justify-between mb-2">
@@ -55,6 +56,7 @@ permalink: /tags/
       {%- endif %}
     </p>
   </a>
+  {%- endif %}
   {%- endfor %}
 </div>
 

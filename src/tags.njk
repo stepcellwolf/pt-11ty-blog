@@ -59,7 +59,7 @@ permalink: /tags/{{ tag | normalizeTag | slugify }}/
   <h2 class="text-xl font-semibold mb-4">Browse other tags</h2>
   <div class="flex flex-wrap gap-2">
     {%- for otherTag in collections.tagList %}
-    {%- if otherTag != tag %}
+    {%- if otherTag != tag and otherTag != "posts" %}
     <a href="/tags/{{ otherTag | slugify }}/" class="inline-flex items-center rounded-full bg-gray-100 dark:bg-gray-800 px-3 py-1 text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
       {{ otherTag }} ({{ collections[otherTag].length }})
     </a>
