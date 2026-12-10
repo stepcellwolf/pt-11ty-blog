@@ -1,0 +1,72 @@
+---
+layout: base
+title: Mentoring
+description: "Free one-to-one cybersecurity mentoring with Predrag Tasevski for a small, selected group of people switching into the field, with or without IT experience."
+permalink: /mentoring/
+eleventyNavigation:
+  key: Mentoring
+  order: 6
+---
+{% set apply = "mailto:pece@predragtasevski.com?subject=Mentoring%20application&body=Hi%20Predrag%2C%0D%0A%0D%0AWhere%20I%20am%20now%3A%0D%0A%0D%0AMy%20IT%20or%20security%20background%20(none%20is%20fine)%3A%0D%0A%0D%0AThe%20role%20I%20am%20aiming%20for%3A%0D%0A%0D%0AWhy%20I%20want%20mentoring%3A%0D%0A" %}
+
+<div class="hp">
+
+<section class="hp-band">
+    <div class="hp-wrap">
+        <p class="hp-eyebrow">Mentoring</p>
+        <h1 style="margin-top: 0.75rem;">Free one-to-one mentoring in cybersecurity</h1>
+        <p class="hp-lead">For people who want to switch into cybersecurity and don't know which path or certificate to start with. You can come with an IT background or without one.</p>
+        <div class="hp-actions">
+            <a class="btn hp-btn hp-btn-primary" href="{{ apply }}">Apply by email</a>
+            <a class="btn hp-btn hp-btn-secondary" href="{{ cyberpath.settings.basePath }}">Open the Cyber Role Map <span aria-hidden="true">→</span></a>
+        </div>
+    </div>
+</section>
+
+<section class="hp-band hp-band-surface" aria-labelledby="good-to-know">
+    <div class="hp-wrap">
+        <h2 id="good-to-know">Good to know</h2>
+        <div class="hp-cards hp-cards-3" style="margin-top: 2rem;">
+            <div class="hp-card">
+                <h3>Free</h3>
+                <p>There is no fee.</p>
+            </div>
+            <div class="hp-card">
+                <h3>A small group</h3>
+                <p>I select the people myself, so not everyone who writes gets a place.</p>
+            </div>
+            <div class="hp-card">
+                <h3>As my time allows</h3>
+                <p>We agree how often to check in on progress.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="hp-band" aria-labelledby="how-it-works">
+    <div class="hp-wrap">
+        <h2 id="how-it-works">How it works</h2>
+        <p class="hp-text">When we work together, this is the route we usually follow.</p>
+        <div class="hp-cards" style="margin-top: 2rem;">
+            {% for step in cyberpath.mentoringSteps %}
+            <div class="hp-card">
+                <h3>{{ loop.index }}. {{ step.title }}</h3>
+                <p>{{ step.text }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="hp-band hp-band-surface" aria-labelledby="apply-title">
+    <div class="hp-wrap">
+        <h2 id="apply-title">How to apply</h2>
+        <p class="hp-text">Write me an email. Tell me where you are now, what background you have, which role you are aiming for and why you want mentoring. If you don't know the role yet, say so.</p>
+        <div class="hp-actions">
+            <a class="btn hp-btn hp-btn-primary" href="{{ apply }}">Apply by email</a>
+        </div>
+        <p class="hp-small">Or write to pece@predragtasevski.com from your own mail app.</p>
+    </div>
+</section>
+
+</div>

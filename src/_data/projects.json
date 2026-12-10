@@ -1,5 +1,12 @@
 [
   {
+    "title": "The Cyber Role Map",
+    "date": "December 2026",
+    "description": "A living project that helps you find your cybersecurity role and the certifications that get you there. It covers 32 roles, including 11 I added for new EU regulation and emerging technology, checked against EU and international frameworks.",
+    "imgSrc": "",
+    "href": "/cyber-role-map/"
+  },
+  {
     "title": "Standardized Secure Procurement Practices and Cybersecure Supply Chain Guidelines for the Latin America and Caribbean (LAC) Region",
     "date": "May 2026",
     "description": "Consolidated report prepared under the EU CyberNet Call for Action CFA-215. It highlights the alignment with various international standards and guidelines, including NIS2, EU CRA, ENISA Good Practices, and others, ensuring comprehensive cybersecurity measures for supply chains in the LAC region.",

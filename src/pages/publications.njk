@@ -13,7 +13,7 @@ eleventyNavigation:
 
   <div class="container py-12">
     <div class="flex flex-wrap -m-4">
-      {% for pub in publications %}
+      {% for pub in publications | newestFirst %}
         <div class="w-full p-4 md:w-1/2">
           <div class="h-full overflow-hidden rounded-lg border-2 border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
             {% if pub.imgSrc %}
@@ -147,7 +147,7 @@ eleventyNavigation:
 
   </div>
 
-  <div class="flex justify-center gap-6 mt-8">
+  <div class="flex flex-wrap justify-center gap-6 mt-8">
     <a href="mailto:pece@predragtasevski.com"
       class="inline-flex items-center justify-center px-8 py-4 bg-gray-800 text-white rounded-xl hover:bg-gray-700 transition-all duration-200 shadow-md hover:shadow-lg min-h-[64px]">
       <span class="font-medium text-white">Email Me</span>

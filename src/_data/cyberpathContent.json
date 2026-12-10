@@ -1,0 +1,4174 @@
+{
+  "settings": {
+    "basePath": "/cyber-role-map/",
+    "mentorName": "Predrag Tasevski",
+    "tagline": "Cybersecurity is everyone's responsibility",
+    "contactUrl": "mailto:pece@predragtasevski.com",
+    "contactLabel": "Apply for mentoring",
+    "theme": "auto",
+    "lastReviewed": "December 2026"
+  },
+  "issuers": {
+    "AWS": "https://aws.amazon.com/certification/",
+    "CNCF": "https://training.linuxfoundation.org/certification/",
+    "CompTIA": "https://www.comptia.org/certifications",
+    "CREST": "https://www.crest-approved.org",
+    "CSA": "https://cloudsecurityalliance.org/education/",
+    "Cisco": "https://www.cisco.com/site/us/en/learn/training-certifications/",
+    "EC-Council": "https://www.eccouncil.org",
+    "GIAC": "https://www.giac.org/certifications/",
+    "Hack The Box": "https://academy.hackthebox.com",
+    "IAPP": "https://iapp.org/certify/",
+    "INE": "https://ine.com",
+    "ISACA": "https://www.isaca.org/credentialing",
+    "ISC2": "https://www.isc2.org/certifications",
+    "LPI": "https://www.lpi.org",
+    "Microsoft": "https://learn.microsoft.com/credentials/",
+    "OffSec": "https://www.offsec.com",
+    "PECB": "https://pecb.com",
+    "SABSA": "https://sabsa.org",
+    "SANS": "https://www.sans.org",
+    "Security Blue Team": "https://www.securityblue.team",
+    "TCM Security": "https://certifications.tcm-sec.com",
+    "The Open Group": "https://www.opengroup.org/certifications",
+    "Zero-Point Security": "https://www.zeropointsecurity.co.uk",
+    "ISA": "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program",
+    "GitHub": "https://resources.github.com/learn/certifications/",
+    "Linux Foundation": "https://training.linuxfoundation.org",
+    "Practical DevSecOps": "https://www.practical-devsecops.com",
+    "BCI": "https://www.thebci.org",
+    "DRI": "https://drii.org",
+    "Shared Assessments": "https://sharedassessments.org",
+    "IDPro": "https://idpro.org",
+    "AAMI": "https://www.aami.org",
+    "SEI (Carnegie Mellon)": "https://www.sei.cmu.edu/education-outreach/credentials/",
+    "Chainalysis": "https://www.chainalysis.com/chainalysis-certifications/",
+    "FIRST": "https://www.first.org/education/"
+  },
+  "stages": [
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "experience": "0–12 months",
+      "roadmapLevel": "Beginner",
+      "goal": "Understand how IT actually works before trying to secure it: networks, operating systems, cloud, scripting and the core security vocabulary."
+    },
+    {
+      "id": "practitioner",
+      "name": "Practitioner",
+      "experience": "1–3 years",
+      "roadmapLevel": "Intermediate",
+      "goal": "Pick one target role from this map, get hands-on in that domain and land the first security job. Certifications prove skills you are already practising."
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "experience": "3–6 years",
+      "roadmapLevel": "Expert (entry)",
+      "goal": "Own outcomes, not tickets. Lead engagements, mentor juniors and hold the senior certification that employers and auditors recognise."
+    },
+    {
+      "id": "expert",
+      "name": "Expert / Leader",
+      "experience": "6+ years",
+      "roadmapLevel": "Expert",
+      "goal": "Shape strategy, architecture or research across the organisation — and give back by mentoring the next generation."
+    }
+  ],
+  "foundation": [
+    {
+      "area": "IT fundamentals",
+      "certs": [
+        {
+          "name": "CompTIA A+",
+          "issuer": "CompTIA",
+          "note": "skip if you already work in IT"
+        }
+      ]
+    },
+    {
+      "area": "Networking",
+      "certs": [
+        {
+          "name": "CompTIA Network+",
+          "issuer": "CompTIA"
+        },
+        {
+          "name": "Cisco CCNA",
+          "issuer": "Cisco"
+        }
+      ]
+    },
+    {
+      "area": "Linux",
+      "certs": [
+        {
+          "name": "LPI Linux Essentials",
+          "issuer": "LPI"
+        },
+        {
+          "name": "CompTIA Linux+",
+          "issuer": "CompTIA"
+        }
+      ]
+    },
+    {
+      "area": "Cloud",
+      "certs": [
+        {
+          "name": "AWS Certified Cloud Practitioner",
+          "issuer": "AWS"
+        },
+        {
+          "name": "Microsoft Azure Fundamentals (AZ-900)",
+          "issuer": "Microsoft"
+        }
+      ]
+    },
+    {
+      "area": "Security baseline",
+      "certs": [
+        {
+          "name": "CompTIA Security+ (SY0-701)",
+          "issuer": "CompTIA"
+        },
+        {
+          "name": "ISC2 Certified in Cybersecurity (CC)",
+          "issuer": "ISC2"
+        }
+      ]
+    }
+  ],
+  "foundationSkills": [
+    "TCP/IP, DNS, HTTP(S), routing and firewalls",
+    "Linux and Windows administration from the command line",
+    "Scripting in Python and Bash or PowerShell",
+    "Cloud basics: identity, networking and storage in AWS or Azure",
+    "Core security concepts: CIA triad, authentication, encryption, logging",
+    "EU regulatory landscape at a glance: GDPR, NIS2, DORA, CRA, AI Act"
+  ],
+  "categories": [
+    {
+      "id": "govern",
+      "name": "Govern & assure"
+    },
+    {
+      "id": "defend",
+      "name": "Detect & respond"
+    },
+    {
+      "id": "build",
+      "name": "Design & build"
+    },
+    {
+      "id": "offend",
+      "name": "Test & research"
+    },
+    {
+      "id": "enable",
+      "name": "Educate"
+    }
+  ],
+  "mentoringSteps": [
+    {
+      "title": "First conversation",
+      "text": "We talk about your background, motivation and constraints (time, budget, location). No prior security experience required."
+    },
+    {
+      "title": "Choose your target role",
+      "text": "We match your strengths to one of the roles on the Cyber Role Map. Each role is checked against the workforce frameworks employers use in the EU, the US, the UK, Canada, Australia and Singapore, so you aim at a real job, not a random list of certificates."
+    },
+    {
+      "title": "90-day foundation sprint",
+      "text": "A concrete plan with weekly goals, labs and one foundation certification. We agree how often to check in on progress."
+    },
+    {
+      "title": "Portfolio project",
+      "text": "You build the role's portfolio project: evidence that you can do the job, which matters more to hiring managers than any badge."
+    },
+    {
+      "title": "First role and beyond",
+      "text": "CV and LinkedIn review, interview preparation, then a plan for the Practitioner and Professional stages."
+    }
+  ],
+  "profiles": [
+    {
+      "slug": "ciso",
+      "name": "Chief Information Security Officer (CISO)",
+      "short": "CISO",
+      "category": "govern",
+      "altTitles": [
+        "Head of Information Security",
+        "Information Security Officer",
+        "Information Security Manager",
+        "Cybersecurity Programme Director"
+      ],
+      "summary": "Owns the organisation's cybersecurity strategy and makes sure it supports the business.",
+      "mission": "Defines the security vision and strategy, builds and runs the security programme and team, aligns security investment with business risk, and reports to management and regulators.",
+      "skills": [
+        "Security strategy and programme management",
+        "Translating risk into business language for the board",
+        "Budgeting and team leadership",
+        "Regulatory knowledge: NIS2, DORA, GDPR, CRA",
+        "Incident and crisis leadership"
+      ],
+      "deliverables": [
+        "Cybersecurity strategy",
+        "Cybersecurity policy",
+        "Security programme roadmap and budget"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          },
+          {
+            "name": "CRISC",
+            "issuer": "ISACA"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "PECB NIS 2 Directive Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CCISO",
+            "issuer": "EC-Council"
+          },
+          {
+            "name": "CISSP-ISSMP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CGEIT",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          }
+        ]
+      },
+      "practice": [
+        "Shadow a security manager in budget and risk meetings",
+        "Run a tabletop crisis exercise",
+        "Read ENISA's NIS2-to-ECSF mapping and annual threat landscape reports"
+      ],
+      "project": "Write a 2-year security strategy and NIS2 gap assessment for a fictitious 150-person SME, then present it in 10 minutes to a mock board.",
+      "related": [
+        "risk-manager",
+        "legal-compliance",
+        "architect"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Chief Information Security Officer (CISO)"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Executive Cybersecurity Leadership · Cybersecurity Policy and Planning"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Executive Cybersecurity Leadership · Cybersecurity Policy and Planning"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Cyber Security Governance & Risk Management"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Executive Cybersecurity Leadership · Cybersecurity Policy and Planning"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Chief Information Security Officer (Governance, Risk and Control sub-track)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Information security (SCTY) at levels 6–7"
+        }
+      }
+    },
+    {
+      "slug": "incident-responder",
+      "name": "Cyber Incident Responder",
+      "short": "Incident Responder",
+      "category": "defend",
+      "altTitles": [
+        "SOC Analyst",
+        "Incident Handler",
+        "Incident Response Engineer",
+        "Security Operations Analyst"
+      ],
+      "summary": "Monitors the organisation's security, detects incidents and leads the response.",
+      "mission": "Watches security events, analyses alerts, contains and eradicates threats, restores operations and documents lessons learned — including reporting significant incidents within NIS2 deadlines.",
+      "skills": [
+        "SIEM and EDR operation",
+        "Log and network traffic analysis",
+        "Incident handling (preparation to lessons learned)",
+        "MITRE ATT&CK mapping",
+        "Clear communication under pressure"
+      ],
+      "deliverables": [
+        "Incident response plan",
+        "Incident reports",
+        "Detection use cases and playbooks"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "Blue Team Level 1 (BTL1)",
+            "issuer": "Security Blue Team"
+          },
+          {
+            "name": "HTB Certified Defensive Security Analyst (CDSA)",
+            "issuer": "Hack The Box"
+          },
+          {
+            "name": "Microsoft Security Operations Analyst (SC-200)",
+            "issuer": "Microsoft"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCIH",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "OffSec Defense Analyst (OSDA)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "Blue Team Level 2 (BTL2)",
+            "issuer": "Security Blue Team"
+          }
+        ],
+        "expert": [
+          {
+            "name": "GIAC GCFA",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GX-IH",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GMON",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "Blue Team Labs Online, CyberDefenders and LetsDefend",
+        "Build a home SOC with Wazuh or Elastic plus a few victim VMs",
+        "Write detection rules in Sigma"
+      ],
+      "project": "Build a home-lab SOC, simulate three attacks mapped to MITRE ATT&CK, detect them and write a full incident report for each.",
+      "related": [
+        "forensics",
+        "threat-intel",
+        "implementer"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cyber Incident Responder"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Incident Response · Defensive Cybersecurity"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Incident Response · Defensive Cybersecurity"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Incident Response"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Incident Response · Defensive Cybersecurity"
+        },
+        "au": {
+          "level": "Y",
+          "text": "Incident Responder"
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Security Operations sub-track (Security Operations Analyst)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Incident management (USUP), Security operations (SCAD)"
+        }
+      }
+    },
+    {
+      "slug": "legal-compliance",
+      "name": "Cyber Legal, Policy and Compliance Officer",
+      "short": "Legal & Compliance Officer",
+      "category": "govern",
+      "altTitles": [
+        "Data Protection Officer (DPO)",
+        "Compliance Officer",
+        "GRC Consultant",
+        "Privacy Officer",
+        "Cyber Legal Advisor"
+      ],
+      "summary": "Keeps the organisation compliant with cybersecurity and data protection law, standards and internal policy.",
+      "mission": "Tracks legal and regulatory requirements, turns them into policies and controls, advises management and staff, and demonstrates compliance to authorities and customers.",
+      "skills": [
+        "GDPR, NIS2, DORA, CRA and AI Act",
+        "Writing policies people actually follow",
+        "Records of processing, DPIAs and transfer assessments",
+        "Mapping controls across frameworks",
+        "Stakeholder advice and training"
+      ],
+      "deliverables": [
+        "Compliance manual and policies",
+        "Compliance reports",
+        "DPIAs and records of processing"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CIPP/E",
+            "issuer": "IAPP"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          },
+          {
+            "name": "PECB NIS 2 Directive Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CIPM",
+            "issuer": "IAPP"
+          },
+          {
+            "name": "CDPSE",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "AIGP",
+            "issuer": "IAPP"
+          },
+          {
+            "name": "PECB ISO/IEC 42001 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "ISC2 CGRC",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          }
+        ]
+      },
+      "practice": [
+        "Read the full texts of GDPR and NIS2, not only summaries",
+        "Follow EDPB guidelines and national authority decisions",
+        "Map ISO/IEC 27001 Annex A to NIS2 Article 21 measures"
+      ],
+      "project": "For a fictitious SaaS start-up, produce a record of processing, one DPIA, a NIS2 applicability assessment and a one-page compliance roadmap.",
+      "related": [
+        "auditor",
+        "risk-manager",
+        "ciso"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cyber Legal, Policy and Compliance Officer"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Cybersecurity Legal Advice · Privacy Compliance"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Legal Advice · Privacy Compliance"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Data Protection & Privacy"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Cybersecurity Legal Advice · Privacy Compliance"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "P",
+          "text": "Governance, Risk and Control sub-track (partly)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Information assurance (INAS), Information and data compliance (PEDP)"
+        }
+      }
+    },
+    {
+      "slug": "threat-intel",
+      "name": "Cyber Threat Intelligence Specialist",
+      "short": "Threat Intelligence Specialist",
+      "category": "defend",
+      "altTitles": [
+        "Cyber Intelligence Analyst",
+        "Threat Hunter",
+        "Cyber Threat Modeller"
+      ],
+      "summary": "Collects and analyses threat information so the organisation can act before attackers do.",
+      "mission": "Gathers intelligence from open and closed sources, tracks threat actors and their techniques, and turns findings into actionable reports for defenders and decision-makers.",
+      "skills": [
+        "OSINT collection",
+        "Threat actor and TTP analysis with MITRE ATT&CK",
+        "Intelligence platforms (MISP, OpenCTI)",
+        "Structured analytic techniques",
+        "Writing for different audiences"
+      ],
+      "deliverables": [
+        "Threat intelligence reports",
+        "Threat actor profiles",
+        "Indicators and detection guidance"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "Certified Threat Intelligence Analyst (CTIA)",
+            "issuer": "EC-Council"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCTI",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "CREST Registered Threat Intelligence Analyst (CRTIA)",
+            "issuer": "CREST"
+          },
+          {
+            "name": "OffSec Threat Hunter (OSTH)",
+            "issuer": "OffSec"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CREST Certified Threat Intelligence Manager (CCTIM)",
+            "issuer": "CREST"
+          },
+          {
+            "name": "GIAC GREM",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "Run MISP or OpenCTI in a lab and ingest public feeds",
+        "Track one threat actor relevant to your sector for 3 months",
+        "Read ENISA Threat Landscape and CERT-EU publications"
+      ],
+      "project": "Write a sector threat assessment (e.g. EU healthcare) with three actor profiles, ATT&CK mappings and recommended detections.",
+      "related": [
+        "incident-responder",
+        "researcher",
+        "forensics"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cyber Threat Intelligence Specialist"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Threat Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Threat Analysis"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Threat Intelligence"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Threat Analysis"
+        },
+        "au": {
+          "level": "Y",
+          "text": "Cyber Threat Analyst"
+        },
+        "sg": {
+          "level": "P",
+          "text": "Security Operations sub-track (partly)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Threat intelligence (THIN)"
+        }
+      }
+    },
+    {
+      "slug": "architect",
+      "name": "Cybersecurity Architect",
+      "short": "Security Architect",
+      "category": "build",
+      "altTitles": [
+        "Security Solutions Architect",
+        "Cloud Security Architect",
+        "Data Security Architect"
+      ],
+      "summary": "Designs systems and infrastructure that are secure by design and by default.",
+      "mission": "Defines security architecture, reference designs and requirements, reviews new systems and makes sure security is built in rather than bolted on.",
+      "skills": [
+        "Security and enterprise architecture frameworks",
+        "Cloud and zero-trust design",
+        "Threat modelling (STRIDE, attack trees)",
+        "Identity and access management",
+        "Secure-by-design principles from the CRA"
+      ],
+      "deliverables": [
+        "Security architecture and reference designs",
+        "Security requirements",
+        "Architecture review reports"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "AWS Certified Solutions Architect – Associate",
+            "issuer": "AWS"
+          },
+          {
+            "name": "CCSK",
+            "issuer": "CSA"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CCSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CompTIA SecurityX (formerly CASP+)",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "Microsoft Cybersecurity Architect (SC-100)",
+            "issuer": "Microsoft"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP-ISSAP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "SABSA Chartered Security Architect",
+            "issuer": "SABSA"
+          },
+          {
+            "name": "TOGAF Enterprise Architecture",
+            "issuer": "The Open Group"
+          },
+          {
+            "name": "GIAC GDSA",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "Threat-model every system you work on",
+        "Study the AWS and Azure well-architected security pillars",
+        "Review open-source reference architectures and critique them"
+      ],
+      "project": "Design a zero-trust architecture for a hybrid-cloud SME, including a threat model, diagrams and a prioritised control roadmap.",
+      "related": [
+        "implementer",
+        "ciso",
+        "risk-manager"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Architect"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Cybersecurity Architecture · Enterprise Architecture"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Architecture · Enterprise Architecture"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Secure System Architecture & Design"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Cybersecurity Architecture · Enterprise Architecture"
+        },
+        "au": {
+          "level": "P",
+          "text": "Cyber Security Advice and Assessment (partly)"
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Security Architect"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Solution architecture (ARCH), Information security (SCTY)"
+        }
+      }
+    },
+    {
+      "slug": "auditor",
+      "name": "Cybersecurity Auditor",
+      "short": "Auditor",
+      "category": "govern",
+      "altTitles": [
+        "Information Security Auditor",
+        "IT Auditor",
+        "GRC Auditor",
+        "ISO 27001 Lead Auditor"
+      ],
+      "summary": "Independently checks whether security controls exist, work and meet requirements.",
+      "mission": "Plans and performs audits against standards, laws and policies, collects evidence, reports findings and verifies that corrective actions are implemented.",
+      "skills": [
+        "Audit methodology (ISO 19011, ISACA ITAF)",
+        "Evidence collection and sampling",
+        "Control testing across ISO/IEC 27001, SOC 2 and NIS2",
+        "Objective, diplomatic reporting",
+        "Independence and professional scepticism"
+      ],
+      "deliverables": [
+        "Audit plan",
+        "Audit reports and findings",
+        "Certification recommendations"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "PECB ISO/IEC 27001 Lead Auditor",
+            "issuer": "PECB"
+          },
+          {
+            "name": "ISC2 SSCP",
+            "issuer": "ISC2"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISA",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "PECB ISO/IEC 42001 Lead Auditor",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CRISC",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "ISACA Advanced in AI Audit (AAIA)",
+            "issuer": "ISACA"
+          }
+        ]
+      },
+      "practice": [
+        "Join an internal audit as an observer",
+        "Audit your own home lab against ISO/IEC 27001 Annex A",
+        "Read real (anonymised) audit reports and nonconformity statements"
+      ],
+      "project": "Perform a mock ISO/IEC 27001 Stage 1 audit of a fictitious company: audit plan, evidence checklist, findings and final report.",
+      "related": [
+        "legal-compliance",
+        "risk-manager",
+        "ciso"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Auditor"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Technology Program Auditing · Security Control Assessment"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Technology Program Auditing · Security Control Assessment"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Cyber Security Audit & Assurance"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Technology Program Auditing · Security Control Assessment"
+        },
+        "au": {
+          "level": "P",
+          "text": "Cyber Security Advice and Assessment (partly)"
+        },
+        "sg": {
+          "level": "P",
+          "text": "Governance, Risk and Control sub-track (partly)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Audit (AUDT)"
+        }
+      }
+    },
+    {
+      "slug": "educator",
+      "name": "Cybersecurity Educator",
+      "short": "Educator",
+      "category": "enable",
+      "altTitles": [
+        "Security Awareness Trainer",
+        "Cybersecurity Trainer",
+        "Cybersecurity Lecturer"
+      ],
+      "summary": "Raises cybersecurity knowledge and awareness through training and education.",
+      "mission": "Designs and delivers training, awareness programmes and courses, measures their effect and keeps content up to date with threats and regulations.",
+      "skills": [
+        "Instructional design",
+        "Presenting to technical and non-technical audiences",
+        "Building awareness programmes and phishing simulations",
+        "Measuring learning outcomes",
+        "Deep knowledge in at least one security domain"
+      ],
+      "deliverables": [
+        "Training curricula and materials",
+        "Awareness programme",
+        "Training effectiveness reports"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "SANS Security Awareness Professional (SSAP)",
+            "issuer": "SANS"
+          },
+          {
+            "name": "CompTIA Security+ (SY0-701)",
+            "issuer": "CompTIA"
+          }
+        ],
+        "professional": [
+          {
+            "name": "Microsoft Certified Trainer (MCT)",
+            "issuer": "Microsoft"
+          },
+          {
+            "name": "Domain certification of the subject you teach (e.g. CISSP, CISM, OSCP+)",
+            "kind": "other"
+          }
+        ],
+        "expert": [
+          {
+            "name": "Authorised instructor status with ISC2, ISACA, PECB or SANS",
+            "kind": "other"
+          },
+          {
+            "name": "Academic teaching qualification or PhD",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Teach at local meetups, OWASP chapters or schools",
+        "Run a phishing-awareness campaign with an open-source tool like GoPhish",
+        "Record short explainer videos and collect feedback"
+      ],
+      "project": "Design a 4-week NIS2 awareness programme for non-technical staff, with modules, a quiz and a way to measure behaviour change.",
+      "related": [
+        "ciso",
+        "legal-compliance",
+        "researcher"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Educator"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Cybersecurity Instruction · Cybersecurity Curriculum Development"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Instruction · Cybersecurity Curriculum Development"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Cyber Security Education & Professional Development"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Cybersecurity Instruction · Cybersecurity Curriculum Development"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Learning delivery (ETDL)"
+        }
+      }
+    },
+    {
+      "slug": "implementer",
+      "name": "Cybersecurity Implementer",
+      "short": "Security Engineer",
+      "category": "build",
+      "altTitles": [
+        "Security Engineer",
+        "DevSecOps Engineer",
+        "Cloud Security Engineer",
+        "Cybersecurity Developer"
+      ],
+      "summary": "Deploys, configures and operates the security controls that protect systems.",
+      "mission": "Implements and maintains security solutions — identity, network, endpoint, cloud and application controls — and automates security into development and operations pipelines.",
+      "skills": [
+        "Hardening Linux, Windows and containers",
+        "Infrastructure as code and CI/CD security",
+        "Cloud security services (AWS, Azure)",
+        "Identity, secrets and key management",
+        "Scripting and automation"
+      ],
+      "deliverables": [
+        "Implemented and documented security controls",
+        "Hardening baselines",
+        "Secure CI/CD pipelines"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Microsoft Azure Security Engineer (AZ-500)",
+            "issuer": "Microsoft"
+          },
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "ISC2 SSCP",
+            "issuer": "ISC2"
+          }
+        ],
+        "professional": [
+          {
+            "name": "AWS Certified Security – Specialty",
+            "issuer": "AWS"
+          },
+          {
+            "name": "Certified Kubernetes Security Specialist (CKS)",
+            "issuer": "CNCF"
+          },
+          {
+            "name": "ISC2 CSSLP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "GIAC GCSA",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP-ISSEP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "OffSec Web Expert (OSWE)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "CompTIA SecurityX (formerly CASP+)",
+            "issuer": "CompTIA"
+          }
+        ]
+      },
+      "practice": [
+        "Apply CIS Benchmarks to your own servers",
+        "Add SAST, dependency and secret scanning to a GitHub project",
+        "Deploy a hardened Kubernetes cluster and break it"
+      ],
+      "project": "Build a CI/CD pipeline for an open-source app with SAST, SCA, secret scanning, SBOM generation (CRA-ready) and signed container images.",
+      "related": [
+        "architect",
+        "incident-responder",
+        "pentester"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Implementer"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Systems Security Analysis · Secure Systems Development"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Systems Security Analysis · Secure Systems Development"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Secure Operations"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Systems Security Analysis · Secure Systems Development"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Security Engineer"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Security operations (SCAD)"
+        }
+      }
+    },
+    {
+      "slug": "researcher",
+      "name": "Cybersecurity Researcher",
+      "short": "Researcher",
+      "category": "offend",
+      "altTitles": [
+        "Security Research Engineer",
+        "Vulnerability Researcher",
+        "R&D Officer",
+        "Research Fellow"
+      ],
+      "summary": "Researches new threats, techniques and technologies and turns them into knowledge and innovation.",
+      "mission": "Analyses emerging technology and attack techniques, discovers vulnerabilities, publishes findings and transfers research into products, standards or policy.",
+      "skills": [
+        "Reverse engineering and vulnerability discovery",
+        "Research methods and scientific writing",
+        "Programming in C, Python and assembly",
+        "Emerging areas: AI security, post-quantum cryptography, OT",
+        "Responsible disclosure"
+      ],
+      "deliverables": [
+        "Research papers and publications",
+        "Vulnerability disclosures and CVEs",
+        "Prototypes and proofs of concept"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "OSCP+ (PEN-200)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "GIAC GPEN",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "OffSec Exploit Developer (OSED)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "GIAC GREM",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GXPN",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "OffSec Exploitation Expert (OSEE)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "PhD or published peer-reviewed research",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Pick an open-source project and audit it",
+        "Reproduce published CVEs from their write-ups",
+        "Submit to a conference CFP or an EU-funded research call"
+      ],
+      "project": "Reproduce one public CVE end-to-end, then write a technical blog post explaining root cause, exploitation and the fix.",
+      "related": [
+        "pentester",
+        "threat-intel",
+        "educator"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Researcher"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Technology Research and Development"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Technology Research and Development"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Technology Research and Development"
+        },
+        "au": {
+          "level": "Y",
+          "text": "Vulnerability Researcher"
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Vulnerability research (VURE)"
+        }
+      }
+    },
+    {
+      "slug": "risk-manager",
+      "name": "Cybersecurity Risk Manager",
+      "short": "Risk Manager",
+      "category": "govern",
+      "altTitles": [
+        "Information Security Risk Analyst",
+        "Cyber Risk Manager",
+        "Risk Assessor",
+        "Third-party Risk Manager"
+      ],
+      "summary": "Identifies, assesses and treats cybersecurity risks to the organisation and its supply chain.",
+      "mission": "Runs the risk management process, assesses risks to assets and third parties, proposes treatment options and monitors residual risk against the organisation's risk appetite.",
+      "skills": [
+        "Risk methodologies (ISO/IEC 27005, NIST, FAIR)",
+        "Asset and threat identification",
+        "Supply-chain and third-party risk",
+        "Quantifying risk in financial terms",
+        "Facilitating risk workshops"
+      ],
+      "deliverables": [
+        "Risk register and assessment reports",
+        "Risk treatment plans",
+        "Third-party risk assessments"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "PECB ISO/IEC 27005 Risk Manager",
+            "issuer": "PECB"
+          },
+          {
+            "name": "Open FAIR Foundation",
+            "issuer": "The Open Group"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CRISC",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          },
+          {
+            "name": "ISC2 CGRC",
+            "issuer": "ISC2"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          }
+        ]
+      },
+      "practice": [
+        "Run a risk assessment on your household or a volunteer organisation",
+        "Build a risk register in a spreadsheet with likelihood × impact scoring",
+        "Read ENISA supply-chain security guidance"
+      ],
+      "project": "Deliver a full ISO/IEC 27005 risk assessment for a fictitious company, including asset list, risk register, FAIR estimate for the top risk and a treatment plan.",
+      "related": [
+        "ciso",
+        "auditor",
+        "legal-compliance"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Cybersecurity Risk Manager"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Systems Security Management · Security Control Assessment"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Systems Security Management · Security Control Assessment"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Cyber Security Governance & Risk Management"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Systems Security Management · Security Control Assessment"
+        },
+        "au": {
+          "level": "P",
+          "text": "Cyber Security Advice and Assessment (partly)"
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Cyber Risk Analyst / Cyber Risk Manager"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Business risk management (BURM), Information assurance (INAS)"
+        }
+      }
+    },
+    {
+      "slug": "forensics",
+      "name": "Digital Forensics Investigator",
+      "short": "Forensics Investigator",
+      "category": "defend",
+      "altTitles": [
+        "Digital Forensics Analyst",
+        "Computer Forensics Consultant",
+        "DFIR Specialist"
+      ],
+      "summary": "Collects and analyses digital evidence to explain what happened and support legal action.",
+      "mission": "Preserves, acquires and analyses evidence from computers, mobile devices, memory, networks and cloud, keeping the chain of custody intact and reporting findings that stand up in court.",
+      "skills": [
+        "Disk, memory and mobile forensics",
+        "Chain of custody and evidence handling",
+        "Tools: Autopsy, Volatility, KAPE, Plaso",
+        "Timeline reconstruction",
+        "Expert-witness reporting"
+      ],
+      "deliverables": [
+        "Forensic analysis reports",
+        "Evidence and chain-of-custody records",
+        "Investigation timelines"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Computer Hacking Forensic Investigator (CHFI)",
+            "issuer": "EC-Council"
+          },
+          {
+            "name": "GIAC GCFE",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCFA",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GNFA",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "GIAC GREM",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GASF",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "CyberDefenders and DFIR challenge images",
+        "Analyse memory dumps with Volatility 3",
+        "Write every lab up as if it were going to court"
+      ],
+      "project": "Investigate a public forensic challenge image end-to-end and write a court-style report with timeline, evidence log and conclusions.",
+      "related": [
+        "incident-responder",
+        "threat-intel",
+        "legal-compliance"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Digital Forensics Investigator"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Digital Forensics · Digital Evidence Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Digital Forensics · Digital Evidence Analysis"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Digital Forensics"
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "P",
+          "text": "Malware Analyst (partly)"
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Forensics Investigation sub-track"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Digital forensics (DGFS)"
+        }
+      }
+    },
+    {
+      "slug": "pentester",
+      "name": "Penetration Tester",
+      "short": "Penetration Tester",
+      "category": "offend",
+      "altTitles": [
+        "Ethical Hacker",
+        "Red Teamer",
+        "Vulnerability Analyst",
+        "Offensive Security Engineer"
+      ],
+      "summary": "Finds and safely exploits weaknesses before real attackers do.",
+      "mission": "Plans and performs authorised security tests on networks, applications and people, demonstrates the impact of vulnerabilities and recommends practical fixes.",
+      "skills": [
+        "Network and Active Directory attacks",
+        "Web application testing (OWASP Top 10)",
+        "Exploitation and privilege escalation",
+        "Rules of engagement and legal boundaries",
+        "Report writing for engineers and executives"
+      ],
+      "deliverables": [
+        "Penetration test reports",
+        "Proofs of concept",
+        "Remediation recommendations"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "EC-Council Certified Ethical Hacker (CEH AI)",
+            "issuer": "EC-Council"
+          },
+          {
+            "name": "eLearnSecurity Junior Penetration Tester (eJPT)",
+            "issuer": "INE"
+          },
+          {
+            "name": "CompTIA PenTest+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "Practical Network Penetration Tester (PNPT)",
+            "issuer": "TCM Security"
+          },
+          {
+            "name": "HTB Certified Penetration Testing Specialist (CPTS)",
+            "issuer": "Hack The Box"
+          }
+        ],
+        "professional": [
+          {
+            "name": "OSCP+ (PEN-200)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "CREST Registered Penetration Tester (CRT)",
+            "issuer": "CREST"
+          },
+          {
+            "name": "OffSec Web Assessor (OSWA)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "Certified Red Team Operator (CRTO)",
+            "issuer": "Zero-Point Security"
+          }
+        ],
+        "expert": [
+          {
+            "name": "OffSec Experienced Pentester (OSEP)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "CREST Certified Tester (CCT INF / APP)",
+            "issuer": "CREST"
+          },
+          {
+            "name": "GIAC GXPN",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "OffSec Web Expert (OSWE)",
+            "issuer": "OffSec"
+          }
+        ]
+      },
+      "practice": [
+        "Hack The Box, TryHackMe and PortSwigger Web Security Academy",
+        "Build an Active Directory lab and attack it",
+        "Join a bug bounty programme with a clear scope"
+      ],
+      "project": "Complete five retired Hack The Box machines and one AD lab, and write a professional pentest report with executive summary, findings and fixes.",
+      "related": [
+        "researcher",
+        "implementer",
+        "incident-responder"
+      ],
+      "origin": "ecsf",
+      "originDetail": "ENISA European Cybersecurity Skills Framework (ECSF) role profile",
+      "fw": {
+        "ecsf": {
+          "level": "Y",
+          "text": "ECSF role profile: Penetration Tester"
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Vulnerability Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Vulnerability Analysis"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Security Testing"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Vulnerability Analysis"
+        },
+        "au": {
+          "level": "Y",
+          "text": "Penetration Tester"
+        },
+        "sg": {
+          "level": "Y",
+          "text": "Vulnerability Assessment and Penetration Testing sub-track"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Penetration testing (PENT)"
+        }
+      }
+    },
+    {
+      "slug": "ot-security",
+      "name": "OT / ICS Security Specialist",
+      "short": "OT Security",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "risk-manager",
+        "incident-responder"
+      ],
+      "why": "NIS2 covers energy, water, transport and manufacturing — sectors where industrial control systems run the physical world and where safety and availability come before confidentiality.",
+      "altTitles": [
+        "ICS Security Engineer",
+        "Industrial Cybersecurity Engineer",
+        "OT Security Architect",
+        "SCADA Security Analyst"
+      ],
+      "summary": "Protects industrial control systems and operational technology where safety and availability come first.",
+      "mission": "Assesses and secures PLCs, SCADA, DCS and industrial networks, segments IT from OT, monitors industrial protocols and responds to incidents without stopping production or endangering people.",
+      "skills": [
+        "Industrial protocols (Modbus, DNP3, OPC UA, PROFINET)",
+        "Purdue model and zone/conduit segmentation",
+        "ISA/IEC 62443 risk assessment",
+        "OT network monitoring and passive asset discovery",
+        "Working with engineers, safety and plant operations"
+      ],
+      "deliverables": [
+        "OT asset inventory and network architecture",
+        "ISA/IEC 62443 risk assessment",
+        "OT incident response playbooks"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "ISA/IEC 62443 Cybersecurity Fundamentals Specialist",
+            "issuer": "ISA"
+          },
+          {
+            "name": "GIAC GICSP",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GRID",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "ISA/IEC 62443 Risk Assessment Specialist",
+            "issuer": "ISA"
+          },
+          {
+            "name": "ISA/IEC 62443 Design Specialist",
+            "issuer": "ISA"
+          }
+        ],
+        "expert": [
+          {
+            "name": "ISA/IEC 62443 Cybersecurity Expert (all four certificates)",
+            "issuer": "ISA"
+          },
+          {
+            "name": "PECB NIS 2 Directive Lead Implementer",
+            "issuer": "PECB"
+          }
+        ]
+      },
+      "practice": [
+        "Build a small ICS lab with OpenPLC, a virtual HMI and Wireshark",
+        "Analyse public ICS packet captures",
+        "Follow ENISA and CISA ICS advisories"
+      ],
+      "project": "Build an OpenPLC lab, map it to the Purdue model, perform an ISA/IEC 62443-3-2 style risk assessment and propose zones and conduits.",
+      "related": [
+        "implementer",
+        "risk-manager",
+        "incident-responder"
+      ],
+      "origin": "framework",
+      "originDetail": "US NICE Framework v2.0 — OT Cybersecurity Engineering work role; ISA/IEC 62443 practice",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Operational Technology (OT) Cybersecurity Engineering"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Operational Technology (OT) Cybersecurity Engineering"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "Y",
+          "text": "OT Cybersecurity Competency Framework (OTCCF)"
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "devsecops",
+      "name": "DevSecOps & Product Security Engineer",
+      "short": "DevSecOps / Product Security",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "architect"
+      ],
+      "why": "With the CRA, every manufacturer of software and connected products needs secure development, SBOMs and vulnerability handling as a dedicated function, not a side task of IT operations.",
+      "altTitles": [
+        "DevSecOps Engineer",
+        "Application Security Engineer",
+        "Product Security Engineer",
+        "PSIRT Engineer",
+        "Platform Security Engineer"
+      ],
+      "summary": "Builds security into the software lifecycle and keeps shipped products secure for their whole support period.",
+      "mission": "Embeds threat modelling, security testing and supply-chain controls into CI/CD, manages SBOMs and vulnerability disclosure, and prepares products for CRA conformity assessment and reporting.",
+      "skills": [
+        "Secure SDLC and threat modelling",
+        "SAST, DAST, SCA and secret scanning in CI/CD",
+        "SBOM (CycloneDX/SPDX) and supply-chain security (SLSA, Sigstore)",
+        "Coordinated vulnerability disclosure and PSIRT",
+        "CRA essential requirements and reporting"
+      ],
+      "deliverables": [
+        "Secure CI/CD pipeline",
+        "SBOM and vulnerability-handling process",
+        "CRA technical documentation inputs"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Linux Foundation: Understanding the EU Cyber Resilience Act (LFEL1001)",
+            "issuer": "Linux Foundation"
+          },
+          {
+            "name": "GitHub Advanced Security",
+            "issuer": "GitHub"
+          },
+          {
+            "name": "Certified DevSecOps Professional (CDP)",
+            "issuer": "Practical DevSecOps"
+          }
+        ],
+        "professional": [
+          {
+            "name": "ISC2 CSSLP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "Certified Kubernetes Security Specialist (CKS)",
+            "issuer": "CNCF"
+          },
+          {
+            "name": "GIAC GCSA",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "OffSec Web Expert (OSWE)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "CISSP-ISSEP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Contribute security fixes to open-source projects",
+        "Generate and sign SBOMs for your own repos",
+        "Set up a security.txt and disclosure policy for a project"
+      ],
+      "project": "Take an open-source app from zero to CRA-ready: threat model, secure pipeline, signed releases, SBOM, disclosure policy and a vulnerability-handling runbook.",
+      "related": [
+        "implementer",
+        "architect",
+        "pentester"
+      ],
+      "origin": "framework",
+      "originDetail": "US NICE Framework — Secure Software Development; UK CSC Secure System Development; reinforced by the EU CRA",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Secure Software Development · Software Security Assessment"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Secure Software Development · Software Security Assessment"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Secure System Development"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Secure Software Development · Software Security Assessment"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "P",
+          "text": "Security Engineer (partly)"
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Information security (SCTY) applied to software engineering (partly)"
+        }
+      }
+    },
+    {
+      "slug": "ai-security",
+      "name": "AI Security Engineer",
+      "short": "AI Security Engineer",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "pentester",
+        "researcher"
+      ],
+      "why": "Organisations are deploying LLMs and AI agents faster than they can secure them, and certification bodies launched dedicated AI security credentials in 2026. Workforce frameworks cover AI engineering and AI ethics, but not yet securing AI systems against attack.",
+      "altTitles": [
+        "AI Red Teamer",
+        "LLM Security Engineer",
+        "ML Security Engineer",
+        "AI Platform Security Engineer"
+      ],
+      "summary": "Secures AI systems — models, data, pipelines and agents — and tests them like an attacker.",
+      "mission": "Threat-models AI applications, red-teams LLMs and agents (prompt injection, data poisoning, tool abuse), secures the ML supply chain and builds guardrails and monitoring for AI in production.",
+      "skills": [
+        "OWASP Top 10 for LLM Applications and MITRE ATLAS",
+        "Prompt injection, jailbreaks and agent/MCP tool abuse",
+        "ML pipeline and model supply-chain security",
+        "Python and ML frameworks",
+        "Using AI to automate security work, safely"
+      ],
+      "deliverables": [
+        "AI threat models",
+        "AI red-team reports",
+        "Guardrail and monitoring designs"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA SecAI+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "GIAC AI Security Automation Engineer (GASAE)",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "EC-Council Certified Offensive AI Security Professional (COASP)",
+            "issuer": "EC-Council"
+          }
+        ],
+        "professional": [
+          {
+            "name": "OffSec AI Red Teamer (OSAI)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "GIAC AI Platform Security (GAIPS)",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "HTB Certified Offensive AI Expert (COAE)",
+            "issuer": "Hack The Box"
+          },
+          {
+            "name": "GIAC Offensive AI Analyst (GOAA)",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "Gandalf-style prompt-injection challenges and HTB's AI Red Teamer path",
+        "Attack a local LLM app built with an open model",
+        "Read OWASP GenAI Security Project and MITRE ATLAS case studies"
+      ],
+      "project": "Build a small RAG chatbot with tool access, red-team it against the OWASP LLM Top 10, then fix it and document before/after results.",
+      "related": [
+        "ai-governance",
+        "pentester",
+        "devsecops"
+      ],
+      "origin": "emerging",
+      "originDetail": "Generative and agentic AI adoption; new AI security certifications from OffSec, GIAC, CompTIA and others",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "AI/ML Specialist, AI Test & Evaluation Specialist — AI engineering roles that include some AI security (partly)"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "ai-governance",
+      "name": "AI Governance & Assurance Specialist",
+      "short": "AI Governance",
+      "category": "govern",
+      "baseProfiles": [
+        "legal-compliance",
+        "risk-manager",
+        "auditor"
+      ],
+      "why": "The EU AI Act introduces obligations for providers and deployers of AI systems, and ISO/IEC 42001 gives a certifiable AI management system. Employers need people who can turn both into working governance.",
+      "altTitles": [
+        "AI Compliance Officer",
+        "Responsible AI Lead",
+        "AI Risk Manager",
+        "AI Auditor"
+      ],
+      "summary": "Makes sure AI is used lawfully, safely and accountably across the organisation.",
+      "mission": "Classifies AI systems under the AI Act, runs AI risk and impact assessments, implements an AI management system (ISO/IEC 42001) and provides assurance to management, customers and regulators.",
+      "skills": [
+        "EU AI Act risk classes and obligations",
+        "ISO/IEC 42001 and ISO/IEC 23894 AI risk management",
+        "AI impact assessments and model documentation",
+        "Interplay with GDPR, NIS2 and the CRA",
+        "Auditing AI systems and suppliers"
+      ],
+      "deliverables": [
+        "AI system inventory and classification",
+        "AI risk and impact assessments",
+        "AI management system (AIMS) documentation"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "AIGP",
+            "issuer": "IAPP"
+          },
+          {
+            "name": "PECB ISO/IEC 42001 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "professional": [
+          {
+            "name": "ISACA Advanced in AI Security Management (AAISM)",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "PECB ISO/IEC 42001 Lead Auditor",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "ISACA Advanced in AI Audit (AAIA)",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CISM or CISSP (needed before AAISM) and CISA (needed before AAIA)",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Read the AI Act articles on prohibited and high-risk systems",
+        "Build an AI inventory for a company you know",
+        "Compare ISO/IEC 42001 Annex A with the NIST AI RMF"
+      ],
+      "project": "For a fictitious company using five AI tools, produce an AI inventory, AI Act classification, one AI impact assessment and an ISO/IEC 42001 gap analysis.",
+      "related": [
+        "legal-compliance",
+        "risk-manager",
+        "ai-security"
+      ],
+      "origin": "framework",
+      "originDetail": "US DoD DCWF — AI Risk & Ethics Specialist work role; reinforced by the EU AI Act and ISO/IEC 42001",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Cybersecurity Policy and Planning"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "AI Risk & Ethics Specialist (Data/AI workforce element)"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "P",
+          "text": "Adapted from NICE: Cybersecurity Policy and Planning"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "AI and data ethics (AIDE)"
+        }
+      }
+    },
+    {
+      "slug": "integrated-compliance",
+      "name": "EU Digital Regulation & Integrated Compliance Officer",
+      "short": "Integrated Compliance Officer",
+      "category": "govern",
+      "baseProfiles": [
+        "legal-compliance",
+        "ciso",
+        "auditor"
+      ],
+      "why": "Organisations now face NIS2, DORA, the CRA, the AI Act, GDPR, the Data Act, CER and eIDAS 2 at the same time. The EU itself is pushing to consolidate them — the Digital Omnibus proposes a single entry point for incident reporting — so employers need people who see the whole rulebook, not one law.",
+      "altTitles": [
+        "Digital Compliance Officer",
+        "Regulatory GRC Lead",
+        "Head of Digital Regulation",
+        "Integrated Compliance Manager"
+      ],
+      "summary": "Turns the horizontal EU digital rulebook into one coherent control set and reporting process.",
+      "mission": "Maps overlapping obligations across EU digital laws, builds a single control framework and evidence base, aligns incident reporting across regimes and advises management on regulatory change before it hits.",
+      "skills": [
+        "NIS2, DORA, CRA, AI Act, GDPR, Data Act, CER and eIDAS 2",
+        "Cross-framework control mapping (ISO/IEC 27001, 27701, 42001, 22301)",
+        "Unified incident reporting and regulator communication",
+        "Horizon scanning: Digital Omnibus, Cybersecurity Act 2",
+        "Management-body training (NIS2 Art. 20)"
+      ],
+      "deliverables": [
+        "Regulatory applicability matrix",
+        "Unified control framework and evidence map",
+        "Single incident-reporting procedure"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "PECB NIS 2 Directive Lead Implementer",
+            "issuer": "PECB"
+          },
+          {
+            "name": "CIPP/E",
+            "issuer": "IAPP"
+          }
+        ],
+        "professional": [
+          {
+            "name": "AIGP",
+            "issuer": "IAPP"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          },
+          {
+            "name": "CDPSE",
+            "issuer": "ISACA"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CGEIT",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "ISC2 CGRC",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Auditor",
+            "issuer": "PECB"
+          }
+        ]
+      },
+      "practice": [
+        "Build a one-page matrix: which EU acts apply to five different company types",
+        "Track the Digital Omnibus and Cybersecurity Act 2 legislative files",
+        "Write one incident-reporting flow that satisfies NIS2, GDPR and DORA at once"
+      ],
+      "project": "For a fictitious fintech that also ships an IoT product and uses AI, map every applicable EU act, build a unified control set and design one incident-reporting process covering all regimes.",
+      "related": [
+        "legal-compliance",
+        "ai-governance",
+        "supply-chain-risk"
+      ],
+      "origin": "regulation",
+      "originDetail": "NIS2, DORA, GDPR and the Digital Omnibus single reporting point",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Cybersecurity Policy and Planning · Privacy Compliance"
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Policy and Planning · Privacy Compliance"
+        },
+        "uk": {
+          "level": "P",
+          "text": "Cyber Security Governance & Risk Management"
+        },
+        "ca": {
+          "level": "P",
+          "text": "Adapted from NICE: Cybersecurity Policy and Planning · Privacy Compliance"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "P",
+          "text": "Governance, Risk and Control sub-track (partly)"
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Information assurance (INAS), Information security (SCTY) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "supply-chain-risk",
+      "name": "ICT Supply Chain & Third-Party Risk Manager",
+      "short": "Supply Chain Risk Manager",
+      "category": "govern",
+      "baseProfiles": [
+        "risk-manager",
+        "auditor"
+      ],
+      "why": "NIS2 makes supply-chain security a mandatory risk measure, DORA requires a register of ICT third-party arrangements, and the proposed Cybersecurity Act 2 adds an EU framework for high-risk suppliers. Supplier risk has become a discipline of its own.",
+      "altTitles": [
+        "Third-Party Risk Manager",
+        "Vendor Risk Analyst",
+        "ICT Supply Chain Security Lead",
+        "Secure Procurement Advisor"
+      ],
+      "summary": "Assesses and controls the risk that comes in through suppliers, cloud providers and the software supply chain.",
+      "mission": "Runs supplier due diligence and monitoring, embeds security into procurement and contracts, maintains ICT third-party registers and plans exit and concentration risk — including geopolitical, non-technical risk.",
+      "skills": [
+        "Supplier security assessment and monitoring",
+        "Security clauses in procurement and contracts",
+        "DORA register of information and concentration risk",
+        "SBOM and software supply-chain review",
+        "Geopolitical / high-risk supplier analysis"
+      ],
+      "deliverables": [
+        "Third-party risk methodology and register",
+        "Supplier assessments",
+        "Secure procurement guidelines and contract clauses"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Certified Third Party Risk Professional (CTPRP)",
+            "issuer": "Shared Assessments"
+          },
+          {
+            "name": "PECB ISO 28000 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CRISC",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "Certified Third Party Risk Assessor (CTPRA)",
+            "issuer": "Shared Assessments"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Assess three real SaaS vendors using only their public trust pages",
+        "Draft security clauses for a cloud contract",
+        "Read ENISA guidance on supply-chain security and the Cybersecurity Act 2 proposal"
+      ],
+      "project": "Build a third-party risk programme for a fictitious bank: tiering model, questionnaire, DORA-style register for ten suppliers, contract clauses and an exit plan for one critical provider.",
+      "related": [
+        "risk-manager",
+        "integrated-compliance",
+        "operational-resilience"
+      ],
+      "origin": "framework",
+      "originDetail": "US NICE Framework v2.2 — Cybersecurity Supply Chain Risk Management work role; reinforced by NIS2 and the CRA",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Cybersecurity Supply Chain Risk Management"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Supply Chain Risk Management"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Supplier management (SUPP), Information security (SCTY) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "operational-resilience",
+      "name": "Operational Resilience & Crisis Manager",
+      "short": "Resilience Manager",
+      "category": "govern",
+      "baseProfiles": [
+        "ciso",
+        "risk-manager",
+        "incident-responder"
+      ],
+      "why": "DORA (financial sector) and the CER Directive (critical entities) shift the question from 'are we secure?' to 'can we keep delivering critical services during a crisis?'. That requires business continuity, crisis management and cyber skills in one role.",
+      "altTitles": [
+        "Business Continuity Manager",
+        "Operational Resilience Lead",
+        "Crisis Management Lead",
+        "ICT Continuity Manager"
+      ],
+      "summary": "Keeps critical services running through cyber attacks, outages and physical disruption.",
+      "mission": "Identifies critical business services and impact tolerances, builds continuity and recovery plans, runs crisis exercises and resilience testing, and coordinates with regulators during major incidents.",
+      "skills": [
+        "Business impact analysis and impact tolerances",
+        "ISO 22301 business continuity",
+        "Crisis management and communication",
+        "Resilience testing and scenario exercises (incl. TLPT coordination)",
+        "DORA and CER requirements"
+      ],
+      "deliverables": [
+        "Business impact analysis",
+        "Continuity and recovery plans",
+        "Exercise and testing reports"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Certificate of the BCI (CBCI)",
+            "issuer": "BCI"
+          },
+          {
+            "name": "PECB ISO 22301 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "professional": [
+          {
+            "name": "Certified Business Continuity Professional (CBCP)",
+            "issuer": "DRI"
+          },
+          {
+            "name": "PECB DORA Lead Manager",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "Member of the BCI (MBCI)",
+            "issuer": "BCI"
+          },
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          }
+        ]
+      },
+      "practice": [
+        "Run a ransomware tabletop for a local organisation",
+        "Write a recovery plan for a service you rely on",
+        "Study published post-incident reviews of large outages"
+      ],
+      "project": "Define three critical services for a fictitious energy retailer, set impact tolerances, write their continuity plans and run and document a cyber-crisis exercise.",
+      "related": [
+        "ciso",
+        "supply-chain-risk",
+        "incident-responder"
+      ],
+      "origin": "regulation",
+      "originDetail": "DORA (financial sector) and the CER Directive (critical entities)",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "N",
+          "text": ""
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Continuity management (COPL)"
+        }
+      }
+    },
+    {
+      "slug": "product-conformity",
+      "name": "Product Cybersecurity Conformity Specialist",
+      "short": "Product Conformity Specialist",
+      "category": "govern",
+      "baseProfiles": [
+        "auditor",
+        "architect"
+      ],
+      "why": "The CRA's reporting duties started in September 2026 and full obligations apply from 11 December 2027. Harmonised standards (EN 40000 series, building on EN 18031 for radio equipment) and notified bodies are coming online — manufacturers need people who can prove conformity.",
+      "altTitles": [
+        "CRA Compliance Engineer",
+        "Product Compliance Manager",
+        "Conformity Assessment Engineer",
+        "Security Evaluator (EUCC)"
+      ],
+      "summary": "Proves that products with digital elements meet EU cybersecurity requirements before they reach the market.",
+      "mission": "Classifies products under the CRA, applies harmonised standards, prepares technical documentation and conformity assessments, works with notified bodies and evaluation labs, and runs vulnerability reporting duties.",
+      "skills": [
+        "CRA classification and conformity routes",
+        "Harmonised standards (EN 40000, EN 18031, IEC 62443-4-x)",
+        "Technical documentation and EU declaration of conformity",
+        "EU cybersecurity certification (EUCC)",
+        "CRA vulnerability and incident reporting"
+      ],
+      "deliverables": [
+        "Product classification and conformity plan",
+        "CRA technical documentation",
+        "Vulnerability-handling and reporting procedure"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Linux Foundation: Understanding the EU Cyber Resilience Act (LFEL1001)",
+            "issuer": "Linux Foundation"
+          },
+          {
+            "name": "ISA/IEC 62443 Cybersecurity Fundamentals Specialist",
+            "issuer": "ISA"
+          }
+        ],
+        "professional": [
+          {
+            "name": "ISA/IEC 62443 Design Specialist",
+            "issuer": "ISA"
+          },
+          {
+            "name": "ISC2 CSSLP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Auditor",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "Evaluator experience at an accredited lab or notified body (EUCC / Common Criteria)",
+            "kind": "other"
+          },
+          {
+            "name": "CISSP-ISSEP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Classify ten real products under CRA Annex III/IV",
+        "Read EN 18031-1 and compare it with CRA Annex I",
+        "Follow CEN/CENELEC JTC 13 standardisation updates"
+      ],
+      "project": "Take a fictitious smart-home device and produce its CRA classification, risk assessment, mapping to Annex I, technical documentation outline and a draft EU declaration of conformity.",
+      "related": [
+        "devsecops",
+        "auditor",
+        "integrated-compliance"
+      ],
+      "origin": "regulation",
+      "originDetail": "Cyber Resilience Act (CRA) and the Radio Equipment Directive",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Security Control Assessment · Systems Authorization"
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "Same NICE work role(s) adopted in DCWF: Security Control Assessment · Systems Authorization"
+        },
+        "uk": {
+          "level": "P",
+          "text": "Cyber Security Audit & Assurance"
+        },
+        "ca": {
+          "level": "P",
+          "text": "Adapted from NICE: Security Control Assessment · Systems Authorization"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Information assurance (INAS) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "defence-space",
+      "name": "Defence & Space Cybersecurity Specialist",
+      "short": "Defence & Space Security",
+      "category": "build",
+      "baseProfiles": [
+        "architect",
+        "implementer",
+        "risk-manager"
+      ],
+      "why": "European defence spending and EU defence-industrial programmes are growing fast, and space systems are now critical infrastructure. Both need cyber specialists who can work with classified information, weapon and satellite systems, and strict accreditation.",
+      "altTitles": [
+        "Defence Cybersecurity Engineer",
+        "Mission Systems Security Engineer",
+        "Space Cybersecurity Engineer",
+        "Security Accreditation Officer"
+      ],
+      "summary": "Secures defence, dual-use and space systems where failure has national-security consequences.",
+      "mission": "Engineers security into military, dual-use and satellite systems, manages classified information handling, supports security accreditation, and defends against state-level adversaries across ground, link and space segments.",
+      "skills": [
+        "Classified information handling and security accreditation",
+        "Systems security engineering for embedded and mission systems",
+        "Satellite and ground-segment threats (e.g. SPARTA framework)",
+        "Threat intelligence on state actors",
+        "Export control and dual-use awareness"
+      ],
+      "deliverables": [
+        "Security accreditation packages",
+        "System security requirements",
+        "Threat assessments for mission systems"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "GIAC GICSP",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CISSP-ISSEP",
+            "issuer": "ISC2"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP-ISSAP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "National, NATO or EU security clearance (role requirement, not a certification)",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Study the SPARTA space-attack framework",
+        "Analyse public reports on attacks against satellite operators",
+        "Join EU-funded defence or space research projects as a junior partner"
+      ],
+      "project": "Produce a threat model and security requirements for a fictitious small-satellite mission covering ground station, uplink/downlink and on-board software.",
+      "related": [
+        "ot-security",
+        "threat-intel",
+        "architect"
+      ],
+      "origin": "framework",
+      "originDetail": "US DoD Cyber Workforce Framework (DCWF) and NATO practice; EU defence and space programmes",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Systems Authorization · Secure Systems Development"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Cyberspace Effects and Cyber Enablers workforce elements"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "P",
+          "text": "Adapted from NICE: Systems Authorization · Secure Systems Development"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "transport-mobility",
+      "name": "Transport & Mobility Cybersecurity Specialist",
+      "short": "Transport & Mobility Security",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "risk-manager",
+        "auditor"
+      ],
+      "why": "Sector rules now mandate cybersecurity: EASA Part-IS has applied to most aviation organisations since 22 February 2026, UNECE R155/R156 require a cybersecurity management system for new vehicles, and NIS2 covers rail, maritime and road transport.",
+      "altTitles": [
+        "Automotive Cybersecurity Engineer",
+        "Aviation Information Security Manager (Part-IS)",
+        "Rail / Maritime Cybersecurity Specialist",
+        "Vehicle Security Engineer"
+      ],
+      "summary": "Secures vehicles, aircraft, vessels and the systems that move people and goods.",
+      "mission": "Implements sector security management systems (Part-IS, R155 CSMS), performs threat analysis and risk assessment for vehicles and transport systems, and integrates security with safety engineering.",
+      "skills": [
+        "ISO/SAE 21434 and UNECE R155/R156",
+        "EASA Part-IS ISMS integrated with safety management",
+        "TARA (threat analysis and risk assessment)",
+        "Safety–security co-engineering",
+        "Transport OT and connected-vehicle protocols (CAN, V2X)"
+      ],
+      "deliverables": [
+        "Cybersecurity management system (CSMS / Part-IS ISMS)",
+        "TARA reports",
+        "Security cases for type approval or oversight"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "ISA/IEC 62443 Cybersecurity Fundamentals Specialist",
+            "issuer": "ISA"
+          },
+          {
+            "name": "ISO/SAE 21434 automotive cybersecurity training (e.g. TÜV programmes)",
+            "kind": "other"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GICSP",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "GIAC GRID",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Build a CAN-bus lab with an inexpensive interface and simulator",
+        "Read EASA's Part-IS FAQs and acceptable means of compliance",
+        "Practise a TARA on a connected-car feature"
+      ],
+      "project": "Perform an ISO/SAE 21434 TARA for one connected-vehicle feature (e.g. remote unlock) and map the results to UNECE R155 requirements.",
+      "related": [
+        "ot-security",
+        "product-conformity",
+        "risk-manager"
+      ],
+      "origin": "regulation",
+      "originDetail": "EASA Part-IS (aviation), UNECE R155/R156 (vehicles) and NIS2 transport sector",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": "Operational Technology (OT) Cybersecurity Engineering"
+        },
+        "dcwf": {
+          "level": "N",
+          "text": "Same NICE work role(s) adopted in DCWF: Operational Technology (OT) Cybersecurity Engineering"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "P",
+          "text": "OT Cybersecurity Competency Framework (partly)"
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "health-medtech",
+      "name": "Health & Medical Device Cybersecurity Specialist",
+      "short": "Health & MedTech Security",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "risk-manager",
+        "legal-compliance"
+      ],
+      "why": "Hospitals are a top ransomware target, health is a NIS2 sector, and the MDR requires cybersecurity for medical devices. The European Health Data Space adds new data-sharing obligations — yet very few professionals understand both clinical and security needs.",
+      "altTitles": [
+        "Medical Device Security Engineer",
+        "Healthcare CISO",
+        "Clinical Systems Security Specialist",
+        "Health Data Protection Lead"
+      ],
+      "summary": "Protects patients by securing medical devices, hospital systems and health data.",
+      "mission": "Secures connected medical devices across their lifecycle, protects hospital networks and clinical systems, manages health-data protection and supports regulatory submissions for devices.",
+      "skills": [
+        "MDR cybersecurity requirements and IEC 81001-5-1",
+        "Medical device threat modelling and SBOMs",
+        "Hospital network segmentation and clinical OT",
+        "Health data protection under GDPR and EHDS",
+        "Patient-safety-aware incident response"
+      ],
+      "deliverables": [
+        "Device cybersecurity risk files",
+        "Hospital security architecture",
+        "Health-data protection impact assessments"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "ISC2 HCISPP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "Medical device cybersecurity certificate",
+            "issuer": "AAMI"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CIPP/E",
+            "issuer": "IAPP"
+          }
+        ]
+      },
+      "practice": [
+        "Read MDCG 2019-16 guidance on medical device cybersecurity",
+        "Analyse public advisories for infusion pumps or imaging systems",
+        "Volunteer with a hospital IT or security team"
+      ],
+      "project": "Produce a cybersecurity risk file and SBOM-based vulnerability plan for a fictitious connected insulin pump, aligned with IEC 81001-5-1.",
+      "related": [
+        "ot-security",
+        "product-conformity",
+        "legal-compliance"
+      ],
+      "origin": "regulation",
+      "originDetail": "Medical Device Regulation (MDR/IVDR), NIS2 health sector and the European Health Data Space",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "N",
+          "text": ""
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "digital-identity",
+      "name": "Digital Identity & Trust Services Specialist",
+      "short": "Digital Identity Specialist",
+      "category": "build",
+      "baseProfiles": [
+        "architect",
+        "auditor",
+        "implementer"
+      ],
+      "why": "Under eIDAS 2, every Member State must offer an EU Digital Identity Wallet by the end of 2026, and many regulated organisations must accept it about a year later. Identity is the new perimeter — and a new regulated market for trust services.",
+      "altTitles": [
+        "Identity & Access Architect",
+        "EUDI Wallet Integration Engineer",
+        "Trust Services Security Manager (QTSP)",
+        "IAM Engineer"
+      ],
+      "summary": "Designs and secures digital identity, authentication and trust services across the EU ecosystem.",
+      "mission": "Implements identity and access management, integrates EUDI Wallets and verifiable credentials, secures qualified trust services and signatures, and supports conformity assessment of trust service providers.",
+      "skills": [
+        "IAM, federation, OIDC and passkeys",
+        "EUDI Wallet architecture and verifiable credentials",
+        "Qualified trust services and electronic signatures",
+        "PKI and HSM operations",
+        "ETSI trust-service standards"
+      ],
+      "deliverables": [
+        "Identity architecture",
+        "Wallet integration designs",
+        "Trust-service security policies and audit evidence"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Certified Identity Professional (CIDPRO)",
+            "issuer": "IDPro"
+          },
+          {
+            "name": "Microsoft Identity and Access Administrator (SC-300)",
+            "issuer": "Microsoft"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "PECB ISO/IEC 27001 Lead Auditor",
+            "issuer": "PECB"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISA",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CISSP-ISSAP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Use the EUDI Wallet reference implementation in a lab",
+        "Set up a small PKI and issue certificates",
+        "Implement passkeys in a demo app"
+      ],
+      "project": "Build a demo relying-party service that accepts a verifiable credential from the EUDI Wallet reference implementation, and document its threat model.",
+      "related": [
+        "architect",
+        "implementer",
+        "integrated-compliance"
+      ],
+      "origin": "framework",
+      "originDetail": "UK Cyber Security Council — Identity & Access Management specialism; reinforced by eIDAS 2 and the EU Digital Identity Wallet",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "N",
+          "text": ""
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Identity & Access Management"
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Identity and access management (IAMT)"
+        }
+      }
+    },
+    {
+      "slug": "pqc-migration",
+      "name": "Post-Quantum Cryptography Migration Specialist",
+      "short": "PQC Migration Specialist",
+      "category": "build",
+      "baseProfiles": [
+        "architect",
+        "implementer",
+        "researcher"
+      ],
+      "why": "The EU coordinated PQC roadmap asks organisations to start the move to quantum-safe cryptography now, with high-risk systems first. Most organisations don't even know where their cryptography is — crypto inventory and agility are scarce skills.",
+      "altTitles": [
+        "Cryptography Engineer",
+        "Crypto-Agility Architect",
+        "PKI & Cryptography Lead"
+      ],
+      "summary": "Finds every use of cryptography in the organisation and moves it safely to quantum-resistant algorithms.",
+      "mission": "Builds a cryptographic inventory, assesses quantum risk, designs crypto-agile architectures and plans and tests the migration to post-quantum and hybrid schemes in protocols, PKI and products.",
+      "skills": [
+        "Applied cryptography and PKI",
+        "NIST PQC standards (ML-KEM, ML-DSA, SLH-DSA)",
+        "Cryptographic inventory and CBOM",
+        "Crypto-agility and hybrid TLS",
+        "Migration planning and risk prioritisation"
+      ],
+      "deliverables": [
+        "Cryptographic inventory (CBOM)",
+        "Quantum risk assessment",
+        "PQC migration roadmap"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "No mature vendor-neutral PQC certification yet — prove skills with projects",
+            "kind": "other"
+          },
+          {
+            "name": "CompTIA SecurityX (formerly CASP+)",
+            "issuer": "CompTIA"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "GIAC GDSA",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP-ISSAP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "Published research or open-source contributions (e.g. Open Quantum Safe)",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Build a hybrid post-quantum TLS test setup with Open Quantum Safe",
+        "Scan a codebase and produce a crypto inventory",
+        "Read the EU PQC roadmap and NIST FIPS 203/204/205"
+      ],
+      "project": "Inventory the cryptography of an open-source application, rank the quantum risk, and demonstrate a hybrid PQC key exchange in a test deployment.",
+      "related": [
+        "architect",
+        "researcher",
+        "implementer"
+      ],
+      "origin": "emerging",
+      "originDetail": "Quantum threat to today's encryption; EU coordinated roadmap for post-quantum migration",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "N",
+          "text": ""
+        },
+        "uk": {
+          "level": "P",
+          "text": "Cryptography & Communications Security — covers cryptography, not migration programmes specifically (partly)"
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "hybrid-threats",
+      "name": "Hybrid Threat & FIMI Analyst",
+      "short": "Hybrid Threat Analyst",
+      "category": "defend",
+      "baseProfiles": [
+        "threat-intel",
+        "researcher"
+      ],
+      "why": "Cyber attacks increasingly come bundled with disinformation, sabotage and foreign information manipulation and interference (FIMI). The EU and NATO treat hybrid threats as a top risk, yet no workforce framework has a role that combines cyber, OSINT and influence-operation analysis.",
+      "altTitles": [
+        "FIMI Analyst",
+        "Disinformation Analyst",
+        "Trust & Safety Investigator",
+        "Hybrid Threat Analyst"
+      ],
+      "summary": "Detects and analyses campaigns that combine cyber attacks with information manipulation.",
+      "mission": "Monitors and attributes coordinated influence operations, links them to cyber activity, supports platforms, governments and companies with evidence-based reports, and advises on resilience.",
+      "skills": [
+        "Advanced OSINT and social-media investigation",
+        "FIMI frameworks (DISARM, ABCDE)",
+        "Linking cyber incidents with information operations",
+        "Attribution and structured analysis",
+        "Clear reporting for policymakers"
+      ],
+      "deliverables": [
+        "Campaign analysis reports",
+        "Threat actor profiles",
+        "Resilience recommendations"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "GIAC GOSI",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "Certified Threat Intelligence Analyst (CTIA)",
+            "issuer": "EC-Council"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCTI",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "CREST Registered Threat Intelligence Analyst (CRTIA)",
+            "issuer": "CREST"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CREST Certified Threat Intelligence Manager (CCTIM)",
+            "issuer": "CREST"
+          },
+          {
+            "name": "Courses from Hybrid CoE or NATO StratCom COE",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Analyse a documented influence campaign using the DISARM framework",
+        "Practise OSINT with public verification challenges",
+        "Read EEAS reports on FIMI threats"
+      ],
+      "project": "Investigate a public, already-documented influence campaign and write an analysis linking narratives, infrastructure and any cyber activity, using DISARM.",
+      "related": [
+        "threat-intel",
+        "researcher",
+        "defence-space"
+      ],
+      "origin": "emerging",
+      "originDetail": "Geopolitical disinformation and hybrid campaigns against the EU",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "Cyberspace Intelligence workforce element (partly)"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "sovereign-cloud",
+      "name": "Cloud Security & Digital Sovereignty Specialist",
+      "short": "Cloud & Sovereignty Specialist",
+      "category": "build",
+      "baseProfiles": [
+        "architect",
+        "implementer",
+        "auditor"
+      ],
+      "why": "Almost every new system runs in the cloud, while EU organisations face growing pressure for data and operational sovereignty, EU cloud certification and resilience against non-EU dependencies.",
+      "altTitles": [
+        "Cloud Security Engineer",
+        "Cloud Security Architect",
+        "Sovereign Cloud Specialist",
+        "Cloud Auditor"
+      ],
+      "summary": "Secures cloud workloads and keeps data and operations under control in line with EU sovereignty requirements.",
+      "mission": "Designs and secures multi-cloud and sovereign-cloud environments, manages cloud identity, keys and posture, assesses providers against EU certification and sovereignty criteria, and plans exit strategies.",
+      "skills": [
+        "Cloud identity, network and key management",
+        "Cloud posture management and IaC security",
+        "Sovereignty: data location, jurisdiction, key control",
+        "Cloud certification and audits (EUCS, C5, ISO/IEC 27017)",
+        "Exit and portability planning (Data Act)"
+      ],
+      "deliverables": [
+        "Cloud security architecture",
+        "Provider sovereignty assessments",
+        "Cloud exit plans"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CCSK",
+            "issuer": "CSA"
+          },
+          {
+            "name": "Microsoft Azure Security Engineer (AZ-500)",
+            "issuer": "Microsoft"
+          }
+        ],
+        "professional": [
+          {
+            "name": "CCSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "AWS Certified Security – Specialty",
+            "issuer": "AWS"
+          },
+          {
+            "name": "GIAC GCLD",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "Certificate of Cloud Auditing Knowledge (CCAK)",
+            "issuer": "CSA"
+          },
+          {
+            "name": "CISSP-ISSAP",
+            "issuer": "ISC2"
+          }
+        ]
+      },
+      "practice": [
+        "Deploy the same app on a hyperscaler and an EU sovereign provider and compare controls",
+        "Use open-source tools (e.g. Prowler) for posture checks",
+        "Read the Data Act cloud-switching provisions"
+      ],
+      "project": "Design a sovereign-by-default architecture for a public-sector workload, including key control, data residency, provider assessment and an exit plan.",
+      "related": [
+        "architect",
+        "implementer",
+        "supply-chain-risk"
+      ],
+      "origin": "emerging",
+      "originDetail": "Demand for EU-controlled cloud and data sovereignty",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": "Cybersecurity Architecture"
+        },
+        "dcwf": {
+          "level": "N",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybersecurity Architecture"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": "Adapted from NICE: Cybersecurity Architecture"
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
+      "slug": "cybercrime-investigator",
+      "name": "Cybercrime Investigator",
+      "short": "Cybercrime Investigator",
+      "category": "defend",
+      "baseProfiles": [
+        "forensics",
+        "threat-intel"
+      ],
+      "why": "Cybercrime needs more than forensics: investigation, legal process and cross-border cooperation with law enforcement. NIST comprehensively revised its Cybercrime Investigation work role in December 2025.",
+      "altTitles": [
+        "Cybercrime Investigator",
+        "Financial Crime / Crypto Investigator",
+        "Law Enforcement Cyber Investigator",
+        "Fraud Investigator"
+      ],
+      "summary": "Investigates cyber-enabled crime from first report to evidence that holds up in court.",
+      "mission": "Leads investigations into ransomware, fraud and other cybercrime, traces cryptocurrency and infrastructure, works with prosecutors, CERTs and international partners, and preserves evidence for legal proceedings.",
+      "skills": [
+        "Investigation methodology and legal process",
+        "Cryptocurrency tracing",
+        "OSINT and infrastructure analysis",
+        "Evidence handling and chain of custody",
+        "Cross-border cooperation (Europol, Eurojust, MLATs)"
+      ],
+      "deliverables": [
+        "Investigation case files",
+        "Evidence packages for prosecution",
+        "Intelligence reports for partners"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Computer Hacking Forensic Investigator (CHFI)",
+            "issuer": "EC-Council"
+          },
+          {
+            "name": "GIAC GCFE",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCFA",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "Chainalysis Reactor Certification (CRC)",
+            "issuer": "Chainalysis"
+          }
+        ],
+        "expert": [
+          {
+            "name": "GIAC GREM",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "Law-enforcement specialist training (e.g. CEPOL / Europol) — sworn officers only",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Trace public ransomware payments on a blockchain explorer",
+        "Read Europol IOCTA reports",
+        "Practise OSINT investigations on public CTF challenges"
+      ],
+      "project": "Reconstruct a publicly documented ransomware case end-to-end: infrastructure, payments and timeline, written up as an investigation report.",
+      "related": [
+        "forensics",
+        "threat-intel",
+        "hybrid-threats"
+      ],
+      "origin": "framework",
+      "originDetail": "US NICE Framework — Investigation category",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Cybercrime Investigation · Digital Evidence Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Cybercrime Investigation · Digital Evidence Analysis"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "P",
+          "text": "Forensics Investigation sub-track (partly)"
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Digital forensics (DGFS) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "insider-threat",
+      "name": "Insider Threat Analyst",
+      "short": "Insider Threat Analyst",
+      "category": "defend",
+      "baseProfiles": [
+        "incident-responder",
+        "risk-manager"
+      ],
+      "why": "Insiders — malicious, negligent or compromised — are behind a large share of data breaches, and remote work and AI tools make the problem harder to see.",
+      "altTitles": [
+        "Insider Risk Analyst",
+        "Insider Threat Program Manager",
+        "Counter-Insider Threat Specialist"
+      ],
+      "summary": "Detects and reduces risk from people inside the organisation — malicious, careless or compromised.",
+      "mission": "Builds and runs an insider-risk programme, analyses behavioural and technical indicators, works with HR, legal and privacy teams, and investigates cases proportionately and lawfully.",
+      "skills": [
+        "User and entity behaviour analytics",
+        "Data loss prevention",
+        "Privacy-respecting monitoring (GDPR, works councils)",
+        "Case handling with HR and legal",
+        "Behavioural indicators and culture"
+      ],
+      "deliverables": [
+        "Insider-risk programme",
+        "Monitoring use cases with privacy assessments",
+        "Case reports"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "Insider Threat Program Manager Certificate",
+            "issuer": "SEI (Carnegie Mellon)"
+          }
+        ],
+        "professional": [
+          {
+            "name": "Insider Threat Vulnerability Assessor Certificate",
+            "issuer": "SEI (Carnegie Mellon)"
+          },
+          {
+            "name": "GIAC GCIH",
+            "issuer": "GIAC"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          }
+        ]
+      },
+      "practice": [
+        "Read the CERT Common Sense Guide to Mitigating Insider Threats",
+        "Design DLP rules in a lab tenant",
+        "Draft a privacy impact assessment for employee monitoring"
+      ],
+      "project": "Design an insider-risk programme for a fictitious EU company, including indicators, a DPIA for monitoring under GDPR and a case-handling procedure.",
+      "related": [
+        "incident-responder",
+        "legal-compliance",
+        "risk-manager"
+      ],
+      "origin": "framework",
+      "originDetail": "US NICE Framework — Insider Threat Analysis work role",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Insider Threat Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Insider Threat Analysis"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Security operations (SCAD) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "vulnerability-management",
+      "name": "Vulnerability Management Specialist",
+      "short": "Vulnerability Manager",
+      "category": "defend",
+      "baseProfiles": [
+        "incident-responder",
+        "implementer",
+        "pentester"
+      ],
+      "why": "With CRA reporting duties and record numbers of published vulnerabilities, finding, prioritising and fixing them across the whole estate is now a full-time discipline.",
+      "altTitles": [
+        "Vulnerability Analyst",
+        "Exposure Management Lead",
+        "PSIRT Coordinator",
+        "Patch Management Lead"
+      ],
+      "summary": "Finds, prioritises and drives the fixing of vulnerabilities across the whole estate.",
+      "mission": "Runs continuous scanning and asset discovery, prioritises using exploitability and business context, coordinates remediation and disclosure, and reports exposure to management.",
+      "skills": [
+        "Scanning and attack-surface management",
+        "Risk-based prioritisation (CVSS, EPSS, KEV)",
+        "Coordinated vulnerability disclosure",
+        "Remediation tracking and metrics",
+        "CRA and NIS2 vulnerability-handling duties"
+      ],
+      "deliverables": [
+        "Vulnerability management process",
+        "Exposure dashboards",
+        "Disclosure policy and advisories"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CompTIA CySA+",
+            "issuer": "CompTIA"
+          },
+          {
+            "name": "GIAC GEVA",
+            "issuer": "GIAC"
+          }
+        ],
+        "professional": [
+          {
+            "name": "OSCP+ (PEN-200)",
+            "issuer": "OffSec"
+          },
+          {
+            "name": "FIRST PSIRT / vulnerability coordination training",
+            "issuer": "FIRST",
+            "kind": "other"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISSP",
+            "issuer": "ISC2"
+          },
+          {
+            "name": "CISM",
+            "issuer": "ISACA"
+          }
+        ]
+      },
+      "practice": [
+        "Scan a home lab with OpenVAS/Greenbone",
+        "Prioritise a vulnerability list using EPSS and CISA KEV",
+        "Publish a security.txt and disclosure policy"
+      ],
+      "project": "Set up scanning for a small lab, prioritise findings with CVSS + EPSS + KEV, and present a 30-day remediation plan and exposure dashboard.",
+      "related": [
+        "devsecops",
+        "pentester",
+        "incident-responder"
+      ],
+      "origin": "framework",
+      "originDetail": "UK Cyber Security Council — Vulnerability Management specialism",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "Y",
+          "text": "Vulnerability Analysis"
+        },
+        "dcwf": {
+          "level": "Y",
+          "text": "Same NICE work role(s) adopted in DCWF: Vulnerability Analysis"
+        },
+        "uk": {
+          "level": "Y",
+          "text": "Vulnerability Management"
+        },
+        "ca": {
+          "level": "Y",
+          "text": "Adapted from NICE: Vulnerability Analysis"
+        },
+        "au": {
+          "level": "Y",
+          "text": "Vulnerability Assessor"
+        },
+        "sg": {
+          "level": "P",
+          "text": "Vulnerability Assessment and Penetration Testing sub-track (partly)"
+        },
+        "sfia": {
+          "level": "Y",
+          "text": "Vulnerability assessment (VUAS)"
+        }
+      }
+    },
+    {
+      "slug": "detection-engineer",
+      "name": "Detection Engineer",
+      "short": "Detection Engineer",
+      "category": "defend",
+      "baseProfiles": [
+        "incident-responder",
+        "implementer"
+      ],
+      "why": "Practitioners and job-market studies consistently name detection engineering as one of the roles still hiring, while generic SOC analyst work is being automated. Frameworks still fold it into incident response or security operations.",
+      "altTitles": [
+        "Detection & Response Engineer",
+        "Threat Detection Engineer",
+        "SIEM Content Engineer",
+        "Security Automation Engineer"
+      ],
+      "summary": "Builds, tests and maintains the detection logic that tells defenders an attack is happening.",
+      "mission": "Turns threat intelligence and attack techniques into tested detections, manages them as code, measures coverage against MITRE ATT&CK, reduces false positives and automates response.",
+      "skills": [
+        "Log pipelines and query languages (KQL, SPL, SQL)",
+        "Detection-as-code with Sigma, Git and CI/CD",
+        "MITRE ATT&CK coverage mapping",
+        "Attack simulation (Atomic Red Team) to test detections",
+        "Python and SOAR automation"
+      ],
+      "deliverables": [
+        "Tested detection rule library",
+        "ATT&CK coverage map",
+        "Automated response playbooks"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "Blue Team Level 1 (BTL1)",
+            "issuer": "Security Blue Team"
+          },
+          {
+            "name": "Microsoft Security Operations Analyst (SC-200)",
+            "issuer": "Microsoft"
+          }
+        ],
+        "professional": [
+          {
+            "name": "GIAC GCDA",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "OffSec Threat Hunter (OSTH)",
+            "issuer": "OffSec"
+          }
+        ],
+        "expert": [
+          {
+            "name": "GIAC GCIA",
+            "issuer": "GIAC"
+          },
+          {
+            "name": "GIAC GMON",
+            "issuer": "GIAC"
+          }
+        ]
+      },
+      "practice": [
+        "Write Sigma rules and test them with Atomic Red Team",
+        "Keep your detections in Git with automated tests",
+        "Contribute rules to the public SigmaHQ repository"
+      ],
+      "project": "Build a detection-as-code repo: 15 Sigma rules mapped to ATT&CK, automated tests with Atomic Red Team, CI that validates every rule and a coverage heat-map.",
+      "related": [
+        "incident-responder",
+        "threat-intel",
+        "implementer"
+      ],
+      "origin": "emerging",
+      "originDetail": "Practitioner discussions and job-market demand; every framework folds it into incident response or security operations",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Defensive Cybersecurity"
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "Same NICE work role(s) adopted in DCWF: Defensive Cybersecurity"
+        },
+        "uk": {
+          "level": "P",
+          "text": "Secure Operations"
+        },
+        "ca": {
+          "level": "P",
+          "text": "Adapted from NICE: Defensive Cybersecurity"
+        },
+        "au": {
+          "level": "P",
+          "text": "Intrusion Analyst (partly)"
+        },
+        "sg": {
+          "level": "P",
+          "text": "Security Operations sub-track (partly)"
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Security operations (SCAD), Threat intelligence (THIN) (partly)"
+        }
+      }
+    },
+    {
+      "slug": "grc-engineer",
+      "name": "GRC Engineer (Compliance-as-Code)",
+      "short": "GRC Engineer",
+      "category": "govern",
+      "baseProfiles": [
+        "legal-compliance",
+        "risk-manager",
+        "implementer"
+      ],
+      "why": "Practitioner discussion is shifting from 'GRC analyst' to 'GRC engineer': people who automate evidence, controls and reporting instead of maintaining spreadsheets. With NIS2, DORA, CRA and the AI Act stacking up, manual compliance does not scale.",
+      "altTitles": [
+        "Compliance Automation Engineer",
+        "Continuous Controls Monitoring Engineer",
+        "Trust Engineer",
+        "Security Compliance Engineer"
+      ],
+      "summary": "Automates governance, risk and compliance so controls are checked continuously, not once a year.",
+      "mission": "Encodes controls and policies as code, automates evidence collection from cloud and SaaS systems, maps one control set to many frameworks and feeds live compliance status to management, auditors and customers.",
+      "skills": [
+        "Policy- and compliance-as-code (OSCAL, Open Policy Agent)",
+        "APIs and scripting (Python) for evidence collection",
+        "Cloud and SaaS configuration knowledge",
+        "Multi-framework control mapping (ISO/IEC 27001, NIS2, DORA, SOC 2)",
+        "Trust centres and continuous controls monitoring"
+      ],
+      "deliverables": [
+        "Automated evidence pipelines",
+        "Machine-readable control catalogue",
+        "Live compliance dashboards and trust pages"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "PECB ISO/IEC 27001 Lead Implementer",
+            "issuer": "PECB"
+          },
+          {
+            "name": "AWS Certified Cloud Practitioner",
+            "issuer": "AWS"
+          }
+        ],
+        "professional": [
+          {
+            "name": "Certificate of Cloud Auditing Knowledge (CCAK)",
+            "issuer": "CSA"
+          },
+          {
+            "name": "ISC2 CGRC",
+            "issuer": "ISC2"
+          }
+        ],
+        "expert": [
+          {
+            "name": "CISA",
+            "issuer": "ISACA"
+          },
+          {
+            "name": "CRISC",
+            "issuer": "ISACA"
+          }
+        ]
+      },
+      "practice": [
+        "Write OPA policies that check cloud configuration against ISO/IEC 27001 controls",
+        "Explore NIST OSCAL and convert a control set into it",
+        "Automate one evidence item end-to-end (e.g. MFA status for all users)"
+      ],
+      "project": "Build an automated evidence pipeline that pulls five control proofs from a cloud tenant, maps them to ISO/IEC 27001 and NIS2 Art. 21 in OSCAL, and publishes a live compliance dashboard.",
+      "related": [
+        "integrated-compliance",
+        "legal-compliance",
+        "sovereign-cloud"
+      ],
+      "origin": "emerging",
+      "originDetail": "Practitioner discussions about compliance automation; no framework defines it yet",
+      "fw": {
+        "ecsf": {
+          "level": "N",
+          "text": ""
+        },
+        "nice": {
+          "level": "N",
+          "text": ""
+        },
+        "dcwf": {
+          "level": "N",
+          "text": ""
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "P",
+          "text": "Information assurance (INAS) (partly)"
+        }
+      }
+    }
+  ],
+  "trends2027": [
+    {
+      "title": "AI everywhere",
+      "text": "Every profile now needs AI literacy: securing AI systems, using AI assistants safely and understanding the EU AI Act (its AI-literacy obligation has applied since February 2025)."
+    },
+    {
+      "title": "Cyber Resilience Act",
+      "text": "CRA vulnerability and incident reporting applies from September 2026 and full obligations from December 2027 — product security and SBOM skills are in demand."
+    },
+    {
+      "title": "NIS2 in force across the EU",
+      "text": "Thousands of essential and important entities need people who can implement, audit and report on NIS2 measures, including in OT-heavy sectors like energy, water and manufacturing."
+    },
+    {
+      "title": "Post-quantum migration",
+      "text": "The EU coordinated PQC roadmap asks organisations to start moving to quantum-safe cryptography now, with high-risk systems first — crypto inventory is a new must-have skill."
+    },
+    {
+      "title": "OT and critical infrastructure",
+      "text": "Attacks on industrial systems keep rising, while very few professionals speak both engineering and security. OT security is one of the biggest talent gaps in Europe."
+    },
+    {
+      "title": "One rulebook, many laws",
+      "text": "The Digital Omnibus proposes a single entry point to 'report once, share many' across NIS2, GDPR, DORA, eIDAS, CER and the CRA — rewarding people who understand all regimes together."
+    },
+    {
+      "title": "Supply chain becomes geopolitics",
+      "text": "The proposed Cybersecurity Act 2 adds an EU framework for ICT supply-chain security and high-risk suppliers, turning vendor risk into a strategic, regulated discipline."
+    },
+    {
+      "title": "Digital identity goes live",
+      "text": "EU Digital Identity Wallets arrive by the end of 2026, with acceptance obligations following — creating demand for identity and trust-service specialists."
+    },
+    {
+      "title": "Defence, space and hybrid threats",
+      "text": "Defence investment is surging and hybrid campaigns mix cyber attacks with disinformation, opening roles that require clearance, OSINT and systems engineering."
+    }
+  ],
+  "regulations": [
+    {
+      "name": "NIS2 Directive",
+      "scope": "Essential and important entities in 18 sectors",
+      "status": "Applies through national law; enforcement ramping up across the EU",
+      "roles": [
+        "ciso",
+        "risk-manager",
+        "integrated-compliance",
+        "supply-chain-risk",
+        "incident-responder",
+        "auditor"
+      ]
+    },
+    {
+      "name": "AI Act",
+      "scope": "Providers and deployers of AI systems",
+      "status": "Phased application through 2026–2027; the Digital Omnibus on AI proposes changes — check the current timeline",
+      "roles": [
+        "ai-governance",
+        "ai-security",
+        "legal-compliance",
+        "integrated-compliance"
+      ]
+    },
+    {
+      "name": "Cyber Resilience Act (CRA)",
+      "scope": "Products with digital elements on the EU market",
+      "status": "Reporting from 11 Sep 2026, full application 11 Dec 2027",
+      "roles": [
+        "product-conformity",
+        "devsecops",
+        "ot-security"
+      ]
+    },
+    {
+      "name": "DORA",
+      "scope": "Financial entities and their critical ICT providers",
+      "status": "Applies since January 2025",
+      "roles": [
+        "operational-resilience",
+        "supply-chain-risk",
+        "pentester",
+        "ciso"
+      ]
+    },
+    {
+      "name": "GDPR & Data Act",
+      "scope": "Personal data; data access, sharing and cloud switching",
+      "status": "Both apply; the Digital Omnibus proposes targeted changes",
+      "roles": [
+        "legal-compliance",
+        "integrated-compliance",
+        "sovereign-cloud"
+      ]
+    },
+    {
+      "name": "CER Directive",
+      "scope": "Critical entities — physical and operational resilience",
+      "status": "Applies through national law",
+      "roles": [
+        "operational-resilience",
+        "ot-security",
+        "risk-manager"
+      ]
+    },
+    {
+      "name": "eIDAS 2",
+      "scope": "Digital identity wallets and trust services",
+      "status": "EUDI Wallets due end of 2026, broad acceptance obligations about a year later",
+      "roles": [
+        "digital-identity",
+        "architect"
+      ]
+    },
+    {
+      "name": "Cybersecurity Act 2 (proposal)",
+      "scope": "ENISA, EU certification and ICT supply-chain security",
+      "status": "Proposed January 2026; in legislative process",
+      "roles": [
+        "supply-chain-risk",
+        "product-conformity",
+        "sovereign-cloud"
+      ]
+    },
+    {
+      "name": "Digital Omnibus (proposal)",
+      "scope": "Simplification incl. single entry point for incident reporting",
+      "status": "In legislative process",
+      "roles": [
+        "integrated-compliance",
+        "incident-responder"
+      ]
+    },
+    {
+      "name": "EASA Part-IS & UNECE R155/R156",
+      "scope": "Aviation organisations; vehicle type approval",
+      "status": "Part-IS fully applicable since Feb 2026; R155/R156 apply to new vehicles",
+      "roles": [
+        "transport-mobility",
+        "ot-security"
+      ]
+    },
+    {
+      "name": "MDR / IVDR & EHDS",
+      "scope": "Medical devices and health data",
+      "status": "Apply / phasing in",
+      "roles": [
+        "health-medtech",
+        "legal-compliance"
+      ]
+    },
+    {
+      "name": "Defence & space programmes",
+      "scope": "European defence-industrial programmes, national security rules, space systems",
+      "status": "Rapidly growing investment",
+      "roles": [
+        "defence-space",
+        "hybrid-threats",
+        "threat-intel"
+      ]
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "European Cybersecurity Skills Framework (ECSF)",
+      "region": "European Union",
+      "steward": "ENISA",
+      "structure": "12 role profiles with tasks, skills, knowledge and e-CF competences",
+      "status": "Published 2022; reviewed by ENISA, incl. for AI",
+      "url": "https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework"
+    },
+    {
+      "name": "NICE Workforce Framework for Cybersecurity",
+      "region": "United States",
+      "steward": "NIST (SP 800-181 Rev. 1)",
+      "structure": "Work role categories, work roles, competency areas and task/knowledge/skill statements",
+      "status": "Components v2.2.0 (April 2026) added Cybersecurity Supply Chain Risk Management; v2.0.0 (2025) added OT Cybersecurity Engineering",
+      "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+    },
+    {
+      "name": "DoD Cyber Workforce Framework (DCWF)",
+      "region": "United States (defence)",
+      "steward": "US Department of Defense CIO (DoD 8140)",
+      "structure": "7 workforce elements and 70+ work roles, incl. data/AI, software engineering and cyber effects; tied to 8140 qualifications",
+      "status": "Actively maintained; aligned to NICE",
+      "url": "https://dodcio.defense.gov/Cyber-Workforce/DCWF/"
+    },
+    {
+      "name": "UK Cyber Security Council Professional Standards",
+      "region": "United Kingdom",
+      "steward": "UK Cyber Security Council (Royal Charter)",
+      "structure": "16 specialisms; titles Associate, Practitioner, Principal and Chartered",
+      "status": "Chartered titles awarded since 2023; adopted by UK government",
+      "url": "https://www.ukcybersecuritycouncil.org.uk"
+    },
+    {
+      "name": "Canadian Cyber Security Skills Framework",
+      "region": "Canada",
+      "steward": "Canadian Centre for Cyber Security",
+      "structure": "Work roles aligned with NICE concepts",
+      "status": "Published",
+      "url": "https://www.cyber.gc.ca"
+    },
+    {
+      "name": "ASD Cyber Skills Framework & ACS CyberPath",
+      "region": "Australia",
+      "steward": "Australian Signals Directorate; Australian Computer Society",
+      "structure": "Government skills framework; national CyberPath occupations and pathways frameworks in development",
+      "status": "CyberPath occupations framework consulted 2026; pathways framework planned for 2027",
+      "url": "https://cyberpath.acs.org.au"
+    },
+    {
+      "name": "Skills Framework for ICT & OT Cybersecurity Competency Framework",
+      "region": "Singapore",
+      "steward": "IMDA / Cyber Security Agency of Singapore",
+      "structure": "ICT job roles incl. cybersecurity track; dedicated OT cyber competency framework",
+      "status": "National accreditation framework for cyber professionals announced October 2026",
+      "url": "https://www.csa.gov.sg"
+    },
+    {
+      "name": "SFIA 9",
+      "region": "Global",
+      "steward": "SFIA Foundation",
+      "structure": "Generic digital skills and 7 levels of responsibility, incl. security skills",
+      "status": "Widely used to grade roles across countries",
+      "url": "https://sfia-online.org"
+    },
+    {
+      "name": "International Coalition on Cyber Security Workforces",
+      "region": "Global (Australia, Canada, Dubai, EU/ENISA, Ghana, Ireland, Japan, Singapore, UK, USA)",
+      "steward": "Joint government coalition",
+      "structure": "Shared terminology for work roles, TKS statements and competencies across national frameworks",
+      "status": "Common glossary published",
+      "url": "https://www.gov.uk/government/publications/international-coalition-on-cyber-security-workforces"
+    }
+  ],
+  "realityCheck": [
+    {
+      "title": "Certifications open doors, skills get the job",
+      "text": "Entry certificates like Security+ help you pass HR filters. Technical interviewers want proof you can do the work — that is why every role here has a portfolio project."
+    },
+    {
+      "title": "Choose a lane",
+      "text": "Sending one CV to SOC, GRC, pentest, privacy and cloud roles signals no direction. Pick one profile, then aim every application and project at it."
+    },
+    {
+      "title": "IT experience still counts",
+      "text": "Many people still enter through help desk, system administration, networking or development. Security is easier to learn once you know what you are securing."
+    },
+    {
+      "title": "Be selective with expensive certs",
+      "text": "The most expensive certificate does not get you the salary or the role right away. Start at the entry level for your direction, for example CEH AI for penetration testing, and build experience before advanced ones such as OSCP+."
+    },
+    {
+      "title": "Where demand holds up",
+      "text": "Detection engineering, cloud security, identity, application security, GRC (increasingly automated) and AI security keep hiring, while generic entry-level SOC work is shrinking under automation."
+    },
+    {
+      "title": "Let your employer pay for premium training",
+      "text": "SANS/GIAC courses are excellent but costly. Use free and low-cost labs first, and ask employers to fund premium training once you are hired."
+    }
+  ],
+  "origins": {
+    "ecsf": {
+      "label": "EU ECSF",
+      "desc": "One of the 12 official role profiles in the European Cybersecurity Skills Framework.",
+      "stat": "roles from the EU ECSF"
+    },
+    "framework": {
+      "label": "Other national framework",
+      "desc": "Not one of the 12 ECSF profiles, but a dedicated role in at least one other national framework: US NICE, US DoD DCWF, UK Cyber Security Council, Canada, Australia or Singapore.",
+      "stat": "roles from other national frameworks"
+    },
+    "regulation": {
+      "label": "Regulation-driven",
+      "desc": "Created by new EU obligations (NIS2, DORA, CRA, eIDAS 2, MDR, EASA Part-IS and others). Other frameworks cover it only partly or not at all.",
+      "stat": "roles driven by new EU regulation"
+    },
+    "emerging": {
+      "label": "Emerging role",
+      "desc": "Comes from technology shifts and hiring demand seen in job ads and practitioner discussions. No framework defines it as a dedicated role yet; expect it in future framework updates.",
+      "stat": "emerging roles"
+    }
+  },
+  "frameworkKeys": [
+    {
+      "key": "ecsf",
+      "label": "EU · ENISA ECSF",
+      "short": "EU ECSF",
+      "url": "https://www.enisa.europa.eu/topics/cybersecurity-education/european-cybersecurity-skills-framework",
+      "unit": "role profile"
+    },
+    {
+      "key": "nice",
+      "label": "US · NICE Framework",
+      "short": "US NICE",
+      "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+      "unit": "work role"
+    },
+    {
+      "key": "dcwf",
+      "label": "US · DoD DCWF",
+      "short": "US DCWF",
+      "url": "https://dodcio.defense.gov/Cyber-Workforce/DCWF/",
+      "unit": "work role"
+    },
+    {
+      "key": "uk",
+      "label": "UK · Cyber Security Council",
+      "short": "UK CSC",
+      "url": "https://www.ukcybersecuritycouncil.org.uk",
+      "unit": "specialism"
+    },
+    {
+      "key": "ca",
+      "label": "Canada · Cyber Security Skills Framework",
+      "short": "Canada",
+      "url": "https://www.cyber.gc.ca/en/education-community/cyber-skills-development/canadian-cyber-security-skills-framework",
+      "unit": "work role / category"
+    },
+    {
+      "key": "au",
+      "label": "Australia · ASD Cyber Skills Framework",
+      "short": "Australia",
+      "url": "https://www.asd.gov.au/careers/how-apply/cyber-skills-framework",
+      "unit": "role"
+    },
+    {
+      "key": "sg",
+      "label": "Singapore · SFw for ICT / OTCCF",
+      "short": "Singapore",
+      "url": "https://imda.gov.sg/how-we-can-help/techskills-accelerator-tesa/skills-framework-for-infocomm-technology-sfw-for-ict",
+      "unit": "job role / sub-track"
+    },
+    {
+      "key": "sfia",
+      "label": "Global · SFIA 9",
+      "short": "SFIA 9",
+      "url": "https://sfia-online.org/en/sfia-9/sfia-views/information-and-cyber-security-ex/skills-for-security-professionals",
+      "unit": "skill (not a role)"
+    },
+    {
+      "key": "coalition",
+      "label": "Global · International Coalition members",
+      "short": "Coalition",
+      "url": "https://www.gov.uk/government/publications/international-coalition-on-cyber-security-workforces",
+      "unit": "derived"
+    }
+  ]
+}

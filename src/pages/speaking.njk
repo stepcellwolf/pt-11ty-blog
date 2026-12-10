@@ -1,0 +1,83 @@
+---
+layout: page
+title: Speaking
+description: Talks, presentations and panels by Predrag Tasevski, newest first, with past teaching.
+permalink: /speaking/
+dataFiles:
+  - _data/talks.json
+  - _data/teaching.json
+eleventyNavigation:
+  key: Speaking
+  order: 4
+---
+
+<p><a href="#teaching">Past teaching</a></p>
+
+<div class="prose prose-lg dark:prose-invert max-w-none">
+  <div class="container py-6">
+
+  {% set current_year = "" %}
+
+  <div class="flex-col">
+
+    {% for talk in talks | reverse %}
+      {% if talk.date %}
+        {% set year = talk.date | slice(-4) %}
+      {% else %}
+        {% set year = "Unknown" %}
+      {% endif %}
+
+      {% if year != current_year %}
+        {% if not loop.first %}
+          </div> <!-- close previous year's flex row -->
+        {% endif %}
+
+        <!-- Year heading -->
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100 mt-6 mb-3">
+          {{ year }}
+        </h2>
+
+        <!-- Talks row for this year -->
+        <div class="flex flex-wrap gap-4">
+        {% set current_year = year %}
+      {% endif %}
+
+      <!-- Talk card -->
+      <div class="flex-1 min-w-[250px] border dark:border-gray-700 rounded p-4">
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-1">
+          {{ talk.title }}
+        </h3>
+        <div class="text-sm text-gray-500 dark:text-gray-400 mb-2">
+          {{ talk.date }}{% if talk.location %} · {{ talk.location }}{% endif %}
+        </div>
+        {% if talk.description %}
+        <p class="text-gray-500 dark:text-gray-400">{{ talk.description }}</p>
+        {% endif %}
+      </div>
+
+      {% if loop.last %}
+        </div> <!-- close last year's flex row -->
+      {% endif %}
+    {% endfor %}
+
+    </div>
+  </div>
+
+</div>
+
+<h2 id="teaching">Past teaching</h2>
+
+{% for teach in teaching %}
+<div class="not-prose border dark:border-gray-700 rounded p-4 mb-4">
+  <h3 class="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-1">
+    {% if teach.href %}<a href="{{ teach.href }}" target="_blank" rel="noopener noreferrer">{{ teach.title }}</a>{% else %}{{ teach.title }}{% endif %}
+  </h3>
+  <div class="text-sm text-gray-500 dark:text-gray-400 mb-2">
+    {{ teach.date }}{% if teach.location %} · {{ teach.location }}{% endif %}
+  </div>
+  {% if teach.description %}<p class="text-gray-500 dark:text-gray-400">{{ teach.description }}</p>{% endif %}
+</div>
+{% endfor %}
+
+<h2>Invite me</h2>
+<p>For a talk or a training for your team, <a href="mailto:pece@predragtasevski.com">write me an email</a>.</p>

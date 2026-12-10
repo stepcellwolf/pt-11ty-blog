@@ -605,3 +605,129 @@ img {
     transition: all 0.2s ease;
   }
 }
+
+/* Desktop navigation takes over at 80rem (Tailwind xl). The unlayered
+   `button { display: inline-flex }` rule above beats the `xl:hidden` utility. */
+@media (min-width: 80rem) {
+  button[data-mobile-menu-button] {
+    display: none;
+  }
+}
+
+/* ========================================
+   HOMEPAGE REDESIGN: header, footer, page blocks.
+   Unlayered on purpose, so these beat the element rules above.
+   Links carry .nav-link or .btn to stay out of the global link styles.
+   ======================================== */
+:root {
+  --hp-ink: #0f172a; --hp-body: #334155; --hp-muted: #5b6678; --hp-blue: #1e40af;
+  --hp-bg: #fafafa; --hp-surface: #ffffff; --hp-line: #e5e7eb; --hp-soft: #f1f5f9;
+}
+html.dark {
+  --hp-ink: #f3f4f6; --hp-body: #d1d5db; --hp-muted: #9ca3af; --hp-blue: #93c5fd;
+  --hp-bg: #111827; --hp-surface: #1f2937; --hp-line: #374151; --hp-soft: #273244;
+}
+
+.site-header nav.container, nav.container[aria-label="Breadcrumb"], .site-footer > .container { max-width: 70rem; padding-inline: 1.25rem; }
+.site-nav-desktop { margin-left: auto; margin-right: 0.75rem; }
+.site-logo { font-size: 1.25rem; font-weight: 700; color: var(--hp-ink); white-space: nowrap; }
+.site-nav { display: flex; align-items: center; gap: 0.25rem; list-style: none; margin: 0; padding: 0; }
+.site-nav-link { display: flex; align-items: center; min-height: 44px; padding: 0.5rem 0.75rem; border-radius: 0.5rem; font-size: 0.9rem; font-weight: 500; color: var(--hp-body); white-space: nowrap; }
+.site-nav-link:hover { color: var(--hp-ink); background: var(--hp-soft); text-decoration: none; }
+.site-nav-link[aria-current="page"] { color: var(--hp-blue); background: var(--hp-soft); }
+.site-nav .site-nav-cta, .site-nav .site-nav-cta[aria-current="page"] { margin-left: 0.5rem; padding-inline: 1.1rem; background: #1e40af; color: #fff; }
+.site-nav .site-nav-cta:hover { background: #1e3a8a; color: #fff; }
+.site-nav-mobile { flex-direction: column; align-items: stretch; padding: 0.5rem 0 0.75rem; }
+.site-nav-mobile .site-nav-cta { margin: 0.5rem 0 0; justify-content: center; }
+
+.site-footer { border-top: 1px solid var(--hp-line); background: var(--hp-surface); font-size: 0.875rem; }
+.site-footer p { margin: 0; color: var(--hp-muted); }
+.site-footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.site-footer-sign { display: flex; align-items: center; gap: 0.9rem; }
+.site-footer-sign img { border-radius: 0; flex-shrink: 0; }
+.site-footer .site-footer-motto { font-style: italic; color: var(--hp-ink); }
+.site-footer-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+.site-footer-link { color: var(--hp-muted); }
+.site-footer-links .site-footer-link { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer-link:hover { color: var(--hp-ink); }
+.site-footer .site-footer-privacy { margin-top: 1.5rem; font-size: 0.8rem; }
+
+.hp { background: var(--hp-bg); }
+.hp-band { padding: 4rem 0; }
+.hp-band-surface { background: var(--hp-surface); border-block: 1px solid var(--hp-line); }
+html.dark .hp .hp-band-surface { background: #0f172a; }
+.hp-wrap { width: 100%; max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+.hp-split { display: grid; gap: 2.5rem; align-items: center; }
+.hp h1, .hp h2, .hp h3, .hp p { margin: 0; }
+.hp h1 { font-size: clamp(2.1rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; color: var(--hp-ink); }
+.hp h2 { font-size: clamp(1.6rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.015em; color: var(--hp-ink); }
+.hp h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.35; color: var(--hp-ink); }
+.hp p { color: var(--hp-body); }
+.hp .hp-eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--hp-blue); }
+.hp .hp-lead { margin-top: 1.25rem; font-size: 1.125rem; max-width: 34rem; }
+.hp .hp-text { margin-top: 1rem; max-width: 40rem; }
+.hp .hp-small { margin-top: 1rem; font-size: 0.9rem; color: var(--hp-muted); }
+.hp-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+a.hp-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0.7rem 1.25rem; border-radius: 0.5rem; border: 1px solid transparent; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+a.hp-btn-primary { background: #1e40af; color: #fff; }
+a.hp-btn-primary:hover { background: #1e3a8a; color: #fff; }
+a.hp-btn-secondary { background: var(--hp-surface); border-color: var(--hp-line); color: var(--hp-ink); }
+a.hp-btn-secondary:hover { border-color: var(--hp-muted); color: var(--hp-ink); }
+a.hp-btn-dark { background: var(--hp-ink); color: var(--hp-surface); }
+a.hp-btn-dark:hover { color: var(--hp-surface); opacity: 0.9; }
+a.hp-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--hp-blue); }
+a.hp-link:hover { color: var(--hp-blue); text-decoration: underline; }
+
+.hp-portrait { display: block; width: 100%; max-width: 24rem; height: auto; margin: 0 auto; border-radius: 1rem; }
+.hp-spoken { margin-top: 2.25rem; }
+.hp-spoken ul { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.hp-spoken li { padding: 0.4rem 0.75rem; border-radius: 0.375rem; background: var(--hp-soft); font-size: 0.85rem; font-weight: 600; color: var(--hp-body); }
+
+.hp-cards { display: grid; gap: 1rem; }
+.hp-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; padding: 1.5rem; border: 1px solid var(--hp-line); border-radius: 0.75rem; background: var(--hp-surface); }
+.hp-band-surface .hp-card { background: var(--hp-bg); }
+.hp-card-featured { border: 2px solid var(--hp-blue); }
+.hp .hp-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hp-muted); }
+.hp .hp-card-date { font-size: 0.85rem; color: var(--hp-muted); }
+.hp-card h3 a { color: inherit; }
+.hp-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.hp-card h3 a:hover { color: var(--hp-blue); text-decoration: none; }
+.hp-card > a.hp-link { margin-top: auto; }
+
+.hp-product { display: grid; gap: 2rem; align-items: center; padding: 1.75rem; border: 1px solid var(--hp-line); border-radius: 1rem; background: var(--hp-surface); }
+.hp-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.hp-fact { padding: 1.25rem; border-radius: 0.75rem; background: var(--hp-soft); }
+.hp .hp-fact strong { display: block; font-size: 1.4rem; color: var(--hp-ink); }
+.hp .hp-fact span { font-size: 0.85rem; color: var(--hp-muted); }
+
+.hp-mentor { display: grid; overflow: hidden; border-radius: 1rem; background: #0f172a; }
+html.dark .hp-mentor { background: #1e293b; }
+.hp-mentor-photo { display: block; width: 100%; height: 100%; max-height: 28rem; object-fit: cover; object-position: center 60%; border-radius: 0; }
+.hp-mentor-body { align-self: center; padding: 2rem; }
+.hp .hp-mentor h2 { color: #fff; }
+.hp .hp-mentor p { color: #cbd5e1; }
+.hp .hp-mentor .hp-eyebrow { color: #93c5fd; margin-bottom: 0.75rem; }
+.hp .hp-mentor a.hp-btn-light { background: #fff; color: #0f172a; }
+.hp .hp-mentor a.hp-link { color: #fff; }
+
+.hp-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.hp-contact .hp-actions { margin-top: 0; }
+
+@media (min-width: 48rem) {
+  .hp-cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hp-cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 64rem) {
+  .hp-hero { grid-template-columns: 1.15fr 0.85fr; }
+  .hp-posts { grid-template-columns: 18rem 1fr; align-items: start; }
+  .hp-product { grid-template-columns: 1.4fr 1fr; padding: 2.5rem; }
+  .hp-mentor { grid-template-columns: 2fr 3fr; }
+  .hp-mentor-photo { max-height: none; aspect-ratio: 3 / 4; }
+  .hp-mentor-body { padding: 3rem; }
+}
+
+/* Tap targets of at least 44px for the header name and the links in footer text */
+.site-logo { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer p a { padding-block: 0.9375rem; }
+
+.hp .hp-quote { margin-top: 1rem; font-style: italic; font-weight: 600; color: var(--hp-ink); }
