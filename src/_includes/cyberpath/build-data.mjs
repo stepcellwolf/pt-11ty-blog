@@ -175,7 +175,25 @@ export function build(data) {
   })).sort(byName);
   const certIssuers = [...new Set(certifications.map((c) => c.issuer))]
     .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }))
-    .map((name) => ({ name, url: data.issuers[name], certs: certifications.filter((c) => c.issuer === name) }));
+    .map((name) => ({ name, fullName: (data.issuerNames || {})[name] || "", url: data.issuers[name], certs: certifications.filter((c) => c.issuer === name) }));
+
+  // Figures for the Stats page
+  const bars = (rows) => {
+    const max = Math.max(1, ...rows.map((r) => r.value));
+    return rows.map((r) => ({ ...r, percent: Math.round((r.value / max) * 100) }));
+  };
+  const top = (rows) => bars([...rows].sort((a, b) => b.value - a.value || a.label.localeCompare(b.label)).slice(0, 10));
+  const roleStats = {
+    added: profiles.filter((p) => ["regulation", "emerging"].includes(p.origin)).length,
+    byCategory: bars(categories.map((c) => ({ label: c.name, value: c.count }))),
+    byOrigin: bars(Object.values(origins).map((o) => ({ label: o.label, value: o.count }))),
+    byStage: bars(STAGES_WITH_CERTS.map((id) => ({
+      label: stageInfo[id].name,
+      value: new Set(profiles.flatMap((p) => p.certs[id]).filter((c) => c.kind !== "other").map((c) => c.name)).size,
+    }))),
+    topIssuers: top(certIssuers.map((g) => ({ label: g.name, value: g.certs.length }))),
+    topCerts: top(certifications.map((c) => ({ label: c.name, value: c.count }))),
+  };
 
   // Compact data for the certification matcher (embedded as JSON on the certifications page).
   const matcher = {
@@ -190,6 +208,6 @@ export function build(data) {
   const matcherJson = JSON.stringify(matcher).replace(/</g, "\\u003c");
 
   return { ...data, profiles, foundation, origins, frameworkKeys, categories, categoryNames, frameworkCount,
-    certifications, certIssuers, matcherJson };
+    certifications, certIssuers, matcherJson, roleStats };
 }
 

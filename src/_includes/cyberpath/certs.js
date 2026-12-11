@@ -145,10 +145,16 @@
   clear.addEventListener('click', function () { held = {}; showAll = false; save(); render(); });
 
   // Search
+  // "(ISC)²", "isc2" and "Hack The Box" or "hackthebox" should all find the same thing
+  function plain(s) { return s.toLowerCase().normalize('NFKD').replace(/[()\-,.]/g, ''); }
+  items.forEach(function (li) {
+    var text = plain(li.getAttribute('data-search'));
+    li._text = text + ' ' + text.replace(/\s+/g, '');
+  });
   function search() {
-    var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0;
+    var terms = plain(q.value).trim().split(/\s+/).filter(Boolean), shown = 0;
     items.forEach(function (li) {
-      var hit = terms.every(function (t) { return li.getAttribute('data-search').indexOf(t) !== -1; });
+      var hit = terms.every(function (t) { return li._text.indexOf(t) !== -1; });
       li.hidden = !hit; if (hit) shown++;
     });
     groups.forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
