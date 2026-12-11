@@ -7,7 +7,7 @@ eleventyNavigation:
   parent: Mentoring
   hidden: true
 ---
-{%- from "cyberpath/macros.njk" import certList, badge, fwTags -%}
+{%- from "cyberpath/macros.njk" import certList, badge, fwTags, kofi -%}
 {%- set cp = cyberpath -%}
 {%- set s = cp.settings -%}
 <link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
@@ -27,7 +27,7 @@ eleventyNavigation:
       <div><strong>{{ cp.frameworkCount }}</strong><span>frameworks compared</span></div>
       <div><strong>{{ cp.stages | length }}</strong><span>career stages</span></div>
     </div>
-    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="#roles">Explore the roles</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/">Find roles by certification</a></p>
+    <p><a class="cp-btn" href="#waitlist">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="#roles">Explore the roles</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/">Find roles by certification</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}reference/">Reference tables</a></p>
   </header>
 
   <section class="cp-section" aria-labelledby="cp-why">
@@ -47,7 +47,7 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-reality">
     <h2 id="cp-reality">Reality check from the community</h2>
-    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds.</p>
+    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
     <div class="cp-grid">
       {%- for r in cp.realityCheck %}
       <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
@@ -97,68 +97,10 @@ eleventyNavigation:
     </div>
   </section>
 
-  <section class="cp-section" id="regulations" aria-labelledby="cp-regs">
-    <h2 id="cp-regs">EU regulation map: which law creates which roles</h2>
-    <p>Regulation is the strongest driver of cybersecurity hiring in Europe. Use this map to see where demand comes from and which roles each law needs.</p>
-    <div class="cp-table-wrap">
-      <table class="cp-table">
-        <thead><tr><th scope="col">Regulation</th><th scope="col">Who it affects</th><th scope="col">Status</th><th scope="col">Roles in demand</th></tr></thead>
-        <tbody>
-          {%- for r in cp.regulations %}
-          <tr>
-            <th scope="row">{{ r.name }}</th>
-            <td>{{ r.scope }}</td>
-            <td>{{ r.status }}</td>
-            <td>{%- for slug in r.roles %}{% for q in cp.profiles %}{% if q.slug == slug %}<a class="cp-chip" href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a>{% endif %}{% endfor %}{% endfor %}</td>
-          </tr>
-          {%- endfor %}
-        </tbody>
-      </table>
-    </div>
-    <p class="cp-note">Status as of {{ s.lastReviewed }}. Proposals can change during the legislative process.</p>
-  </section>
-
-  <section class="cp-section" id="global" aria-labelledby="cp-global">
-    <h2 id="cp-global">Global view: how the skills frameworks compare</h2>
-    <p>No single framework is the reference. Governments around the world publish their own cybersecurity workforce frameworks, and many now coordinate through an international coalition. This map treats them as equals: every role is checked against all of them, and a role is included when any framework, a new EU law or clear hiring demand calls for it.</p>
-    <div class="cp-grid cp-grid--fw">
-      {%- for fw in cp.frameworks %}
-      <div class="cp-card cp-fw">
-        <span class="cp-badge cp-badge--cat">{{ fw.region }}</span>
-        <h3><a href="{{ fw.url }}" rel="noopener" target="_blank">{{ fw.name }}</a></h3>
-        <p class="cp-fw-meta">{{ fw.steward }}</p>
-        <p>{{ fw.structure }}</p>
-        <p class="cp-note">{{ fw.status }}</p>
-      </div>
-      {%- endfor %}
-    </div>
-
-    <h3 class="cp-subhead">Every role against every framework</h3>
-    <p>All {{ cp.profiles | length }} roles on this map, checked against each framework above. Where at least one framework defines a role, the role is established. Where none does, the role is new. Open a role page to see the exact work role, specialism or skill each framework uses.</p>
-    <div class="cp-table-wrap">
-      <table class="cp-table cp-table--cov cp-table--matrix">
-        <thead><tr><th scope="col">Role</th><th scope="col">Origin</th>{% for f in cp.frameworkKeys %}<th scope="col"><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.short }}</a></th>{% endfor %}</tr></thead>
-        <tbody>
-          {%- set lab = {"Y":"Covered","P":"Partly","N":"Missing"} %}
-          {%- for q in cp.profiles %}
-          <tr>
-            <th scope="row"><a href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a></th>
-            <td><span class="cp-badge cp-origin cp-origin--{{ q.origin }}">{{ cp.origins[q.origin].label }}</span></td>
-            {%- for f in cp.frameworkKeys %}{% set c = q.fw[f.key] %}
-            <td><span class="cp-cov cp-cov--{{ c.level }}" title="{{ c.text }}">{{ lab[c.level] }}</span></td>
-            {%- endfor %}
-          </tr>
-          {%- endfor %}
-        </tbody>
-      </table>
-    </div>
-    <p class="cp-note">“Partly” means the topic appears inside a broader role, sub-track or skill. Canada adapts NICE work roles from four categories only (not Investigate) and dates from 2023. Australia's ASD framework has nine roles; the ACS CyberPath occupations framework is still being developed. DCWF includes the NICE work roles plus its own. SFIA maps skills, not roles. This is my own mapping, based on the published frameworks as of {{ s.lastReviewed }} — not an official equivalence. Corrections welcome.</p>
-  </section>
-
   <section class="cp-section" id="roles" aria-labelledby="cp-roles">
     <h2 id="cp-roles">Choose your role</h2>
     <p>Pick the profile that best fits your strengths. Each one has its own page with skills, a certification ladder from Practitioner to Expert, hands-on practice and a portfolio project.</p>
-    <p><strong>Already certified?</strong> <a href="{{ s.basePath }}certifications/">Tick the certifications you hold</a> to see which roles fit you best, your stage in each, and what to aim for next.</p>
+    <p><strong>Already certified?</strong> <a href="{{ s.basePath }}certifications/">Tick the certifications you hold</a> to see which roles fit you best, your stage in each, and what to aim for next. Looking for the EU regulation or framework comparison? See the <a href="{{ s.basePath }}reference/">reference tables</a>.</p>
 
     <h3 class="cp-subhead" id="cp-origin-legend">Where each role comes from</h3>
     <dl class="cp-legend">
@@ -206,11 +148,35 @@ eleventyNavigation:
     </div>
   </section>
 
-  <section class="cp-section cp-cta" aria-labelledby="cp-cta">
-    <h2 id="cp-cta">Ready to start?</h2>
-    <p>Tell me where you are today and which role caught your eye. I'll help you turn this map into a plan you can actually follow — with honest feedback, from someone who has done the job as CISO, auditor and founder.</p>
-    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a></p>
+  <section class="cp-section cp-waitlist" id="waitlist" aria-labelledby="cp-wl">
+    <h2 id="cp-wl">Want guidance on your path?</h2>
+    <p>I'm exploring a 90-day mentoring program with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
+    <p><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button></p>
+    <form class="cp-wl-form" id="cp-wl-form" action="{{ s.waitlistEndpoint }}" method="post" novalidate>
+      <div class="cp-field">
+        <label for="cp-wl-name">Name</label>
+        <input id="cp-wl-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="cp-field">
+        <label for="cp-wl-email">Email</label>
+        <input id="cp-wl-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+      </div>
+      <div class="cp-field">
+        <label for="cp-wl-role">Current or target role</label>
+        <input id="cp-wl-role" name="role" type="text" autocomplete="organization-title" aria-describedby="cp-wl-role-hint">
+        <span class="cp-note" id="cp-wl-role-hint">For example SOC analyst, or no IT background yet.</span>
+      </div>
+      <div class="cp-field cp-hp" aria-hidden="true">
+        <label for="cp-wl-web">Leave this field empty</label>
+        <input id="cp-wl-web" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <p class="cp-note">I use these details only for the mentoring waitlist. You will get a confirmation email first, and you are on the list only after you confirm. Read the <a href="/mentoring/#privacy">privacy notice</a>.</p>
+      <p><button type="submit" class="cp-btn">Join the waitlist</button></p>
+      <p class="cp-wl-status" role="status" aria-live="polite" tabindex="-1"></p>
+    </form>
   </section>
+
+  {{ kofi(s) }}
 
   <section class="cp-section cp-sources" aria-labelledby="cp-src">
     <h2 id="cp-src">Sources and method</h2>

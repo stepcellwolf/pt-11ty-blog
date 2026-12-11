@@ -1,0 +1,82 @@
+---
+title: "Cyber Role Map reference tables: EU regulation and framework comparison"
+description: "Which EU law creates which cybersecurity roles, and how every role on the Cyber Role Map compares across the national skills frameworks."
+permalink: "/cyber-role-map/reference/"
+---
+{%- from "cyberpath/macros.njk" import certList, badge, fwTags, kofi -%}
+{%- set cp = cyberpath -%}
+{%- set s = cp.settings -%}
+<link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
+
+<div class="cp cp--{{ s.theme or 'auto' }}">
+
+  <nav class="cp-crumbs" aria-label="Breadcrumb">
+    <a href="{{ s.basePath }}">The Cyber Role Map</a> <span aria-hidden="true">/</span> <span>Reference tables</span>
+  </nav>
+
+  <header class="cp-hero cp-hero--profile">
+    <h1>Reference tables</h1>
+    <p class="cp-lead">Two tables behind the map: which EU law creates which roles, and how every role compares across the skills frameworks. Jump to <a href="#regulations">EU regulation</a> or <a href="#global">frameworks</a>.</p>
+  </header>
+
+  <section class="cp-section" id="regulations" aria-labelledby="cp-regs">
+    <h2 id="cp-regs">EU regulation map: which law creates which roles</h2>
+    <p>Regulation is the strongest driver of cybersecurity hiring in Europe. Use this map to see where demand comes from and which roles each law needs.</p>
+    <div class="cp-table-wrap">
+      <table class="cp-table">
+        <thead><tr><th scope="col">Regulation</th><th scope="col">Who it affects</th><th scope="col">Status</th><th scope="col">Roles in demand</th></tr></thead>
+        <tbody>
+          {%- for r in cp.regulations %}
+          <tr>
+            <th scope="row">{{ r.name }}</th>
+            <td>{{ r.scope }}</td>
+            <td>{{ r.status }}</td>
+            <td>{%- for slug in r.roles %}{% for q in cp.profiles %}{% if q.slug == slug %}<a class="cp-chip" href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a>{% endif %}{% endfor %}{% endfor %}</td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="cp-note">Status as of {{ s.lastReviewed }}. Proposals can change during the legislative process.</p>
+  </section>
+
+  <section class="cp-section" id="global" aria-labelledby="cp-global">
+    <h2 id="cp-global">Global view: how the skills frameworks compare</h2>
+    <p>No single framework is the reference. Governments around the world publish their own cybersecurity workforce frameworks, and many now coordinate through an international coalition. This map treats them as equals: every role is checked against all of them, and a role is included when any framework, a new EU law or clear hiring demand calls for it.</p>
+    <div class="cp-grid cp-grid--fw">
+      {%- for fw in cp.frameworks %}
+      <div class="cp-card cp-fw">
+        <span class="cp-badge cp-badge--cat">{{ fw.region }}</span>
+        <h3><a href="{{ fw.url }}" rel="noopener" target="_blank">{{ fw.name }}</a></h3>
+        <p class="cp-fw-meta">{{ fw.steward }}</p>
+        <p>{{ fw.structure }}</p>
+        <p class="cp-note">{{ fw.status }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <h3 class="cp-subhead">Every role against every framework</h3>
+    <p>All {{ cp.profiles | length }} roles on this map, checked against each framework above. Where at least one framework defines a role, the role is established. Where none does, the role is new. Open a role page to see the exact work role, specialism or skill each framework uses.</p>
+    <div class="cp-table-wrap">
+      <table class="cp-table cp-table--cov cp-table--matrix">
+        <thead><tr><th scope="col">Role</th><th scope="col">Origin</th>{% for f in cp.frameworkKeys %}<th scope="col"><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.short }}</a></th>{% endfor %}</tr></thead>
+        <tbody>
+          {%- set lab = {"Y":"Covered","P":"Partly","N":"Not included"} %}
+          {%- for q in cp.profiles %}
+          <tr>
+            <th scope="row"><a href="{{ s.basePath }}{{ q.slug }}/">{{ q.short }}</a></th>
+            <td><span class="cp-badge cp-origin cp-origin--{{ q.origin }}">{{ cp.origins[q.origin].label }}</span></td>
+            {%- for f in cp.frameworkKeys %}{% set c = q.fw[f.key] %}
+            <td><span class="cp-cov cp-cov--{{ c.level }}" title="{{ c.text }}">{{ lab[c.level] }}</span></td>
+            {%- endfor %}
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="cp-note">“Partly” means the topic appears inside a broader role, sub-track or skill. Canada adapts NICE work roles from four categories only (not Investigate) and dates from 2023. Australia's ASD framework has nine roles; the ACS CyberPath occupations framework is still being developed. DCWF includes the NICE work roles plus its own. SFIA maps skills, not roles. This is my own mapping, based on the published frameworks as of {{ s.lastReviewed }} — not an official equivalence. Corrections welcome.</p>
+  </section>
+
+  {{ kofi(s) }}
+
+</div>

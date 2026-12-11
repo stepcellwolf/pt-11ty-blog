@@ -61,3 +61,50 @@
   bar.hidden = false;
   render();
 })();
+
+// Mentoring waitlist: the form is visible without JavaScript; with it, a button opens the form.
+(function () {
+  var form = document.getElementById('cp-wl-form'), open = document.querySelector('.cp-wl-open');
+  if (!form || !open) return;
+  var status = form.querySelector('.cp-wl-status'), name = form.elements.name, email = form.elements.email;
+
+  function say(text, kind) {
+    status.textContent = text;
+    status.className = 'cp-wl-status' + (kind ? ' is-' + kind : '');
+    status.focus();
+  }
+
+  form.hidden = true;
+  open.hidden = false;
+  open.addEventListener('click', function () {
+    form.hidden = !form.hidden;
+    open.setAttribute('aria-expanded', String(!form.hidden));
+    if (!form.hidden) name.focus();
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (form.elements.website.value) return; // spam trap
+    [name, email].forEach(function (f) { f.removeAttribute('aria-invalid'); });
+    var bad = [name, email].filter(function (f) { return !f.value.trim() || !f.checkValidity(); });
+    if (bad.length) {
+      bad.forEach(function (f) { f.setAttribute('aria-invalid', 'true'); });
+      say('Please enter your name and a valid email address.', 'error');
+      bad[0].focus();
+      return;
+    }
+    var action = form.getAttribute('action');
+    if (!action || action === 'FORM_ENDPOINT') { say('The waitlist is not connected yet. Please email me instead.', 'error'); return; }
+    var button = form.querySelector('button[type="submit"]');
+    button.disabled = true;
+    say('Sending…', '');
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error(String(r.status));
+        form.reset();
+        say('Thank you. Check your inbox for a confirmation email and click the link in it to join the waitlist.', 'ok');
+      })
+      .catch(function () { say('Something went wrong and your details were not sent. Please try again later or email me.', 'error'); })
+      .then(function () { button.disabled = false; });
+  });
+})();
