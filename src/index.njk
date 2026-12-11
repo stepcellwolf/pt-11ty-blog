@@ -1,7 +1,7 @@
 ---
 layout: base
 title: Home
-description: "Predrag Tasevski: cybersecurity and privacy executive, founder of Unicis. Writing on security culture and GRC, and free mentoring for people switching into cybersecurity."
+description: "Predrag Tasevski: cybersecurity and privacy executive, founder of Unicis. Writing on security culture and GRC, and mentoring for people switching into cybersecurity."
 ---
 {% set tagLabels = { "grc": "GRC", "unicis": "Unicis", "open-source": "Open source", "nis2": "NIS2", "dora": "DORA", "iso27001": "ISO 27001", "11ty": "Eleventy", "nextjs": "Next.js", "unicistech": "Unicis", "ai": "AI" } %}
 
@@ -15,7 +15,7 @@ description: "Predrag Tasevski: cybersecurity and privacy executive, founder of 
             <p class="hp-lead">Cybersecurity and privacy executive and open-source founder with 15+ years in cyber defence, cloud security and GRC. Here I write about what worked and what didn't.</p>
             <p class="hp-quote">&ldquo;Cybersecurity is everyone's responsibility.&rdquo;</p>
             <div class="hp-actions">
-                <a class="btn hp-btn hp-btn-primary" href="/mentoring/">Apply for mentoring</a>
+                <a class="btn hp-btn hp-btn-primary" href="/mentoring/">Join the waitlist</a>
                 <a class="btn hp-btn hp-btn-secondary" href="/posts/">Read the blog <span aria-hidden="true">→</span></a>
             </div>
             <p class="hp-small">Not sure which role fits you? <a class="nav-link hp-link" href="{{ cyberpath.settings.basePath }}">Try the Cyber Role Map →</a></p>
@@ -78,10 +78,10 @@ description: "Predrag Tasevski: cybersecurity and privacy executive, founder of 
         <p class="hp-text">Most of my time goes into Unicis. Alongside it I take on a small amount of mentoring and talks.</p>
         <div class="hp-cards hp-cards-2" style="margin-top: 2rem;">
             <div class="hp-card hp-card-featured">
-                <p class="hp-tag">Free</p>
+                <p class="hp-tag">Waitlist</p>
                 <h3>Mentoring</h3>
                 <p>One-to-one mentoring for people switching into cybersecurity, with or without an IT background.</p>
-                <a class="nav-link hp-link" href="/mentoring/">Apply →</a>
+                <a class="nav-link hp-link" href="/mentoring/">Join the waitlist →</a>
             </div>
             <div class="hp-card">
                 <p class="hp-tag">For teams and events</p>
@@ -100,10 +100,10 @@ description: "Predrag Tasevski: cybersecurity and privacy executive, founder of 
             <div class="hp-mentor-body">
                 <p class="hp-eyebrow">The Cyber Role Map</p>
                 <h2 id="mentor-title">You want to switch to cybersecurity. But which role? Which certificates?</h2>
-                <p class="hp-text">The Cyber Role Map has {{ cyberpath.profiles | length }} roles and the certifications that get you there, including {{ cyberpath.origins.regulation.count + cyberpath.origins.emerging.count }} I added for new EU regulation and emerging technology. If you still don't know which role is for you, apply for mentoring.</p>
+                <p class="hp-text">The Cyber Role Map has {{ cyberpath.profiles | length }} roles and the certifications that get you there, including {{ cyberpath.origins.regulation.count + cyberpath.origins.emerging.count }} I added for new EU regulation and emerging technology. If you still don't know which role is for you, join the mentoring waitlist.</p>
                 <div class="hp-actions">
                     <a class="btn hp-btn hp-btn-light" href="{{ cyberpath.settings.basePath }}">Explore the Cyber Role Map</a>
-                    <a class="nav-link hp-link" href="/mentoring/">Apply for mentoring →</a>
+                    <a class="nav-link hp-link" href="/mentoring/">Join the waitlist →</a>
                 </div>
             </div>
         </div>
@@ -119,6 +119,7 @@ description: "Predrag Tasevski: cybersecurity and privacy executive, founder of 
         <div class="hp-actions">
             <a class="btn hp-btn hp-btn-primary" href="mailto:pece@predragtasevski.com">Email me</a>
             <a class="btn hp-btn hp-btn-secondary" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn hp-btn hp-btn-secondary" href="{{ cyberpath.settings.kofiUrl }}" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
         </div>
     </div>
 </section>

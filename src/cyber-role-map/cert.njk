@@ -9,7 +9,7 @@ eleventyComputed:
   title: "{{ (c.name if c.name | length > 52 else c.name + ' — roles it fits') | safe }}"
   description: "Which cybersecurity roles {{ c.name | safe }} ({{ c.issuer | safe }}) supports, at which career stage, and the next certification to aim for in each role."
 ---
-{%- from "cyberpath/macros.njk" import badge -%}
+{%- from "cyberpath/macros.njk" import badge, kofi -%}
 {%- set cp = cyberpath -%}
 {%- set s = cp.settings -%}
 <link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
@@ -60,8 +60,10 @@ eleventyComputed:
   <section class="cp-section cp-cta">
     <h2>Already hold {{ c.name }}?</h2>
     <p>I'll help you turn it into a role: choose the right target, close the skill gaps and prepare for interviews.</p>
-    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/#add={{ c.slug }}">Match all my certifications</a></p>
+    <p><a class="cp-btn" href="{{ s.waitlistUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/#add={{ c.slug }}">Match all my certifications</a></p>
   </section>
+
+  {{ kofi(s) }}
 
   <p class="cp-sources-mini">Certifications are a curated selection, not an endorsement. Check the issuer's site for current exam details, prerequisites and prices. Last reviewed: {{ s.lastReviewed }}.</p>
 </div>

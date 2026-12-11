@@ -204,3 +204,23 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 
 /* Tailwind preflight removes list markers; restore them on plain lists. */
 .cp ul:not([class]) { list-style: disc; padding-left: 1.25rem; }
+
+/* Mentoring waitlist and Ko-fi link */
+.cp-waitlist { background: var(--cp-surface); border: 1px solid var(--cp-line); border-radius: var(--cp-radius); padding: 2rem 1.25rem; }
+.cp-waitlist > p { max-width: 60ch; }
+.cp-wl-form { display: flex; flex-direction: column; gap: 1rem; max-width: 32rem; margin-top: 1rem; }
+.cp-wl-form[hidden], .cp-wl-open[hidden] { display: none; }
+.cp-field { display: flex; flex-direction: column; gap: .3rem; }
+.cp-field label { font-weight: 600; }
+.cp-field input { font: inherit; padding: .6rem .8rem; border: 1px solid var(--cp-line); border-radius: var(--cp-radius); background: var(--cp-bg); color: var(--cp-text); width: 100%; box-sizing: border-box; }
+.cp-field input[aria-invalid="true"] { border-color: #b91c1c; }
+.cp-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.cp-wl-status { margin: 0; font-weight: 600; }
+.cp-wl-status:empty { display: none; }
+.cp-wl-status.is-ok { color: #166534; }
+.cp-wl-status.is-error { color: #b91c1c; }
+.cp-kofi { margin-top: 2rem; }
+.cp .cp-wl-form input:focus-visible, .cp .cp-wl-open:focus-visible { outline: 2px solid var(--cp-accent, #1e40af); outline-offset: 2px; }
+html.dark .cp--auto .cp-wl-status.is-ok, .cp--dark .cp-wl-status.is-ok { color: #86efac; }
+html.dark .cp--auto .cp-wl-status.is-error, .cp--dark .cp-wl-status.is-error { color: #fca5a5; }
+html.dark .cp--auto .cp-field input[aria-invalid="true"] { border-color: #fca5a5; }

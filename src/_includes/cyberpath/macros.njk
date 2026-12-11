@@ -33,3 +33,12 @@
   {%- endif %}{% endif %}{% endfor %}
 </ul>
 {% endmacro %}
+
+{% macro kofi(s) %}
+<section class="cp-section cp-cta cp-kofi" aria-labelledby="cp-kofi">
+  <h2 id="cp-kofi">Found the Cyber Role Map useful?</h2>
+  <p>The Cyber Role Map is free and public. If it helped you, you can support it with a coffee.</p>
+  <p><a class="cp-btn" href="{{ s.kofiUrl }}" target="_blank" rel="noopener noreferrer">Buy me a coffee</a></p>
+  <p class="cp-note">Opens Ko-fi, an external site, in a new tab.</p>
+</section>
+{% endmacro %}

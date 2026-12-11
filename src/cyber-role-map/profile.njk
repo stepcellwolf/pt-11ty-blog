@@ -9,7 +9,7 @@ eleventyComputed:
   title: "{{ p.short | safe }} — The Cyber Role Map"
   description: "{{ p.summary | safe }} Skills, certification ladder from Practitioner to Expert, hands-on practice and a portfolio project."
 ---
-{%- from "cyberpath/macros.njk" import certList, badge, fwTags -%}
+{%- from "cyberpath/macros.njk" import certList, badge, fwTags, kofi -%}
 {%- set cp = cyberpath -%}
 {%- set s = cp.settings -%}
 <link rel="stylesheet" href="{{ s.basePath }}cyberpath.css">
@@ -31,10 +31,9 @@ eleventyComputed:
   <aside class="cp-callout">
     <h2>Where this role stands across frameworks</h2>
     <ul class="cp-coverage">
-      <li><strong>Dedicated role in:</strong> {{ p.coverage.full | join(", ") if p.coverage.full | length else "none of the national frameworks yet" }}</li>
+      <li><strong>Dedicated role in:</strong> {{ p.coverage.full | join(", ") if p.coverage.full | length else "none yet, this is a new role" }}</li>
       {%- if p.coverage.partly | length %}<li><strong>Partly covered by:</strong> {{ p.coverage.partly | join(", ") }}</li>{% endif %}
-      {%- if p.coverage.missing | length %}<li><strong>Not covered by:</strong> {{ p.coverage.missing | join(", ") }}</li>{% endif %}
-      <li><strong>SFIA 9 skills</strong> (SFIA defines skills, not roles): {% if p.fw.sfia.level == "N" %}no matching skill yet{% else %}{{ p.fw.sfia.text }}{% endif %}</li>
+      {%- if p.fw.sfia.level != "N" %}<li><strong>SFIA 9 skills</strong> (SFIA defines skills, not roles): {{ p.fw.sfia.text }}</li>{% endif %}
     </ul>
     {%- if p.extension %}
     <p><strong>Why it is on the map:</strong> {{ p.why }}</p>
@@ -66,13 +65,13 @@ eleventyComputed:
     <h2>In each framework</h2>
     <dl>
       <dt>Where this role comes from</dt><dd><span class="cp-badge cp-origin cp-origin--{{ p.origin }}">{{ cp.origins[p.origin].label }}</span> {{ p.originDetail }}</dd>
-      {%- set lab = {"Y":"Covered","P":"Partly","N":"Missing"} %}
-      {%- for f in cp.frameworkKeys %}{% set c = p.fw[f.key] %}
+      {%- set lab = {"Y":"Covered","P":"Partly"} %}
+      {%- for f in cp.frameworkKeys %}{% set c = p.fw[f.key] %}{% if c.level != "N" %}
       <dt><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.label }}</a></dt>
-      <dd><span class="cp-cov cp-cov--{{ c.level }}">{{ lab[c.level] }}</span> {% if c.text %}{{ c.text }}{% else %}No dedicated {{ f.unit }}{% endif %}</dd>
-      {%- endfor %}
+      <dd><span class="cp-cov cp-cov--{{ c.level }}">{{ lab[c.level] }}</span> {{ c.text }}</dd>
+      {%- endif %}{% endfor %}
     </dl>
-    <p class="cp-note">Indicative mapping by {{ s.mentorName }}, not an official equivalence. <a href="{{ s.basePath }}#global">Compare frameworks</a>.</p>
+    <p class="cp-note">Indicative mapping by {{ s.mentorName }}, not an official equivalence. <a href="{{ s.basePath }}reference/#global">Compare frameworks</a>.</p>
   </section>
 
   <section class="cp-section">
@@ -127,8 +126,10 @@ eleventyComputed:
   <section class="cp-section cp-cta">
     <h2>Want to become a {{ p.short }}?</h2>
     <p>I'll help you build a realistic plan for this role, review your portfolio project and prepare you for interviews.</p>
-    <p><a class="cp-btn" href="{{ s.contactUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}#roles">Compare all roles</a></p>
+    <p><a class="cp-btn" href="{{ s.waitlistUrl }}">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}#roles">Compare all roles</a></p>
   </section>
+
+  {{ kofi(s) }}
 
   <p class="cp-sources-mini">
     {%- if p.extension %}

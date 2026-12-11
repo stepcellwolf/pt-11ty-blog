@@ -1,23 +1,22 @@
 ---
 layout: base
 title: Mentoring
-description: "Free one-to-one cybersecurity mentoring with Predrag Tasevski for a small, selected group of people switching into the field, with or without IT experience."
+description: "One-to-one cybersecurity mentoring with Predrag Tasevski for a small, selected group of people switching into the field, with or without IT experience."
 permalink: /mentoring/
 eleventyNavigation:
   key: Mentoring
   order: 6
 ---
-{% set apply = "mailto:pece@predragtasevski.com?subject=Mentoring%20application&body=Hi%20Predrag%2C%0D%0A%0D%0AWhere%20I%20am%20now%3A%0D%0A%0D%0AMy%20IT%20or%20security%20background%20(none%20is%20fine)%3A%0D%0A%0D%0AThe%20role%20I%20am%20aiming%20for%3A%0D%0A%0D%0AWhy%20I%20want%20mentoring%3A%0D%0A" %}
 
 <div class="hp">
 
 <section class="hp-band">
     <div class="hp-wrap">
         <p class="hp-eyebrow">Mentoring</p>
-        <h1 style="margin-top: 0.75rem;">Free one-to-one mentoring in cybersecurity</h1>
+        <h1 style="margin-top: 0.75rem;">One-to-one mentoring in cybersecurity</h1>
         <p class="hp-lead">For people who want to switch into cybersecurity and don't know which path or certificate to start with. You can come with an IT background or without one.</p>
         <div class="hp-actions">
-            <a class="btn hp-btn hp-btn-primary" href="{{ apply }}">Apply by email</a>
+            <a class="btn hp-btn hp-btn-primary" href="{{ cyberpath.settings.waitlistFormUrl }}">Join the waitlist</a>
             <a class="btn hp-btn hp-btn-secondary" href="{{ cyberpath.settings.basePath }}">Open the Cyber Role Map <span aria-hidden="true">→</span></a>
         </div>
     </div>
@@ -28,12 +27,12 @@ eleventyNavigation:
         <h2 id="good-to-know">Good to know</h2>
         <div class="hp-cards hp-cards-3" style="margin-top: 2rem;">
             <div class="hp-card">
-                <h3>Free</h3>
-                <p>There is no fee.</p>
+                <h3>90 days</h3>
+                <p>1:1 video calls and a personal plan.</p>
             </div>
             <div class="hp-card">
                 <h3>A small group</h3>
-                <p>I select the people myself, so not everyone who writes gets a place.</p>
+                <p>I select the people myself, so not everyone on the waitlist gets a place.</p>
             </div>
             <div class="hp-card">
                 <h3>As my time allows</h3>
@@ -60,12 +59,37 @@ eleventyNavigation:
 
 <section class="hp-band hp-band-surface" aria-labelledby="apply-title">
     <div class="hp-wrap">
-        <h2 id="apply-title">How to apply</h2>
-        <p class="hp-text">Write me an email. Tell me where you are now, what background you have, which role you are aiming for and why you want mentoring. If you don't know the role yet, say so.</p>
+        <h2 id="apply-title">How to join the waitlist</h2>
+        <p class="hp-text">Open the waitlist form on the Cyber Role Map and leave your name, your email and the role you are aiming for. If you don't know the role yet, say so. I'll email you if the programme opens. You get a confirmation email first, and you are on the list once you click the link in it.</p>
         <div class="hp-actions">
-            <a class="btn hp-btn hp-btn-primary" href="{{ apply }}">Apply by email</a>
+            <a class="btn hp-btn hp-btn-primary" href="{{ cyberpath.settings.waitlistFormUrl }}">Join the waitlist</a>
         </div>
-        <p class="hp-small">Or write to pece@predragtasevski.com from your own mail app.</p>
+        <p class="hp-small">Questions first? Write to pece@predragtasevski.com.</p>
+    </div>
+</section>
+
+<section class="hp-band" id="privacy" aria-labelledby="privacy-title">
+    <div class="hp-wrap">
+        <h2 id="privacy-title">Privacy notice</h2>
+        <h3 style="margin-top: 1.5rem;">Visit counts</h3>
+        <p class="hp-text">This site uses <a href="https://www.goatcounter.com/" rel="noopener noreferrer">GoatCounter</a> for anonymous visit counts. No ad cookies, no tracking, nothing that identifies you.</p>
+        <h3 style="margin-top: 1.5rem;">Mentoring waitlist</h3>
+        <p class="hp-text">If you join the waitlist on the <a href="{{ cyberpath.settings.basePath }}#waitlist">Cyber Role Map</a>, I collect your name, your email address and the role you give me. I use these details only to email you about the mentoring programme. I do not share them and I do not use them for anything else.</p>
+        <p class="hp-text">The waitlist uses double opt-in. You first get a confirmation email, and I add you to the list only after you click the link in it. The legal basis is your consent, and you can withdraw it at any time. To be removed, reply to any of my emails or write to pece@predragtasevski.com and I delete your details.</p>
+        <p class="hp-text">The form is run by FORM_SERVICE_NAME, which stores your details for me and acts as my processor. I keep the details until the programme closes or you ask me to delete them, whichever comes first.</p>
+        <h3 style="margin-top: 1.5rem;">Ko-fi link</h3>
+        <p class="hp-text">The Cyber Role Map and this page link to Ko-fi if you want to support the project. It is a plain link to an external site. I do not embed anything from Ko-fi, so Ko-fi learns nothing about you until you click. After that, Ko-fi's own privacy policy applies.</p>
+    </div>
+</section>
+
+<section class="hp-band hp-band-surface" aria-label="Support the project">
+    <div class="hp-wrap">
+        <h2>Found the Cyber Role Map useful?</h2>
+        <p class="hp-text">The Cyber Role Map is free and public. If it helped you, you can support it with a coffee.</p>
+        <div class="hp-actions">
+            <a class="btn hp-btn hp-btn-secondary" href="{{ cyberpath.settings.kofiUrl }}" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
+        </div>
+        <p class="hp-small">Opens Ko-fi, an external site, in a new tab. See the <a href="#privacy">privacy notice</a>.</p>
     </div>
 </section>
 

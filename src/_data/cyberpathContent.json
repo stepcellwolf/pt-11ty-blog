@@ -4,9 +4,13 @@
     "mentorName": "Predrag Tasevski",
     "tagline": "Cybersecurity is everyone's responsibility",
     "contactUrl": "mailto:pece@predragtasevski.com",
-    "contactLabel": "Apply for mentoring",
+    "contactLabel": "Join the waitlist",
+    "waitlistUrl": "/mentoring/",
+    "waitlistFormUrl": "/cyber-role-map/#waitlist",
     "theme": "auto",
-    "lastReviewed": "December 2026"
+    "lastReviewed": "December 2026",
+    "waitlistEndpoint": "FORM_ENDPOINT",
+    "kofiUrl": "https://ko-fi.com/predragtasevski"
   },
   "issuerNames": {
     "AWS": "Amazon Web Services",
