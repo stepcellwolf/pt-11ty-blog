@@ -8,6 +8,26 @@
     "theme": "auto",
     "lastReviewed": "December 2026"
   },
+  "issuerNames": {
+    "AWS": "Amazon Web Services",
+    "BCI": "Business Continuity Institute",
+    "CNCF": "Cloud Native Computing Foundation",
+    "CSA": "Cloud Security Alliance",
+    "CertNexus": "Logical Operations",
+    "DRI": "Disaster Recovery Institute International",
+    "FIRST": "Forum of Incident Response and Security Teams",
+    "GIAC": "Global Information Assurance Certification, SANS Institute",
+    "IAPP": "International Association of Privacy Professionals",
+    "ISA": "International Society of Automation",
+    "ISACA": "Information Systems Audit and Control Association",
+    "ISC2": "(ISC)², International Information System Security Certification Consortium",
+    "LPI": "Linux Professional Institute",
+    "Network Intelligence": "NII Consulting",
+    "OffSec": "Offensive Security",
+    "PECB": "Professional Evaluation and Certification Board",
+    "SABSA": "Sherwood Applied Business Security Architecture",
+    "AAMI": "Association for the Advancement of Medical Instrumentation"
+  },
   "issuers": {
     "AWS": "https://aws.amazon.com/certification/",
     "CNCF": "https://training.linuxfoundation.org/certification/",
@@ -43,6 +63,8 @@
     "AAMI": "https://www.aami.org",
     "SEI (Carnegie Mellon)": "https://www.sei.cmu.edu/education-outreach/credentials/",
     "Chainalysis": "https://www.chainalysis.com/chainalysis-certifications/",
+    "CertNexus": "https://certnexus.com",
+    "Network Intelligence": "https://www.niiconsulting.com",
     "FIRST": "https://www.first.org/education/"
   },
   "stages": [
@@ -240,6 +262,10 @@
           {
             "name": "PECB NIS 2 Directive Lead Implementer",
             "issuer": "PECB"
+          },
+          {
+            "name": "PECB Chief Information Security Officer",
+            "issuer": "PECB"
           }
         ],
         "expert": [
@@ -351,6 +377,10 @@
           {
             "name": "Microsoft Security Operations Analyst (SC-200)",
             "issuer": "Microsoft"
+          },
+          {
+            "name": "CertNexus CyberSec First Responder (CFR)",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -365,6 +395,10 @@
           {
             "name": "Blue Team Level 2 (BTL2)",
             "issuer": "Security Blue Team"
+          },
+          {
+            "name": "CertNexus CyberSec First Responder Advanced",
+            "issuer": "CertNexus"
           }
         ],
         "expert": [
@@ -469,6 +503,10 @@
           {
             "name": "PECB NIS 2 Directive Lead Implementer",
             "issuer": "PECB"
+          },
+          {
+            "name": "Certified Payment Security Practitioner (CPSP)",
+            "issuer": "Network Intelligence"
           }
         ],
         "professional": [
@@ -824,6 +862,10 @@
           {
             "name": "PECB ISO/IEC 42001 Lead Auditor",
             "issuer": "PECB"
+          },
+          {
+            "name": "Certified Payment Security Practitioner (CPSP)",
+            "issuer": "Network Intelligence"
           }
         ],
         "expert": [
@@ -922,6 +964,10 @@
           {
             "name": "CompTIA Security+ (SY0-701)",
             "issuer": "CompTIA"
+          },
+          {
+            "name": "CertNexus CyberSAFE",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -948,7 +994,11 @@
       "practice": [
         "Teach at local meetups, OWASP chapters or schools",
         "Run a phishing-awareness campaign with an open-source tool like GoPhish",
-        "Record short explainer videos and collect feedback"
+        "Record short explainer videos and collect feedback",
+        {
+          "text": "Work through the free OWASP Application Security Curriculum",
+          "url": "https://owasp.org/projects/application-security-curriculum"
+        }
       ],
       "project": "Design a 4-week NIS2 awareness programme for non-technical staff, with modules, a quiz and a way to measure behaviour change.",
       "related": [
@@ -1613,6 +1663,14 @@
           {
             "name": "GIAC GICSP",
             "issuer": "GIAC"
+          },
+          {
+            "name": "CertNexus Certified IoT Practitioner (CIoTP)",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus Certified IoT Security Practitioner (CIoTSP)",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -1732,6 +1790,14 @@
           {
             "name": "Certified DevSecOps Professional (CDP)",
             "issuer": "Practical DevSecOps"
+          },
+          {
+            "name": "CertNexus Cyber Secure Software Developer (CSSD)",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus Cyber Secure Coder (CSC)",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -1762,7 +1828,11 @@
       "practice": [
         "Contribute security fixes to open-source projects",
         "Generate and sign SBOMs for your own repos",
-        "Set up a security.txt and disclosure policy for a project"
+        "Set up a security.txt and disclosure policy for a project",
+        {
+          "text": "Work through the free OWASP Application Security Curriculum",
+          "url": "https://owasp.org/projects/application-security-curriculum"
+        }
       ],
       "project": "Take an open-source app from zero to CRA-ready: threat model, secure pipeline, signed releases, SBOM, disclosure policy and a vulnerability-handling runbook.",
       "related": [
@@ -1851,6 +1921,14 @@
           {
             "name": "EC-Council Certified Offensive AI Security Professional (COASP)",
             "issuer": "EC-Council"
+          },
+          {
+            "name": "CertNexus Certified Artificial Intelligence Practitioner (CAIP)",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus Agentic AI Builder",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -1962,6 +2040,22 @@
           {
             "name": "PECB ISO/IEC 42001 Lead Implementer",
             "issuer": "PECB"
+          },
+          {
+            "name": "CertNexus AIBIZ",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus GenAIBIZ",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus AgenticAIBIZ",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "CertNexus DEBIZ",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -1972,6 +2066,10 @@
           {
             "name": "PECB ISO/IEC 42001 Lead Auditor",
             "issuer": "PECB"
+          },
+          {
+            "name": "CertNexus Certified Ethical Emerging Technologist (CEET)",
+            "issuer": "CertNexus"
           }
         ],
         "expert": [
@@ -2306,6 +2404,10 @@
           {
             "name": "PECB ISO 22301 Lead Implementer",
             "issuer": "PECB"
+          },
+          {
+            "name": "CertNexus IRBIZ",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [
@@ -2416,6 +2518,10 @@
           {
             "name": "ISA/IEC 62443 Cybersecurity Fundamentals Specialist",
             "issuer": "ISA"
+          },
+          {
+            "name": "CertNexus Certified IoT Security Practitioner (CIoTSP)",
+            "issuer": "CertNexus"
           }
         ],
         "professional": [

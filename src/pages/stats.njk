@@ -348,6 +348,45 @@ eleventyComputed:
   </section>
   {% endif %}
 
+  <!-- Cyber Role Map figures, calculated from the map data at build time -->
+  {% set rs = cyberpath.roleStats %}
+  {% macro barList(title, rows, unit) %}
+  <div class="glass-card p-6 rounded-xl shadow-lg">
+    <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-4">{{ title }}</h3>
+    <ul class="space-y-3">
+      {% for r in rows %}
+      <li>
+        <div class="flex justify-between gap-4 text-sm text-gray-700 dark:text-gray-300">
+          <span>{{ r.label }}</span><span class="font-semibold whitespace-nowrap">{{ r.value }}<span class="sr-only"> {{ unit }}</span></span>
+        </div>
+        <div class="mt-1 h-2 rounded bg-gray-200 dark:bg-gray-700" aria-hidden="true">
+          <div class="h-2 rounded bg-indigo-600 dark:bg-indigo-400" style="width: {{ r.percent }}%"></div>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endmacro %}
+  <section aria-labelledby="rolemap-heading" class="max-w-6xl mx-auto mb-12">
+    <h2 id="rolemap-heading" class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">Cyber Role Map Statistics</h2>
+    <p class="text-gray-600 dark:text-gray-400 mb-6">Roles and certifications on <a href="{{ cyberpath.settings.basePath }}" class="text-primary-600 dark:text-primary-400 underline">The Cyber Role Map</a>, last reviewed {{ cyberpath.settings.lastReviewed }}. The year filter above does not apply here.</p>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+      {% for card in [["Roles", cyberpath.profiles | length], ["Roles I added", rs.added], ["Certifications", cyberpath.certifications | length], ["Institutes", cyberpath.certIssuers | length]] %}
+      <div class="glass-card p-6 rounded-xl shadow-lg">
+        <h3 class="text-sm font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">{{ card[0] }}</h3>
+        <p class="text-4xl font-bold text-gray-900 dark:text-gray-100">{{ card[1] }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {{ barList("Roles by area", rs.byCategory, "roles") }}
+      {{ barList("Where the roles come from", rs.byOrigin, "roles") }}
+      {{ barList("Certifications by career stage", rs.byStage, "certifications") }}
+      {{ barList("Institutes with the most certifications", rs.topIssuers, "certifications") }}
+      {{ barList("Certifications used by the most roles", rs.topCerts, "roles") }}
+    </div>
+  </section>
+
   <!-- Charts Section -->
   <section aria-labelledby="charts-heading">
     <h2 id="charts-heading" class="sr-only">Data Visualizations</h2>

@@ -58,11 +58,11 @@ I compared the frameworks from the EU, the US, the UK, Canada, Australia and Sin
 
 I did not want to use only the ENISA roles. The gap in cybersecurity is not only an EU problem, it is worldwide. ISC2 estimated [4.8 million missing people globally](https://www.isc2.org/insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study) in 2024.
 
-So the map has 32 roles, checked against EU and international frameworks and linked to 121 certifications.
+So the map has 32 roles, checked against EU and international frameworks and linked to 138 certifications.
 
 ## Where do you fit?
 
-I have been in cybersecurity and data protection for more than 15 years, and I think I can help with this. Have a look at [the map](/cyber-role-map/). If you still don't know which role is for you, [write to me](mailto:pece@predragtasevski.com).
+I have been in cybersecurity and data protection for more than 15 years. I have also been involved in designing certifications as a Subject Matter Expert for CertNexus, for both the [CyberSec First Responder (CFR)](/cyber-role-map/certifications/certnexus-cybersec-first-responder-cfr/) and [Cyber Secure Software Developer (CSSD)](/cyber-role-map/certifications/certnexus-cyber-secure-software-developer-cssd/) certification programs. So I think I can help with this. Have a look at [the map](/cyber-role-map/). If you still don't know which role is for you, [write to me](mailto:pece@predragtasevski.com).
 
 As I always say, cybersecurity is everyone's responsibility.
 

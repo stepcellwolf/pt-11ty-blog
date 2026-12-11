@@ -102,7 +102,7 @@ eleventyComputed:
   <div class="cp-grid cp-grid--two">
     <section class="cp-card">
       <h2>Hands-on practice</h2>
-      <ul class="cp-checklist">{% for x in p.practice %}<li>{{ x }}</li>{% endfor %}</ul>
+      <ul class="cp-checklist">{% for x in p.practice %}<li>{% if x.url %}<a href="{{ x.url }}" rel="noopener">{{ x.text }}</a>{% else %}{{ x }}{% endif %}</li>{% endfor %}</ul>
     </section>
     <section class="cp-card cp-card--project">
       <h2>Mentoring portfolio project</h2>

@@ -177,6 +177,7 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 .cp-certindex li { display: flex; flex-wrap: wrap; gap: .2rem .5rem; align-items: baseline; }
 .cp-issuer-group h2 { font-size: 1.15rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: baseline; }
 .cp-issuer-group h2 .cp-issuer { font-size: .85rem; font-weight: 400; }
+.cp-issuer-group h2 .cp-issuer-full { font-size: .9rem; font-weight: 400; color: var(--cp-muted); }
 .cp-certroles { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
 .cp-certroles h3 { margin: .4rem 0; font-size: 1.05rem; }
 .cp-certroles p { margin: .3rem 0; }
