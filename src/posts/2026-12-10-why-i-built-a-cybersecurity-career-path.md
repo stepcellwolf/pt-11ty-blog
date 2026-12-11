@@ -62,9 +62,17 @@ So the map has 32 roles, checked against EU and international frameworks and lin
 
 ## Where do you fit?
 
-I have been in cybersecurity and data protection for more than 15 years. I have also been involved in designing certifications as a Subject Matter Expert for CertNexus, for both the [CyberSec First Responder (CFR)](/cyber-role-map/certifications/certnexus-cybersec-first-responder-cfr/) and [Cyber Secure Software Developer (CSSD)](/cyber-role-map/certifications/certnexus-cyber-secure-software-developer-cssd/) certification programs. So I think I can help with this. Have a look at [the map](/cyber-role-map/). If you still don't know which role is for you, [write to me](mailto:pece@predragtasevski.com).
+I have been in cybersecurity and data protection for more than 15 years. I have also been involved in designing certifications as a Subject Matter Expert for CertNexus, for both the [CyberSec First Responder (CFR)](/cyber-role-map/certifications/certnexus-cybersec-first-responder-cfr/) and [Cyber Secure Software Developer (CSSD)](/cyber-role-map/certifications/certnexus-cyber-secure-software-developer-cssd/) certification programs. So I think I can help with this. Have a look at the [Cyber Role Map](/cyber-role-map/). If you still don't know which role is for you, [join the mentoring waitlist](/mentoring/).
 
 As I always say, cybersecurity is everyone's responsibility.
+
+## Found the Cyber Role Map useful?
+
+The Cyber Role Map is free and public. If it helped you, you can support it with a coffee or a small donation.
+
+<script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#1e40af', 'Q4R82C8EZW');kofiwidget2.draw();</script>
+
+<p><small>The button is loaded from Ko-fi, an external site, and opens in a new tab.</small></p>
 
 ---
 
