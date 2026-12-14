@@ -604,9 +604,9 @@ img {
   }
 }
 
-/* Desktop navigation takes over at 80rem (Tailwind xl). The unlayered
-   `button { display: inline-flex }` rule above beats the `xl:hidden` utility. */
-@media (min-width: 80rem) {
+/* Desktop navigation takes over at 64rem (Tailwind lg). The unlayered
+   `button { display: inline-flex }` rule above beats the `lg:hidden` utility. */
+@media (min-width: 64rem) {
   button[data-mobile-menu-button] {
     display: none;
   }
@@ -703,7 +703,7 @@ a.hp-link:hover { color: var(--hp-blue); text-decoration: underline; }
 
 .hp-mentor { display: grid; overflow: hidden; border-radius: 1rem; background: #0f172a; }
 html.dark .hp-mentor { background: #1e293b; }
-.hp-mentor-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 60%; border-radius: 0; }
+.hp-mentor-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 40%; border-radius: 0; }
 .hp-mentor-body { align-self: center; padding: 2rem; }
 .hp .hp-mentor h2 { color: #fff; }
 .hp .hp-mentor p { color: #cbd5e1; }

@@ -1882,6 +1882,121 @@
       }
     },
     {
+      "slug": "embedded-security",
+      "name": "Embedded & IoT Product Security Engineer",
+      "short": "Embedded / IoT Security",
+      "category": "build",
+      "baseProfiles": [
+        "implementer",
+        "architect"
+      ],
+      "why": "The CRA covers every product with digital elements, and the EN 18031 standards apply to radio equipment. Manufacturers of connected devices need engineers who secure the device itself: boot chain, firmware, updates and hardware interfaces. No framework defines this as a dedicated role yet.",
+      "altTitles": [
+        "Embedded Security Engineer",
+        "Firmware Security Engineer",
+        "IoT Security Engineer",
+        "Hardware Security Engineer"
+      ],
+      "summary": "Secures connected devices from the silicon and firmware up, so the product stays trustworthy in the field.",
+      "mission": "Designs and tests the security of embedded products: secure boot, signed firmware and updates, protected keys and locked-down debug interfaces. Finds weaknesses by analysing firmware and hardware, and supplies the evidence a manufacturer needs for CRA and radio equipment conformity.",
+      "skills": [
+        "Secure boot, chain of trust and hardware roots of trust (secure elements, TPM, TrustZone)",
+        "Firmware signing, secure over-the-air updates and rollback protection",
+        "Firmware extraction, reverse engineering and fuzzing",
+        "Debug interface (JTAG, SWD, UART) and side-channel awareness",
+        "ETSI EN 303 645, EN 18031 and CRA essential requirements for devices"
+      ],
+      "deliverables": [
+        "Threat model and security architecture for a device",
+        "Secure boot and signed update design",
+        "Firmware security assessment report"
+      ],
+      "certs": {
+        "practitioner": [
+          {
+            "name": "CertNexus Certified IoT Security Practitioner (CIoTSP)",
+            "issuer": "CertNexus"
+          },
+          {
+            "name": "Practical IoT Pentest Associate (PIPA)",
+            "issuer": "TCM Security"
+          },
+          {
+            "name": "Linux Foundation: EU Cyber Resilience Act (CRA) for Embedded Systems (AC6403)",
+            "issuer": "Linux Foundation"
+          }
+        ],
+        "professional": [
+          {
+            "name": "ISA/IEC 62443 Design Specialist",
+            "issuer": "ISA"
+          },
+          {
+            "name": "ISC2 CSSLP",
+            "issuer": "ISC2"
+          }
+        ],
+        "expert": [
+          {
+            "name": "ISA/IEC 62443 Cybersecurity Expert (all four certificates)",
+            "issuer": "ISA"
+          },
+          {
+            "name": "Evaluator experience with SESIP, PSA Certified or EUCC (Common Criteria) schemes",
+            "kind": "other"
+          }
+        ]
+      },
+      "practice": [
+        "Extract the firmware of a router you own and analyse it with binwalk",
+        "Lock the debug port and enable secure boot on a development board",
+        "Read ETSI EN 303 645 and check a device you use against its 13 provisions"
+      ],
+      "project": "Take a development board and build a secure product baseline: threat model, secure boot, signed updates with rollback protection, locked debug ports and a firmware assessment report you can show to an employer.",
+      "related": [
+        "devsecops",
+        "ot-security",
+        "product-conformity",
+        "pentester"
+      ],
+      "origin": "regulation",
+      "originDetail": "Cyber Resilience Act and the Radio Equipment Directive (EN 18031). ESCO lists an \"embedded system security engineer\" occupation that shares tasks with the ECSF Cybersecurity Implementer, but no skills framework has a dedicated role",
+      "fw": {
+        "ecsf": {
+          "level": "P",
+          "text": "Partly covered by the ECSF profiles listed under \"Builds on\""
+        },
+        "nice": {
+          "level": "P",
+          "text": "Secure Systems Development (partly)"
+        },
+        "dcwf": {
+          "level": "P",
+          "text": "Same NICE work role adopted in DCWF: Secure Systems Development (partly)"
+        },
+        "uk": {
+          "level": "N",
+          "text": ""
+        },
+        "ca": {
+          "level": "N",
+          "text": ""
+        },
+        "au": {
+          "level": "N",
+          "text": ""
+        },
+        "sg": {
+          "level": "N",
+          "text": ""
+        },
+        "sfia": {
+          "level": "N",
+          "text": ""
+        }
+      }
+    },
+    {
       "slug": "ai-security",
       "name": "AI Security Engineer",
       "short": "AI Security Engineer",

@@ -1,7 +1,7 @@
 ---
 title: "You want to switch to cybersecurity. But which role? Which certificates?"
 date: 2026-12-10
-description: "Find your cybersecurity role and the certificates that get you there, including 11 new roles I added for new EU regulation and emerging technology."
+description: "Find your cybersecurity role and the certificates that get you there, including 12 new roles I added for new EU regulation and emerging technology."
 tags: [cybersecurity, mentoring, career]
 draft: false
 ---
@@ -52,13 +52,15 @@ These three have totally different requirements, so one person with one set of s
 
 That is where roles like [integrated compliance officer](/cyber-role-map/integrated-compliance/), [operational resilience manager](/cyber-role-map/operational-resilience/) and [product conformity specialist](/cyber-role-map/product-conformity/) come in.
 
-I compared the frameworks from the EU, the US, the UK, Canada, Australia and Singapore, and none of them has a dedicated role for these. Some cover a part, some nothing at all. So I added 11 roles myself, from my own work and experience. The other six are [health and medical devices](/cyber-role-map/health-medtech/), [transport](/cyber-role-map/transport-mobility/), [post-quantum cryptography](/cyber-role-map/pqc-migration/), [hybrid threats](/cyber-role-map/hybrid-threats/), [digital sovereignty](/cyber-role-map/sovereign-cloud/) and [detection engineering](/cyber-role-map/detection-engineer/).
+The CRA also needs people who secure the device itself, with secure boot, signed firmware and locked debug ports. That is the [embedded and IoT product security engineer](/cyber-role-map/embedded-security/). There is no widely recognised certification for it yet. The closest are the hands-on [Practical IoT Pentest Associate](/cyber-role-map/certifications/practical-iot-pentest-associate-pipa/) and CertNexus CIoTSP, together with standards like ETSI EN 303 645.
+
+I compared the frameworks from the EU, the US, the UK, Canada, Australia and Singapore, and none of them has a dedicated role for these. Some cover a part, some nothing at all. So I added 12 roles myself, from my own work and experience. The other seven are [health and medical devices](/cyber-role-map/health-medtech/), [transport](/cyber-role-map/transport-mobility/), [embedded and IoT product security](/cyber-role-map/embedded-security/), [post-quantum cryptography](/cyber-role-map/pqc-migration/), [hybrid threats](/cyber-role-map/hybrid-threats/), [digital sovereignty](/cyber-role-map/sovereign-cloud/) and [detection engineering](/cyber-role-map/detection-engineer/).
 
 ## Not only for Europe
 
 I did not want to use only the ENISA roles. The gap in cybersecurity is not only an EU problem, it is worldwide. ISC2 estimated [4.8 million missing people globally](https://www.isc2.org/insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study) in 2024.
 
-So the map has 32 roles, checked against EU and international frameworks and linked to 138 certifications.
+So the map has 33 roles, checked against EU and international frameworks and linked to 140 certifications.
 
 ## Where do you fit?
 
