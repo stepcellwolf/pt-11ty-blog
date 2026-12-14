@@ -214,7 +214,6 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 .cp-field label { font-weight: 600; }
 .cp-field input { font: inherit; padding: .6rem .8rem; border: 1px solid var(--cp-line); border-radius: var(--cp-radius); background: var(--cp-bg); color: var(--cp-text); width: 100%; box-sizing: border-box; }
 .cp-field input[aria-invalid="true"] { border-color: #b91c1c; }
-.cp-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .cp-wl-status { margin: 0; font-weight: 600; }
 .cp-wl-status:empty { display: none; }
 .cp-wl-status.is-ok { color: #166534; }

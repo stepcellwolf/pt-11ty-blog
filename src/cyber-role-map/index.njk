@@ -152,7 +152,7 @@ eleventyNavigation:
     <h2 id="cp-wl">Want guidance on your path?</h2>
     <p>I'm exploring a 90-day mentoring program with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
     <p><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button></p>
-    <form class="cp-wl-form" id="cp-wl-form" action="{{ s.waitlistEndpoint }}" method="post" novalidate>
+    <form class="cp-wl-form" id="cp-wl-form" action="{{ s.contactUrl }}?subject=Mentoring%20waitlist" method="post" enctype="text/plain" novalidate>
       <div class="cp-field">
         <label for="cp-wl-name">Name</label>
         <input id="cp-wl-name" name="name" type="text" autocomplete="name" required>
@@ -166,12 +166,8 @@ eleventyNavigation:
         <input id="cp-wl-role" name="role" type="text" autocomplete="organization-title" aria-describedby="cp-wl-role-hint">
         <span class="cp-note" id="cp-wl-role-hint">For example SOC analyst, or no IT background yet.</span>
       </div>
-      <div class="cp-field cp-hp" aria-hidden="true">
-        <label for="cp-wl-web">Leave this field empty</label>
-        <input id="cp-wl-web" name="website" type="text" tabindex="-1" autocomplete="off">
-      </div>
-      <p class="cp-note">I use these details only for the mentoring waitlist. You will get a confirmation email first, and you are on the list only after you confirm. Read the <a href="/mentoring/#privacy">privacy notice</a>.</p>
-      <p><button type="submit" class="cp-btn">Join the waitlist</button></p>
+      <p class="cp-note">I use these details only for the mentoring waitlist. When you click Send, your email app opens with a message to me, already filled in. Press send in your email app to join the waitlist. Read the <a href="/mentoring/#privacy">privacy notice</a>.</p>
+      <p><button type="submit" class="cp-btn">Send</button></p>
       <p class="cp-wl-status" role="status" aria-live="polite" tabindex="-1"></p>
     </form>
   </section>

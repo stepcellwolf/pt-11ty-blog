@@ -84,7 +84,6 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (form.elements.website.value) return; // spam trap
     [name, email].forEach(function (f) { f.removeAttribute('aria-invalid'); });
     var bad = [name, email].filter(function (f) { return !f.value.trim() || !f.checkValidity(); });
     if (bad.length) {
@@ -93,18 +92,10 @@
       bad[0].focus();
       return;
     }
-    var action = form.getAttribute('action');
-    if (!action || action === 'FORM_ENDPOINT') { say('The waitlist is not connected yet. Please email me instead.', 'error'); return; }
-    var button = form.querySelector('button[type="submit"]');
-    button.disabled = true;
-    say('Sending…', '');
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-      .then(function (r) {
-        if (!r.ok) throw new Error(String(r.status));
-        form.reset();
-        say('Thank you. Check your inbox for a confirmation email and click the link in it to join the waitlist.', 'ok');
-      })
-      .catch(function () { say('Something went wrong and your details were not sent. Please try again later or email me.', 'error'); })
-      .then(function () { button.disabled = false; });
+    // No server: open the visitor's email app with the message already filled in.
+    var to = (form.getAttribute('action') || '').split('?')[0].replace(/^mailto:/, '');
+    var lines = ['Please add me to the mentoring waitlist.', '', 'Name: ' + name.value.trim(), 'Email: ' + email.value.trim(), 'Current or target role: ' + (form.elements.role.value.trim() || '(not given)')];
+    window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Mentoring waitlist') + '&body=' + encodeURIComponent(lines.join('\r\n'));
+    say('Your email app should open with your details filled in. Press send there to join the waitlist. Nothing is sent until you do. If nothing opened, write to ' + to + ' with your name, email and role.', 'ok');
   });
 })();
