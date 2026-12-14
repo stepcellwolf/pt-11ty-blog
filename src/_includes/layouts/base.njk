@@ -69,12 +69,12 @@
             "url": "{{ site.url }}",
             "logo": {
                 "@type": "ImageObject",
-                "url": "{{ site.url }}/assets/images/headshot.png"
+                "url": "{{ site.url }}/assets/images/avatar.png"
             }
         },
         "image": {
             "@type": "ImageObject",
-            "url": "{{ site.url }}/assets/images/og-image.jpg"
+            "url": "{{ site.url }}/assets/images/og-default.jpg"
         },
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -144,7 +144,7 @@
                 </div>
                 
                 <!-- Desktop Navigation -->
-                <div class="hidden xl:block site-nav-desktop">
+                <div class="hidden lg:block site-nav-desktop">
                     <ul class="site-nav">
                         {% for entry in collections.all | eleventyNavigation %}{% if not entry.hidden %}
                         <li><a href="{{ entry.url }}" class="nav-link site-nav-link{% if entry.key == "Mentoring" %} site-nav-cta{% endif %}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
@@ -167,7 +167,7 @@
                     </button>
                     
                     <!-- Mobile menu button -->
-                    <button type="button" onclick="toggleMobileMenu()" class="xl:hidden min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200" aria-label="Toggle menu" data-mobile-menu-button>
+                    <button type="button" onclick="toggleMobileMenu()" class="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200" aria-label="Toggle menu" data-mobile-menu-button>
                         <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
@@ -176,7 +176,7 @@
             </div>
             
             <!-- Mobile Navigation -->
-            <div id="mobile-menu" class="hidden xl:hidden" data-mobile-menu-panel>
+            <div id="mobile-menu" class="hidden lg:hidden" data-mobile-menu-panel>
                 <ul class="site-nav site-nav-mobile">
                     {% for entry in collections.all | eleventyNavigation %}{% if not entry.hidden %}
                     <li><a href="{{ entry.url }}" class="nav-link site-nav-link{% if entry.key == "Mentoring" %} site-nav-cta{% endif %}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
@@ -260,7 +260,6 @@
                         <li><a class="nav-link site-footer-link" href="{{ site.social.twitter }}" target="_blank" rel="noopener noreferrer">X</a></li>
                         <li><a class="nav-link site-footer-link" href="{{ site.social.mastodon }}" target="_blank" rel="me noopener noreferrer">Mastodon</a></li>
                         <li><a class="nav-link site-footer-link" href="/resume/?download">Download CV</a></li>
-                        <li><a class="nav-link site-footer-link" href="/photography/">Photography</a></li>
                         <li><a class="nav-link site-footer-link" href="/stats/">Stats</a></li>
                     </ul>
                 </nav>
