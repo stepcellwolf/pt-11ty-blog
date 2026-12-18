@@ -3,8 +3,7 @@ title: "The Cyber Role Map — a cybersecurity career path"
 description: "A cybersecurity career path: find your role and the certifications that lead to it, mapped across EU and international frameworks."
 permalink: "/cyber-role-map/"
 eleventyNavigation:
-  key: The Cyber Role Map
-  parent: Mentoring
+  key: Cyber Role Map
   hidden: true
 ---
 {%- from "cyberpath/macros.njk" import certList, badge, fwTags, kofi -%}
@@ -14,8 +13,12 @@ eleventyNavigation:
 
 <div class="cp cp--{{ s.theme or 'auto' }}">
 
+  <nav class="cp-crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Cyber Role Map</span>
+  </nav>
+
   <header class="cp-hero">
-    <p class="cp-eyebrow">Mentoring programme</p>
+    <p class="cp-eyebrow">Free career guide</p>
     <h1>The Cyber Role Map</h1>
     <p class="cp-lead"><strong>Find your role, then the certificates that get you there.</strong></p>
     <p class="cp-lead">A practical route from zero to cybersecurity expert. It combines the <strong>cybersecurity workforce frameworks used worldwide</strong> — EU ECSF, US NICE and DoD DCWF, UK Cyber Security Council, Canada, Australia, Singapore and SFIA — with an <strong>up-to-date certification roadmap</strong>, and adds the roles needed in 2027 — driven by NIS2, the AI Act, the CRA, DORA, eIDAS 2 and the new horizontal EU rulebook.</p>
@@ -27,74 +30,12 @@ eleventyNavigation:
       <div><strong>{{ cp.frameworkCount }}</strong><span>frameworks compared</span></div>
       <div><strong>{{ cp.stages | length }}</strong><span>career stages</span></div>
     </div>
-    <p><a class="cp-btn" href="#waitlist">{{ s.contactLabel }}</a> <a class="cp-btn cp-btn--ghost" href="#roles">Explore the roles</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/">Find roles by certification</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}reference/">Reference tables</a></p>
+    <p><a class="cp-btn" href="#roles">Explore the roles</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}certifications/">Find roles by certification</a> <a class="cp-btn cp-btn--ghost" href="{{ s.basePath }}reference/">Reference tables</a></p>
   </header>
 
   <section class="cp-section" aria-labelledby="cp-why">
     <h2 id="cp-why">Why this map</h2>
     <p>Most people starting in cybersecurity ask the wrong first question: <em>“Which certificate should I get?”</em> The better question is <em>“Which job do I want?”</em> Workforce frameworks answer the second question: the EU, the US, the UK, Canada, Australia and Singapore each define the roles employers hire for. The certification roadmap answers the first. But no single framework covers every role, they use different names for the same job, and the certification chart is a community project that predates many of the newest AI, OT and governance certificates. This page puts all of them side by side, updates them and fills the gaps — especially in governance, where a wave of horizontal EU legislation is creating roles that did not exist three years ago.</p>
-  </section>
-
-  <section class="cp-section" aria-labelledby="cp-how">
-    <h2 id="cp-how">How the mentoring works</h2>
-    <p>I mentor as my time allows. When we work together, this is the route we usually follow.</p>
-    <ol class="cp-steps">
-      {%- for step in cp.mentoringSteps %}
-      <li><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>
-      {%- endfor %}
-    </ol>
-  </section>
-
-  <section class="cp-section" aria-labelledby="cp-reality">
-    <h2 id="cp-reality">Reality check from the community</h2>
-    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
-    <div class="cp-grid">
-      {%- for r in cp.realityCheck %}
-      <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
-      {%- endfor %}
-    </div>
-  </section>
-
-  <section class="cp-section" aria-labelledby="cp-stages">
-    <h2 id="cp-stages">The four stages</h2>
-    <ol class="cp-ladder">
-      {%- for st in cp.stages %}
-      <li class="cp-ladder-step cp-stage--{{ st.id }}">
-        <span class="cp-ladder-num">{{ loop.index }}</span>
-        <div>
-          <h3>{{ st.name }} <small>{{ st.experience }}</small></h3>
-          <p>{{ st.goal }}</p>
-        </div>
-      </li>
-      {%- endfor %}
-    </ol>
-  </section>
-
-  <section class="cp-section" id="foundation" aria-labelledby="cp-found">
-    <h2 id="cp-found">Stage 1 — the foundation everyone shares</h2>
-    <p>Every role profile starts here. You do not need every certificate below: choose <strong>one per area</strong>, and skip the ones you can already prove with experience.</p>
-    <div class="cp-grid cp-grid--found">
-      {%- for f in cp.foundation %}
-      <div class="cp-card">
-        <h3>{{ f.area }}</h3>
-        {{ certList(f.certs, cp.issuers, s.basePath) }}
-      </div>
-      {%- endfor %}
-    </div>
-    <h3>Skills to practise during the foundation stage</h3>
-    <ul class="cp-checklist">
-      {%- for sk in cp.foundationSkills %}<li>{{ sk }}</li>{% endfor %}
-    </ul>
-  </section>
-
-  <section class="cp-section" aria-labelledby="cp-2027">
-    <h2 id="cp-2027">What changes in 2027</h2>
-    <p>These are the developments that shape which skills employers will pay for. They are why the map does not stop at any single framework: it includes every role that at least one framework defines, plus {{ cp.origins.regulation.count }} roles driven by new EU regulation and {{ cp.origins.emerging.count }} emerging roles that no framework defines as a dedicated role yet.</p>
-    <div class="cp-grid">
-      {%- for t in cp.trends2027 %}
-      <div class="cp-card cp-card--trend"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>
-      {%- endfor %}
-    </div>
   </section>
 
   <section class="cp-section" id="roles" aria-labelledby="cp-roles">
@@ -148,10 +89,63 @@ eleventyNavigation:
     </div>
   </section>
 
+  <section class="cp-section" aria-labelledby="cp-stages">
+    <h2 id="cp-stages">The four stages</h2>
+    <ol class="cp-ladder">
+      {%- for st in cp.stages %}
+      <li class="cp-ladder-step cp-stage--{{ st.id }}">
+        <span class="cp-ladder-num">{{ loop.index }}</span>
+        <div>
+          <h3>{{ st.name }} <small>{{ st.experience }}</small></h3>
+          <p>{{ st.goal }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+
+  <section class="cp-section" id="foundation" aria-labelledby="cp-found">
+    <h2 id="cp-found">Stage 1 — the foundation everyone shares</h2>
+    <p>Every role profile starts here. You do not need every certificate below: choose <strong>one per area</strong>, and skip the ones you can already prove with experience.</p>
+    <div class="cp-grid cp-grid--found">
+      {%- for f in cp.foundation %}
+      <div class="cp-card">
+        <h3>{{ f.area }}</h3>
+        {{ certList(f.certs, cp.issuers, s.basePath) }}
+      </div>
+      {%- endfor %}
+    </div>
+    <h3>Skills to practise during the foundation stage</h3>
+    <ul class="cp-checklist">
+      {%- for sk in cp.foundationSkills %}<li>{{ sk }}</li>{% endfor %}
+    </ul>
+  </section>
+
+  <section class="cp-section" aria-labelledby="cp-2027">
+    <h2 id="cp-2027">What changes in 2027</h2>
+    <p>These are the developments that shape which skills employers will pay for. They are why the map does not stop at any single framework: it includes every role that at least one framework defines, plus {{ cp.origins.regulation.count }} roles driven by new EU regulation and {{ cp.origins.emerging.count }} emerging roles that no framework defines as a dedicated role yet.</p>
+    <div class="cp-grid">
+      {%- for t in cp.trends2027 %}
+      <div class="cp-card cp-card--trend"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="cp-section" aria-labelledby="cp-reality">
+    <h2 id="cp-reality">Reality check from the community</h2>
+    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
+    <div class="cp-grid">
+      {%- for r in cp.realityCheck %}
+      <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </section>
+
   <section class="cp-section cp-waitlist" id="waitlist" aria-labelledby="cp-wl">
     <h2 id="cp-wl">Want guidance on your path?</h2>
     <p>I'm exploring a 90-day mentoring program with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
     <p><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button></p>
+    <p class="cp-note">Want the details first? <a href="/mentoring/">See how the mentoring would work</a>.</p>
     <form class="cp-wl-form" id="cp-wl-form" action="{{ s.contactUrl }}?subject=Mentoring%20waitlist" method="post" enctype="text/plain" novalidate>
       <div class="cp-field">
         <label for="cp-wl-name">Name</label>
@@ -172,8 +166,6 @@ eleventyNavigation:
     </form>
   </section>
 
-  {{ kofi(s) }}
-
   <section class="cp-section cp-sources" aria-labelledby="cp-src">
     <h2 id="cp-src">Sources and method</h2>
     <ul>
@@ -188,6 +180,8 @@ eleventyNavigation:
     </ul>
     <p class="cp-reviewed">Last reviewed: {{ s.lastReviewed }}</p>
   </section>
+
+  {{ kofi(s) }}
 
 </div>
 
