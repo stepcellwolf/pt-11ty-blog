@@ -16,7 +16,7 @@
       <span class="cp-issuer">{{ c.issuer }}</span>
       {%- endif %}
     {%- endif %}
-    {%- if c.note %}<span class="cp-note">— {{ c.note }}</span>{% endif %}
+    {%- if c.note %}<span class="cp-note">({{ c.note }})</span>{% endif %}
   </li>
   {%- endfor %}
 </ul>

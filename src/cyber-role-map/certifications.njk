@@ -1,5 +1,5 @@
 ---
-title: "Certifications — find your cybersecurity role"
+title: "Certifications: find your cybersecurity role"
 description: "Already certified? Look up your certification and see which cybersecurity roles it supports, at which career stage, and what to aim for next."
 permalink: "/cyber-role-map/certifications/"
 ---
@@ -16,7 +16,7 @@ permalink: "/cyber-role-map/certifications/"
 
   <header class="cp-hero cp-hero--profile">
     <h1>Find your role by certification</h1>
-    <p class="cp-lead">Already certified? Tick the certifications you hold and see which roles they fit best, at which stage you are, and what to aim for next. {{ cp.certifications | length }} certifications from {{ cp.certIssuers | length }} issuers — every one has its own page, linked to its roles.</p>
+    <p class="cp-lead">Already certified? Tick the certifications you hold and see which roles they fit best, at which stage you are, and what to aim for next. {{ cp.certifications | length }} certifications from {{ cp.certIssuers | length }} issuers. Every one has its own page, linked to its roles.</p>
   </header>
 
   <section class="cp-card cp-matcher" id="match" aria-labelledby="cp-match-h" hidden>
@@ -58,7 +58,7 @@ permalink: "/cyber-role-map/certifications/"
 
   {{ kofi(s) }}
 
-  <p class="cp-sources-mini">Only certifications are listed here. Role pages also mention a few things that are not certifications (degrees, security clearances, training) — those have no page of their own. Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.</p>
+  <p class="cp-sources-mini">Only certifications are listed here. Role pages also mention a few things that are not certifications (degrees, security clearances, training). Those have no page of their own. Certifications are a curated selection, not an endorsement. Last reviewed: {{ s.lastReviewed }}.</p>
 </div>
 <script type="application/json" id="cp-matcher-data">{{ cp.matcherJson | safe }}</script>
 <script>{% include "cyberpath/certs.js" %}</script>
