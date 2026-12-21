@@ -10,7 +10,8 @@
 
   // Only accept values that exist as buttons, so a mistyped link can never hide every role.
   function isValid(group, value) {
-    return !!bar.querySelector('.cp-filter-row[data-group="' + group + '"] button[data-filter="' + value + '"]');
+    var row = bar.querySelector('.cp-filter-row[data-group="' + group + '"]');
+    return !!row && !!(row.querySelector('button[data-filter="' + value + '"]') || row.querySelector('option[value="' + value + '"]'));
   }
 
   function render() {
@@ -19,6 +20,8 @@
       row.querySelectorAll('button[data-filter]').forEach(function (b) {
         b.setAttribute('aria-pressed', String(b.dataset.filter === state[g]));
       });
+      var sel = row.querySelector('select[data-filter-select]');
+      if (sel) sel.value = state[g];
     });
     var shown = 0;
     cards.forEach(function (c) {
@@ -46,6 +49,14 @@
     var btn = e.target.closest('button[data-filter]');
     if (!btn) return;
     state[btn.closest('.cp-filter-row').dataset.group] = btn.dataset.filter;
+    render();
+    updateHash();
+  });
+
+  bar.addEventListener('change', function (e) {
+    var sel = e.target.closest('select[data-filter-select]');
+    if (!sel) return;
+    state[sel.closest('.cp-filter-row').dataset.group] = sel.value;
     render();
     updateHash();
   });

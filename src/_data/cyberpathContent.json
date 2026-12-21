@@ -97,7 +97,7 @@
       "name": "Expert / Leader",
       "experience": "6+ years",
       "roadmapLevel": "Expert",
-      "goal": "Shape strategy, architecture or research across the organisation — and give back by mentoring the next generation."
+      "goal": "Shape strategy, architecture or research across the organisation, and give back by mentoring the next generation."
     }
   ],
   "foundation": [
@@ -350,7 +350,7 @@
         "Security Operations Analyst"
       ],
       "summary": "Monitors the organisation's security, detects incidents and leads the response.",
-      "mission": "Watches security events, analyses alerts, contains and eradicates threats, restores operations and documents lessons learned — including reporting significant incidents within NIS2 deadlines.",
+      "mission": "Watches security events, analyses alerts, contains and eradicates threats, restores operations and documents lessons learned. That includes reporting significant incidents within NIS2 deadlines.",
       "skills": [
         "SIEM and EDR operation",
         "Log and network traffic analysis",
@@ -1058,7 +1058,7 @@
         "Cybersecurity Developer"
       ],
       "summary": "Deploys, configures and operates the security controls that protect systems.",
-      "mission": "Implements and maintains security solutions — identity, network, endpoint, cloud and application controls — and automates security into development and operations pipelines.",
+      "mission": "Implements and maintains security solutions (identity, network, endpoint, cloud and application controls) and automates security into development and operations pipelines.",
       "skills": [
         "Hardening Linux, Windows and containers",
         "Infrastructure as code and CI/CD security",
@@ -1636,7 +1636,7 @@
         "risk-manager",
         "incident-responder"
       ],
-      "why": "NIS2 covers energy, water, transport and manufacturing — sectors where industrial control systems run the physical world and where safety and availability come before confidentiality.",
+      "why": "NIS2 covers energy, water, transport and manufacturing. In these sectors industrial control systems run the physical world, and safety and availability come before confidentiality.",
       "altTitles": [
         "ICS Security Engineer",
         "Industrial Cybersecurity Engineer",
@@ -1713,7 +1713,7 @@
         "incident-responder"
       ],
       "origin": "framework",
-      "originDetail": "US NICE Framework v2.0 — OT Cybersecurity Engineering work role; ISA/IEC 62443 practice",
+      "originDetail": "US NICE Framework v2.0, OT Cybersecurity Engineering work role; ISA/IEC 62443 practice",
       "fw": {
         "ecsf": {
           "level": "N",
@@ -1844,7 +1844,7 @@
         "pentester"
       ],
       "origin": "framework",
-      "originDetail": "US NICE Framework — Secure Software Development; UK CSC Secure System Development; reinforced by the EU CRA",
+      "originDetail": "US NICE Framework, Secure Software Development; UK CSC Secure System Development; reinforced by the EU CRA",
       "fw": {
         "ecsf": {
           "level": "P",
@@ -2012,7 +2012,7 @@
         "ML Security Engineer",
         "AI Platform Security Engineer"
       ],
-      "summary": "Secures AI systems — models, data, pipelines and agents — and tests them like an attacker.",
+      "summary": "Secures AI systems (models, data, pipelines and agents) and tests them like an attacker.",
       "mission": "Threat-models AI applications, red-teams LLMs and agents (prompt injection, data poisoning, tool abuse), secures the ML supply chain and builds guardrails and monitoring for AI in production.",
       "skills": [
         "OWASP Top 10 for LLM Applications and MITRE ATLAS",
@@ -2094,7 +2094,7 @@
         },
         "dcwf": {
           "level": "P",
-          "text": "AI/ML Specialist, AI Test & Evaluation Specialist — AI engineering roles that include some AI security (partly)"
+          "text": "AI/ML Specialist, AI Test & Evaluation Specialist: AI engineering roles that include some AI security (partly)"
         },
         "uk": {
           "level": "N",
@@ -2213,7 +2213,7 @@
         "ai-security"
       ],
       "origin": "framework",
-      "originDetail": "US DoD DCWF — AI Risk & Ethics Specialist work role; reinforced by the EU AI Act and ISO/IEC 42001",
+      "originDetail": "US DoD DCWF, AI Risk & Ethics Specialist work role; reinforced by the EU AI Act and ISO/IEC 42001",
       "fw": {
         "ecsf": {
           "level": "N",
@@ -2259,7 +2259,7 @@
         "ciso",
         "auditor"
       ],
-      "why": "Organisations now face NIS2, DORA, the CRA, the AI Act, GDPR, the Data Act, CER and eIDAS 2 at the same time. The EU itself is pushing to consolidate them — the Digital Omnibus proposes a single entry point for incident reporting — so employers need people who see the whole rulebook, not one law.",
+      "why": "Organisations now face NIS2, DORA, the CRA, the AI Act, GDPR, the Data Act, CER and eIDAS 2 at the same time. The EU itself is pushing to consolidate them: the Digital Omnibus proposes a single entry point for incident reporting. Employers need people who see the whole rulebook, not one law.",
       "altTitles": [
         "Digital Compliance Officer",
         "Regulatory GRC Lead",
@@ -2385,7 +2385,7 @@
         "Secure Procurement Advisor"
       ],
       "summary": "Assesses and controls the risk that comes in through suppliers, cloud providers and the software supply chain.",
-      "mission": "Runs supplier due diligence and monitoring, embeds security into procurement and contracts, maintains ICT third-party registers and plans exit and concentration risk — including geopolitical, non-technical risk.",
+      "mission": "Runs supplier due diligence and monitoring, embeds security into procurement and contracts, maintains ICT third-party registers and plans exit and concentration risk, including geopolitical, non-technical risk.",
       "skills": [
         "Supplier security assessment and monitoring",
         "Security clauses in procurement and contracts",
@@ -2446,7 +2446,7 @@
         "operational-resilience"
       ],
       "origin": "framework",
-      "originDetail": "US NICE Framework v2.2 — Cybersecurity Supply Chain Risk Management work role; reinforced by NIS2 and the CRA",
+      "originDetail": "US NICE Framework v2.2, Cybersecurity Supply Chain Risk Management work role; reinforced by NIS2 and the CRA",
       "fw": {
         "ecsf": {
           "level": "N",
@@ -2606,7 +2606,7 @@
         "auditor",
         "architect"
       ],
-      "why": "The CRA's reporting duties started in September 2026 and full obligations apply from 11 December 2027. Harmonised standards (EN 40000 series, building on EN 18031 for radio equipment) and notified bodies are coming online — manufacturers need people who can prove conformity.",
+      "why": "The CRA's reporting duties started in September 2026 and full obligations apply from 11 December 2027. Harmonised standards (EN 40000 series, building on EN 18031 for radio equipment) and notified bodies are coming online, so manufacturers need people who can prove conformity.",
       "altTitles": [
         "CRA Compliance Engineer",
         "Product Compliance Manager",
@@ -2947,7 +2947,7 @@
         "risk-manager",
         "legal-compliance"
       ],
-      "why": "Hospitals are a top ransomware target, health is a NIS2 sector, and the MDR requires cybersecurity for medical devices. The European Health Data Space adds new data-sharing obligations — yet very few professionals understand both clinical and security needs.",
+      "why": "Hospitals are a top ransomware target, health is a NIS2 sector, and the MDR requires cybersecurity for medical devices. The European Health Data Space adds new data-sharing obligations, yet very few professionals understand both clinical and security needs.",
       "altTitles": [
         "Medical Device Security Engineer",
         "Healthcare CISO",
@@ -3058,7 +3058,7 @@
         "auditor",
         "implementer"
       ],
-      "why": "Under eIDAS 2, every Member State must offer an EU Digital Identity Wallet by the end of 2026, and many regulated organisations must accept it about a year later. Identity is the new perimeter — and a new regulated market for trust services.",
+      "why": "Under eIDAS 2, every Member State must offer an EU Digital Identity Wallet by the end of 2026, and many regulated organisations must accept it about a year later. Identity is the new perimeter, and a new regulated market for trust services.",
       "altTitles": [
         "Identity & Access Architect",
         "EUDI Wallet Integration Engineer",
@@ -3123,7 +3123,7 @@
         "integrated-compliance"
       ],
       "origin": "framework",
-      "originDetail": "UK Cyber Security Council — Identity & Access Management specialism; reinforced by eIDAS 2 and the EU Digital Identity Wallet",
+      "originDetail": "UK Cyber Security Council, Identity & Access Management specialism; reinforced by eIDAS 2 and the EU Digital Identity Wallet",
       "fw": {
         "ecsf": {
           "level": "N",
@@ -3169,7 +3169,7 @@
         "implementer",
         "researcher"
       ],
-      "why": "The EU coordinated PQC roadmap asks organisations to start the move to quantum-safe cryptography now, with high-risk systems first. Most organisations don't even know where their cryptography is — crypto inventory and agility are scarce skills.",
+      "why": "The EU coordinated PQC roadmap asks organisations to start the move to quantum-safe cryptography now, with high-risk systems first. Most organisations don't even know where their cryptography is, so crypto inventory and agility are scarce skills.",
       "altTitles": [
         "Cryptography Engineer",
         "Crypto-Agility Architect",
@@ -3192,7 +3192,7 @@
       "certs": {
         "practitioner": [
           {
-            "name": "No mature vendor-neutral PQC certification yet — prove skills with projects",
+            "name": "No mature vendor-neutral PQC certification yet, so prove skills with projects",
             "kind": "other"
           },
           {
@@ -3249,7 +3249,7 @@
         },
         "uk": {
           "level": "P",
-          "text": "Cryptography & Communications Security — covers cryptography, not migration programmes specifically (partly)"
+          "text": "Cryptography & Communications Security: covers cryptography, not migration programmes specifically (partly)"
         },
         "ca": {
           "level": "N",
@@ -3551,7 +3551,7 @@
             "issuer": "GIAC"
           },
           {
-            "name": "Law-enforcement specialist training (e.g. CEPOL / Europol) — sworn officers only",
+            "name": "Law-enforcement specialist training (e.g. CEPOL / Europol), sworn officers only",
             "kind": "other"
           }
         ]
@@ -3568,7 +3568,7 @@
         "hybrid-threats"
       ],
       "origin": "framework",
-      "originDetail": "US NICE Framework — Investigation category",
+      "originDetail": "US NICE Framework, Investigation category",
       "fw": {
         "ecsf": {
           "level": "P",
@@ -3613,13 +3613,13 @@
         "incident-responder",
         "risk-manager"
       ],
-      "why": "Insiders — malicious, negligent or compromised — are behind a large share of data breaches, and remote work and AI tools make the problem harder to see.",
+      "why": "Insiders (malicious, negligent or compromised) are behind a large share of data breaches, and remote work and AI tools make the problem harder to see.",
       "altTitles": [
         "Insider Risk Analyst",
         "Insider Threat Program Manager",
         "Counter-Insider Threat Specialist"
       ],
-      "summary": "Detects and reduces risk from people inside the organisation — malicious, careless or compromised.",
+      "summary": "Detects and reduces risk from people inside the organisation, whether malicious, careless or compromised.",
       "mission": "Builds and runs an insider-risk programme, analyses behavioural and technical indicators, works with HR, legal and privacy teams, and investigates cases proportionately and lawfully.",
       "skills": [
         "User and entity behaviour analytics",
@@ -3677,7 +3677,7 @@
         "risk-manager"
       ],
       "origin": "framework",
-      "originDetail": "US NICE Framework — Insider Threat Analysis work role",
+      "originDetail": "US NICE Framework, Insider Threat Analysis work role",
       "fw": {
         "ecsf": {
           "level": "N",
@@ -3789,7 +3789,7 @@
         "incident-responder"
       ],
       "origin": "framework",
-      "originDetail": "UK Cyber Security Council — Vulnerability Management specialism",
+      "originDetail": "UK Cyber Security Council, Vulnerability Management specialism",
       "fw": {
         "ecsf": {
           "level": "P",
@@ -4054,7 +4054,7 @@
     },
     {
       "title": "Cyber Resilience Act",
-      "text": "CRA vulnerability and incident reporting applies from September 2026 and full obligations from December 2027 — product security and SBOM skills are in demand."
+      "text": "CRA vulnerability and incident reporting applies from September 2026 and full obligations from December 2027. Product security and SBOM skills are in demand."
     },
     {
       "title": "NIS2 in force across the EU",
@@ -4062,7 +4062,7 @@
     },
     {
       "title": "Post-quantum migration",
-      "text": "The EU coordinated PQC roadmap asks organisations to start moving to quantum-safe cryptography now, with high-risk systems first — crypto inventory is a new must-have skill."
+      "text": "The EU coordinated PQC roadmap asks organisations to start moving to quantum-safe cryptography now, with high-risk systems first. Crypto inventory is a new must-have skill."
     },
     {
       "title": "OT and critical infrastructure",
@@ -4070,7 +4070,7 @@
     },
     {
       "title": "One rulebook, many laws",
-      "text": "The Digital Omnibus proposes a single entry point to 'report once, share many' across NIS2, GDPR, DORA, eIDAS, CER and the CRA — rewarding people who understand all regimes together."
+      "text": "The Digital Omnibus proposes a single entry point to 'report once, share many' across NIS2, GDPR, DORA, eIDAS, CER and the CRA. It rewards people who understand all regimes together."
     },
     {
       "title": "Supply chain becomes geopolitics",
@@ -4078,7 +4078,7 @@
     },
     {
       "title": "Digital identity goes live",
-      "text": "EU Digital Identity Wallets arrive by the end of 2026, with acceptance obligations following — creating demand for identity and trust-service specialists."
+      "text": "EU Digital Identity Wallets arrive by the end of 2026, with acceptance obligations following. That creates demand for identity and trust-service specialists."
     },
     {
       "title": "Defence, space and hybrid threats",
@@ -4102,7 +4102,7 @@
     {
       "name": "AI Act",
       "scope": "Providers and deployers of AI systems",
-      "status": "Phased application through 2026–2027; the Digital Omnibus on AI proposes changes — check the current timeline",
+      "status": "Phased application through 2026–2027; the Digital Omnibus on AI proposes changes, so check the current timeline",
       "roles": [
         "ai-governance",
         "ai-security",
@@ -4143,7 +4143,7 @@
     },
     {
       "name": "CER Directive",
-      "scope": "Critical entities — physical and operational resilience",
+      "scope": "Critical entities: physical and operational resilience",
       "status": "Applies through national law",
       "roles": [
         "operational-resilience",
@@ -4285,7 +4285,7 @@
   "realityCheck": [
     {
       "title": "Certifications open doors, skills get the job",
-      "text": "Entry certificates like Security+ help you pass HR filters. Technical interviewers want proof you can do the work — that is why every role here has a portfolio project."
+      "text": "Entry certificates like Security+ help you pass HR filters. Technical interviewers want proof you can do the work. That is why every role here has a portfolio project."
     },
     {
       "title": "Choose a lane",

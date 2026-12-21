@@ -1,5 +1,5 @@
 ---
-title: "The Cyber Role Map — a cybersecurity career path"
+title: "The Cyber Role Map: a cybersecurity career path"
 description: "A cybersecurity career path: find your role and the certifications that lead to it, mapped across EU and international frameworks."
 permalink: "/cyber-role-map/"
 eleventyNavigation:
@@ -21,12 +21,10 @@ eleventyNavigation:
     <p class="cp-eyebrow">Free career guide</p>
     <h1>The Cyber Role Map</h1>
     <p class="cp-lead"><strong>Find your role, then the certificates that get you there.</strong></p>
-    <p class="cp-lead">A practical route from zero to cybersecurity expert. It combines the <strong>cybersecurity workforce frameworks used worldwide</strong> — EU ECSF, US NICE and DoD DCWF, UK Cyber Security Council, Canada, Australia, Singapore and SFIA — with an <strong>up-to-date certification roadmap</strong>, and adds the roles needed in 2027 — driven by NIS2, the AI Act, the CRA, DORA, eIDAS 2 and the new horizontal EU rulebook.</p>
+    <p class="cp-lead">A practical route from zero to cybersecurity expert. It brings together the <strong>workforce frameworks used worldwide</strong> (EU ECSF, US NICE and DoD DCWF, UK Cyber Security Council, Canada, Australia, Singapore and SFIA) with an <strong>up-to-date certification roadmap</strong>, and adds the roles that new EU rules are creating for 2027.</p>
     <p class="cp-tagline">“{{ s.tagline }}”</p>
     <div class="cp-stats">
-      {%- for key, o in cp.origins %}
-      <div><strong>{{ o.count }}</strong><span>{{ o.stat }}</span></div>
-      {%- endfor %}
+      <div><strong>{{ cp.profiles | length }}</strong><span>roles</span></div>
       <div><strong>{{ cp.frameworkCount }}</strong><span>frameworks compared</span></div>
       <div><strong>{{ cp.stages | length }}</strong><span>career stages</span></div>
     </div>
@@ -35,7 +33,9 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-why">
     <h2 id="cp-why">Why this map</h2>
-    <p>Most people starting in cybersecurity ask the wrong first question: <em>“Which certificate should I get?”</em> The better question is <em>“Which job do I want?”</em> Workforce frameworks answer the second question: the EU, the US, the UK, Canada, Australia and Singapore each define the roles employers hire for. The certification roadmap answers the first. But no single framework covers every role, they use different names for the same job, and the certification chart is a community project that predates many of the newest AI, OT and governance certificates. This page puts all of them side by side, updates them and fills the gaps — especially in governance, where a wave of horizontal EU legislation is creating roles that did not exist three years ago.</p>
+    <p>Most people starting in cybersecurity ask the wrong first question: <em>“Which certificate should I get?”</em> The better question is <em>“Which job do I want?”</em></p>
+    <p>Workforce frameworks answer the second question. The EU, the US, the UK, Canada, Australia and Singapore each define the roles employers hire for. The certification roadmap answers the first.</p>
+    <p>No single framework covers every role, they use different names for the same job, and the certification chart predates many of the newest AI, OT and governance certificates. This page puts them side by side and fills the gaps, especially in governance, where new EU legislation is creating roles that did not exist three years ago.</p>
   </section>
 
   <section class="cp-section" id="roles" aria-labelledby="cp-roles">
@@ -59,31 +59,33 @@ eleventyNavigation:
         {%- endfor %}
       </div>
       <div class="cp-filter-row" role="group" aria-labelledby="cp-f-source" data-group="origin">
-        <span class="cp-filter-label" id="cp-f-source">Origin</span>
+        <span class="cp-filter-label" id="cp-f-source">Role source</span>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         {%- for key, o in cp.origins %}
         <button type="button" data-filter="{{ key }}" aria-pressed="false">{{ o.label }}</button>
         {%- endfor %}
       </div>
       <div class="cp-filter-row" role="group" aria-labelledby="cp-f-fw" data-group="fw">
-        <span class="cp-filter-label" id="cp-f-fw">Framework</span>
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <label class="cp-filter-label" id="cp-f-fw" for="cp-f-fw-select">Framework</label>
+        <select id="cp-f-fw-select" class="cp-select" data-filter-select>
+        <option value="all">All frameworks</option>
         {%- for f in cp.frameworkKeys %}
-        <button type="button" data-filter="{{ f.key }}" aria-pressed="false">{{ f.short }} <span class="cp-count">{{ f.count }}</span></button>
+        <option value="{{ f.key }}">{{ f.short }} ({{ f.count }})</option>
         {%- endfor %}
+        </select>
       </div>
-      <p class="cp-note cp-filter-help">Framework shows every role that framework covers fully or partly — so you can see each one side by side. SFIA defines skills, not roles. The International Coalition publishes shared terminology only, so "Coalition" shows roles covered by at least one of its member frameworks (EU, US, UK, Canada, Australia, Singapore).</p>
+      <p class="cp-note cp-filter-help">Framework shows every role that framework covers fully or partly, so you can see each one side by side. SFIA defines skills, not roles. The International Coalition publishes shared terminology only, so "Coalition" shows roles covered by at least one of its member frameworks (EU, US, UK, Canada, Australia, Singapore).</p>
       <p class="cp-filter-status" aria-live="polite"></p>
     </div>
 
     <div class="cp-grid cp-grid--roles">
       {%- for p in cp.profiles %}
       <a class="cp-card cp-role" href="{{ s.basePath }}{{ p.slug }}/" data-category="{{ p.category }}" data-origin="{{ p.origin }}" data-fw="{{ p.fwKeys }}">
-        {{ badge(p, cp.origins) }}
+        <span class="cp-role-cat">{{ cp.categoryNames[p.category] }}</span>
         <h3>{{ p.name }}</h3>
         <p>{{ p.summary }}</p>
-        {{ fwTags(p, cp.frameworkKeys) }}
-        <span class="cp-role-meta">{{ cp.categoryNames[p.category] }} · also called {{ p.altTitles | first }}</span>
+        <span class="cp-role-meta">In {{ p.fwCovered }} of {{ cp.frameworkCount }} frameworks · {{ cp.origins[p.origin].label }}</span>
+        <span class="cp-role-link" aria-hidden="true">See the role →</span>
       </a>
       {%- endfor %}
     </div>
@@ -105,7 +107,7 @@ eleventyNavigation:
   </section>
 
   <section class="cp-section" id="foundation" aria-labelledby="cp-found">
-    <h2 id="cp-found">Stage 1 — the foundation everyone shares</h2>
+    <h2 id="cp-found">Stage 1: the foundation everyone shares</h2>
     <p>Every role profile starts here. You do not need every certificate below: choose <strong>one per area</strong>, and skip the ones you can already prove with experience.</p>
     <div class="cp-grid cp-grid--found">
       {%- for f in cp.foundation %}
@@ -133,7 +135,7 @@ eleventyNavigation:
 
   <section class="cp-section" aria-labelledby="cp-reality">
     <h2 id="cp-reality">Reality check from the community</h2>
-    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies — and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
+    <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies, and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
     <div class="cp-grid">
       {%- for r in cp.realityCheck %}
       <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
@@ -143,7 +145,7 @@ eleventyNavigation:
 
   <section class="cp-section cp-waitlist" id="waitlist" aria-labelledby="cp-wl">
     <h2 id="cp-wl">Want guidance on your path?</h2>
-    <p>I'm exploring a 90-day mentoring program with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
+    <p>Thinking about mentoring? I'm planning a 90-day programme with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
     <p><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button></p>
     <p class="cp-note">Want the details first? <a href="/mentoring/">See how the mentoring would work</a>.</p>
     <form class="cp-wl-form" id="cp-wl-form" action="{{ s.contactUrl }}?subject=Mentoring%20waitlist" method="post" enctype="text/plain" novalidate>
@@ -173,10 +175,10 @@ eleventyNavigation:
         {%- for fw in cp.frameworks %} <a href="{{ fw.url }}" rel="noopener">{{ fw.name }}</a> ({{ fw.steward }}){% if not loop.last %},{% else %}.{% endif %}{% endfor %}
         The 12 ECSF role profiles are © ENISA, used under CC BY 4.0, summarised and adapted (full text in the <a href="https://mta-sts.enisa.europa.eu/ECSF/#/profiles" rel="noopener">ECSF profiles tool</a>). Role titles in the other frameworks belong to their publishers.</li>
       <li>Certification levels: inspired by Paul Jerimy's <a href="https://pauljerimy.com/security-certification-roadmap/" rel="noopener">Security Certification Roadmap</a> (Beginner / Intermediate / Expert), refreshed with certifications released or renamed since then (for example CompTIA SecurityX, OSCP+ and new AI security certificates).</li>
-      <li>Every role is labelled with where it first comes from — the ECSF, another national framework, a new EU regulation or emerging demand — and tagged with every framework that includes it.</li>
+      <li>Every role is labelled with where it first comes from (the ECSF, another national framework, a new EU regulation or emerging demand) and tagged with every framework that includes it.</li>
       <li>The crosswalk between frameworks is my own mapping, not an official equivalence. Corrections are welcome.</li>
       <li>Community view: practitioner discussions and job-market analyses summarised in my own words; they inform the reality check and the Detection Engineer and GRC Engineer roles.</li>
-      <li>Certifications are a curated selection, not an endorsement and not a complete list. Exam versions, prices and prerequisites change — always check the issuer's site.</li>
+      <li>Certifications are a curated selection, not an endorsement and not a complete list. Exam versions, prices and prerequisites change, so always check the issuer's site.</li>
     </ul>
     <p class="cp-reviewed">Last reviewed: {{ s.lastReviewed }}</p>
   </section>

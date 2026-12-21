@@ -676,6 +676,7 @@ a.hp-btn-secondary:hover, button.hp-btn-secondary:hover, .cp a.cp-btn--ghost:hov
 .cp a.cp-btn, .cp button.cp-btn { border-radius: 0.5rem; border-width: 1px; font-size: 0.95rem; }
 #back-to-top { background-color: #1e40af; border-radius: 0.5rem; }
 #back-to-top:hover { background-color: #1e3a8a; }
+@media (max-width: 640px) { #back-to-top { bottom: .75rem !important; right: .75rem !important; } #back-to-top.visible { opacity: .85 !important; } }
 a.hp-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--hp-blue); }
 a.hp-link:hover { color: var(--hp-blue); text-decoration: underline; }
 

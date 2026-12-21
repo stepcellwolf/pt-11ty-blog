@@ -6,7 +6,7 @@ pagination:
   alias: c
 permalink: "/cyber-role-map/certifications/{{ c.slug }}/"
 eleventyComputed:
-  title: "{{ (c.name if c.name | length > 52 else c.name + ' — roles it fits') | safe }}"
+  title: "{{ (c.name if c.name | length > 52 else c.name + ': roles it fits') | safe }}"
   description: "Which cybersecurity roles {{ c.name | safe }} ({{ c.issuer | safe }}) supports, at which career stage, and the next certification to aim for in each role."
 ---
 {%- from "cyberpath/macros.njk" import badge, kofi -%}
@@ -33,7 +33,7 @@ eleventyComputed:
   {%- if c.foundation | length %}
   <aside class="cp-callout">
     <h2>Foundation for every role</h2>
-    <p>This certification is in the foundation stage ({{ c.foundation | join(", ") }}) that every role on this map shares. If you hold it, you have covered part of stage 1 — <a href="{{ s.basePath }}#foundation">see the foundation stage</a>, then <a href="{{ s.basePath }}#roles">pick a target role</a>.</p>
+    <p>This certification is in the foundation stage ({{ c.foundation | join(", ") }}) that every role on this map shares. If you hold it, you have covered part of stage 1. <a href="{{ s.basePath }}#foundation">see the foundation stage</a>, then <a href="{{ s.basePath }}#roles">pick a target role</a>.</p>
   </aside>
   {%- endif %}
 
@@ -48,9 +48,9 @@ eleventyComputed:
         <h3><a href="{{ s.basePath }}{{ r.slug }}/">{{ r.name }}</a></h3>
         <p><strong>Stage:</strong> {{ r.stageName }}</p>
         <p><strong>Next step:</strong>
-          {%- if r.next %} {{ r.next.stageName }} —
+          {%- if r.next %} {{ r.next.stageName }}:
             {%- for n in r.next.certs %} {% if n.slug %}<a href="{{ s.basePath }}certifications/{{ n.slug }}/">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %}{% if not loop.last %},{% endif %}{% endfor %}
-          {%- else %} top of this role's ladder — see the <a href="{{ s.basePath }}{{ r.slug }}/">role page</a> for practice and portfolio ideas.{% endif %}</p>
+          {%- else %} top of this role's ladder. See the <a href="{{ s.basePath }}{{ r.slug }}/">role page</a> for practice and portfolio ideas.{% endif %}</p>
       </li>
       {%- endfor %}
     </ul>

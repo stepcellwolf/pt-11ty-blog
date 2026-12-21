@@ -125,6 +125,7 @@ export function build(data) {
       coverage: { full: names("Y"), partly: names("P"), missing: names("N") },
       extension: p.origin !== "ecsf",
       fwKeys: Object.keys(fw).filter((k) => fw[k].level !== "N").join(" "),
+      fwCovered: Object.keys(fw).filter((k) => k !== "coalition" && fw[k].level !== "N").length,
     };
   });
   const count = (fn) => profiles.filter(fn).length;
