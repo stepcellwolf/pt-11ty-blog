@@ -57,9 +57,6 @@ html.dark .cp--auto { color-scheme: dark; --cp-bg: #0d1117; --cp-text: #e6edf3; 
 .cp-card h2 { font-size: 1.2rem; }
 
 .cp-role { display: flex; flex-direction: column; gap: .4rem; text-decoration: none; color: inherit !important; transition: transform .15s, border-color .15s; }
-.cp-role:hover, .cp-role:focus-visible { transform: translateY(-2px); border-color: var(--cp-accent); }
-.cp-role p { margin: 0; flex: 1; }
-.cp-role-meta { font-size: .85rem; color: var(--cp-muted); }
 .cp-role[hidden] { display: none; }
 
 .cp-badge { display: inline-block; align-self: flex-start; font-size: .72rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
@@ -142,7 +139,6 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 .cp-legend > div { border: 1px solid var(--cp-line); border-radius: .5rem; padding: .75rem; background: var(--cp-surface); }
 .cp-legend dt { margin-bottom: .35rem; }
 .cp-legend dd { margin: 0; font-size: .9rem; color: var(--cp-muted); }
-.cp-legend-count { font-size: .8rem; color: var(--cp-muted); }
 
 .cp-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .cp-filter-label { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--cp-muted); min-width: 4.5rem; }
@@ -161,7 +157,6 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 
 .cp-coverage { margin: 0 0 .75rem; padding-left: 1.1rem; }
 .cp-coverage li { margin: .2rem 0; }
-.cp-legend-count { white-space: nowrap; }
 
 /* Certifications */
 .cp-certsearch { display: flex; flex-direction: column; gap: .4rem; margin: 0 0 1.5rem; }
@@ -202,7 +197,6 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 
 /* Mentoring waitlist and Ko-fi link */
 .cp-waitlist { background: var(--cp-surface); border: 1px solid var(--cp-line); border-radius: var(--cp-radius); padding: 2rem 1.25rem; }
-.cp-waitlist > p { max-width: 60ch; }
 .cp-wl-form { display: flex; flex-direction: column; gap: 1rem; max-width: 32rem; margin-top: 1rem; }
 .cp-wl-form[hidden], .cp-wl-open[hidden] { display: none; }
 .cp-field { display: flex; flex-direction: column; gap: .3rem; }
@@ -222,7 +216,70 @@ html.dark .cp--auto .cp-field input[aria-invalid="true"] { border-color: #fca5a5
 /* One accent colour, readable line length, quieter role cards */
 .cp-section > p, .cp-section > ul, .cp-hero > p, .cp-note.cp-filter-help { max-width: 90ch; }
 .cp-hero > p.cp-lead { max-width: 90ch; }
-.cp-role-cat { font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--cp-accent); }
-.cp-role-link { font-size: .9rem; font-weight: 600; color: var(--cp-accent); margin-top: .25rem; }
-.cp-role:hover .cp-role-link, .cp-role:focus-visible .cp-role-link { text-decoration: underline; }
 .cp-select { font: inherit; font-size: .9rem; padding: .4rem .8rem; border: 1px solid var(--cp-line); border-radius: var(--cp-radius); background: var(--cp-bg); color: var(--cp-text); min-width: 12rem; min-height: 44px; }
+
+/* Three across on desktop, two on tablet, one on a phone */
+.cp-grid.cp-grid--three { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+@media (min-width: 600px) { .cp-grid.cp-grid--three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .cp-grid.cp-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Role source colours: the same on the summary cards, role cards and role pages */
+.cp-badge.cp-origin { text-transform: none; letter-spacing: 0; font-size: .8rem; }
+.cp-origin--ecsf { background: #e3ecfd; color: #1e40af; }
+.cp-origin--framework { background: #dbf0ed; color: #0f5e57; }
+.cp-origin--regulation { background: #fdeadf; color: #9a3412; }
+.cp-origin--emerging { background: #ede9fe; color: #5b21b6; }
+html.dark .cp--auto .cp-origin--ecsf, .cp--dark .cp-origin--ecsf { background: #1b2a4a; color: #a9c7ff; }
+html.dark .cp--auto .cp-origin--framework, .cp--dark .cp-origin--framework { background: #12322f; color: #8fd8ce; }
+html.dark .cp--auto .cp-origin--regulation, .cp--dark .cp-origin--regulation { background: #3a2317; color: #ffb995; }
+html.dark .cp--auto .cp-origin--emerging, .cp--dark .cp-origin--emerging { background: #2b2247; color: #c9b8ff; }
+
+.cp-legend dd .cp-legend-count { display: block; font-size: 1rem; color: var(--cp-text); white-space: nowrap; }
+
+/* Filters sit in their own panel, with the labels in one column */
+.cp-filters { margin: 2.5rem 0 .5rem; padding: 1.25rem; background: var(--cp-surface); border: 1px solid var(--cp-line); border-radius: var(--cp-radius); }
+.cp-filters button, .cp-filters .cp-select { background: var(--cp-bg); }
+.cp-filters button[aria-pressed="true"] { background: var(--cp-accent); }
+.cp-filter-label { flex: 0 0 8rem; }
+@media (max-width: 599px) { .cp-filter-label { flex-basis: 100%; } }
+.cp-info { font-size: .85rem; color: var(--cp-muted); }
+.cp-info summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; gap: .35rem; }
+.cp-info summary::-webkit-details-marker { display: none; }
+.cp-info[open] { flex-basis: 100%; }
+.cp-info p { max-width: 70ch; margin: .25rem 0 0; }
+
+/* Role cards, grouped by area */
+.cp-role-group { margin-top: 2.5rem; }
+.cp-role-group[hidden] { display: none; }
+.cp-role-group-title { border-bottom: 1px solid var(--cp-line); padding-bottom: .5rem; margin-bottom: 1.25rem; }
+.cp-role-group-count { font-size: .85rem; font-weight: 400; color: var(--cp-muted); margin-left: .35rem; }
+.cp-role h4 { font-size: 1.125rem; font-weight: 500; line-height: 1.35; margin: .25rem 0 0; }
+.cp-role p { margin: 0; font-size: .9375rem; color: var(--cp-muted); }
+.cp-role:hover { border-color: var(--cp-muted); }
+.cp-role:focus-visible { outline: 2px solid var(--cp-accent); outline-offset: 2px; }
+.cp-role-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem .75rem; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--cp-line); font-size: .8125rem; }
+.cp-role-meta { color: var(--cp-muted); display: inline-flex; align-items: center; gap: .4rem; }
+.cp-role-link { font-weight: 600; color: var(--cp-accent); }
+.cp-role:hover .cp-role-link, .cp-role:focus-visible .cp-role-link { text-decoration: underline; }
+.cp-dots { display: inline-flex; gap: 3px; }
+.cp-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--cp-line); }
+.cp-dots i.on { background: var(--cp-accent); }
+
+/* Stage 1: three cards, then two wide ones */
+.cp-grid.cp-grid--found { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) {
+  .cp-grid.cp-grid--found { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cp-grid--found > .cp-card:last-child { grid-column: span 2; }
+}
+@media (min-width: 900px) {
+  .cp-grid.cp-grid--found { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cp-grid--found > .cp-card { grid-column: span 2; }
+  .cp-grid--found > .cp-card:nth-child(n+4) { grid-column: span 3; }
+}
+.cp .cp-skills-title { margin-top: 2.5rem; }
+
+/* Mentoring box */
+.cp-waitlist h2 { font-size: 1.25rem; }
+.cp-waitlist > p { max-width: 520px; }
+.cp-waitlist > p.cp-wl-actions { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+.cp-wl-actions .cp-btn { margin: 0; }

@@ -46,7 +46,7 @@ eleventyNavigation:
     <h3 class="cp-subhead" id="cp-origin-legend">Where each role comes from</h3>
     <dl class="cp-legend">
       {%- for key, o in cp.origins %}
-      <div><dt><span class="cp-badge cp-origin cp-origin--{{ key }}">{{ o.label }}</span> <span class="cp-legend-count">{{ o.count }} roles</span></dt><dd>{{ o.desc }}</dd></div>
+      <div title="{{ o.desc }}"><dt><span class="cp-badge cp-origin cp-origin--{{ key }}">{{ o.label }}</span></dt><dd><strong class="cp-legend-count">{{ o.count }} roles</strong>{{ o.short }}</dd></div>
       {%- endfor %}
     </dl>
 
@@ -54,7 +54,7 @@ eleventyNavigation:
       <div class="cp-filter-row" role="group" aria-labelledby="cp-f-area" data-group="area">
         <span class="cp-filter-label" id="cp-f-area">Area</span>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
-        {%- for c in cp.categories %}
+        {%- for c in cp.categories | sort(true, false, "count") %}
         <button type="button" data-filter="{{ c.id }}" aria-pressed="false">{{ c.name }}</button>
         {%- endfor %}
       </div>
@@ -73,22 +73,32 @@ eleventyNavigation:
         <option value="{{ f.key }}">{{ f.short }} ({{ f.count }})</option>
         {%- endfor %}
         </select>
+        <details class="cp-info">
+          <summary><span aria-hidden="true">ⓘ</span> Includes roles a framework covers fully or partly.</summary>
+          <p class="cp-note">Framework shows every role that framework covers fully or partly, so you can see each one side by side. SFIA defines skills, not roles. The International Coalition publishes shared terminology only, so "Coalition" shows roles covered by at least one of its member frameworks (EU, US, UK, Canada, Australia, Singapore).</p>
+        </details>
       </div>
-      <p class="cp-note cp-filter-help">Framework shows every role that framework covers fully or partly, so you can see each one side by side. SFIA defines skills, not roles. The International Coalition publishes shared terminology only, so "Coalition" shows roles covered by at least one of its member frameworks (EU, US, UK, Canada, Australia, Singapore).</p>
-      <p class="cp-filter-status" aria-live="polite"></p>
     </div>
+    <p class="cp-filter-status" aria-live="polite"></p>
 
-    <div class="cp-grid cp-grid--roles">
-      {%- for p in cp.profiles %}
-      <a class="cp-card cp-role" href="{{ s.basePath }}{{ p.slug }}/" data-category="{{ p.category }}" data-origin="{{ p.origin }}" data-fw="{{ p.fwKeys }}">
-        <span class="cp-role-cat">{{ cp.categoryNames[p.category] }}</span>
-        <h3>{{ p.name }}</h3>
-        <p>{{ p.summary }}</p>
-        <span class="cp-role-meta">In {{ p.fwCovered }} of {{ cp.frameworkCount }} frameworks · {{ cp.origins[p.origin].label }}</span>
-        <span class="cp-role-link" aria-hidden="true">See the role →</span>
-      </a>
-      {%- endfor %}
+    {%- for c in cp.categories | sort(true, false, "count") %}
+    <div class="cp-role-group">
+      <h3 class="cp-role-group-title" id="cp-area-{{ c.id }}">{{ c.name }} <span class="cp-role-group-count">{{ c.count }} {{ "role" if c.count == 1 else "roles" }}</span></h3>
+      <div class="cp-grid cp-grid--three cp-grid--roles">
+        {%- for p in cp.profiles %}{% if p.category == c.id %}
+        <a class="cp-card cp-role" href="{{ s.basePath }}{{ p.slug }}/" data-category="{{ p.category }}" data-origin="{{ p.origin }}" data-fw="{{ p.fwKeys }}">
+          {{ badge(p, cp.origins) }}
+          <h4>{{ p.name }}</h4>
+          <p>{{ p.summary }}</p>
+          <span class="cp-role-foot">
+            <span class="cp-role-meta"><span class="cp-dots" aria-hidden="true">{% for i in range(0, cp.frameworkCount) %}<i{% if i < p.fwCovered %} class="on"{% endif %}></i>{% endfor %}</span> {{ p.fwCovered }} of {{ cp.frameworkCount }} frameworks</span>
+            <span class="cp-role-link" aria-hidden="true">See the role →</span>
+          </span>
+        </a>
+        {%- endif %}{% endfor %}
+      </div>
     </div>
+    {%- endfor %}
   </section>
 
   <section class="cp-section" aria-labelledby="cp-stages">
@@ -117,7 +127,7 @@ eleventyNavigation:
       </div>
       {%- endfor %}
     </div>
-    <h3>Skills to practise during the foundation stage</h3>
+    <h3 class="cp-skills-title">Skills to practise during the foundation stage</h3>
     <ul class="cp-checklist">
       {%- for sk in cp.foundationSkills %}<li>{{ sk }}</li>{% endfor %}
     </ul>
@@ -126,7 +136,7 @@ eleventyNavigation:
   <section class="cp-section" aria-labelledby="cp-2027">
     <h2 id="cp-2027">What changes in 2027</h2>
     <p>These are the developments that shape which skills employers will pay for. They are why the map does not stop at any single framework: it includes every role that at least one framework defines, plus {{ cp.origins.regulation.count }} roles driven by new EU regulation and {{ cp.origins.emerging.count }} emerging roles that no framework defines as a dedicated role yet.</p>
-    <div class="cp-grid">
+    <div class="cp-grid cp-grid--three">
       {%- for t in cp.trends2027 %}
       <div class="cp-card cp-card--trend"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>
       {%- endfor %}
@@ -136,7 +146,7 @@ eleventyNavigation:
   <section class="cp-section" aria-labelledby="cp-reality">
     <h2 id="cp-reality">Reality check from the community</h2>
     <p>What practitioners, hiring managers and career-changers keep saying in forums and job-market studies, and how this map responds. The market changes fast, so I review this section every six months. Last reviewed: {{ s.lastReviewed }}.</p>
-    <div class="cp-grid">
+    <div class="cp-grid cp-grid--three">
       {%- for r in cp.realityCheck %}
       <div class="cp-card cp-card--reality"><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div>
       {%- endfor %}
@@ -145,9 +155,8 @@ eleventyNavigation:
 
   <section class="cp-section cp-waitlist" id="waitlist" aria-labelledby="cp-wl">
     <h2 id="cp-wl">Want guidance on your path?</h2>
-    <p>Thinking about mentoring? I'm planning a 90-day programme with 1:1 video calls and a personal plan. Join the waitlist and I'll email you if it opens.</p>
-    <p><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button></p>
-    <p class="cp-note">Want the details first? <a href="/mentoring/">See how the mentoring would work</a>.</p>
+    <p>I'm planning a 90-day mentoring programme with 1:1 video calls and a personal plan. Join the waitlist and I'll email you when it opens.</p>
+    <p class="cp-wl-actions"><button type="button" class="cp-btn cp-wl-open" aria-expanded="false" aria-controls="cp-wl-form" hidden>Join the waitlist</button> <a href="/mentoring/">See how it would work →</a></p>
     <form class="cp-wl-form" id="cp-wl-form" action="{{ s.contactUrl }}?subject=Mentoring%20waitlist" method="post" enctype="text/plain" novalidate>
       <div class="cp-field">
         <label for="cp-wl-name">Name</label>
