@@ -3,7 +3,7 @@
   var bar = document.querySelector('.cp-filters');
   if (!bar) return;
   var cards = document.querySelectorAll('.cp-grid--roles .cp-role[data-category]');
-  var status = bar.querySelector('.cp-filter-status');
+  var status = document.querySelector('.cp-filter-status');
   var rows = bar.querySelectorAll('.cp-filter-row');
   var state = { area: 'all', origin: 'all', fw: 'all' };
   var hashKey = { area: 'area', origin: 'source', fw: 'fw' };
@@ -30,6 +30,12 @@
                (state.fw === 'all' || (' ' + c.dataset.fw + ' ').indexOf(' ' + state.fw + ' ') > -1);
       c.hidden = !ok;
       if (ok) shown++;
+    });
+    // Each area section follows its cards: hide it when empty, and keep its count right.
+    document.querySelectorAll('.cp-role-group').forEach(function (group) {
+      var n = group.querySelectorAll('.cp-role:not([hidden])').length;
+      group.hidden = n === 0;
+      group.querySelector('.cp-role-group-count').textContent = n + (n === 1 ? ' role' : ' roles');
     });
     if (status) {
       status.textContent = shown === 0

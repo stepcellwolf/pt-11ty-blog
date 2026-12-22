@@ -4312,22 +4312,26 @@
     "ecsf": {
       "label": "EU ECSF",
       "desc": "One of the 12 official role profiles in the European Cybersecurity Skills Framework.",
-      "stat": "roles from the EU ECSF"
+      "stat": "roles from the EU ECSF",
+      "short": "Official ECSF role profiles."
     },
     "framework": {
-      "label": "Other national framework",
+      "label": "Other framework",
       "desc": "Not one of the 12 ECSF profiles, but a dedicated role in at least one other national framework: US NICE, US DoD DCWF, UK Cyber Security Council, Canada, Australia or Singapore.",
-      "stat": "roles from other national frameworks"
+      "stat": "roles from other national frameworks",
+      "short": "Defined by US, UK, Canada, Australia or Singapore."
     },
     "regulation": {
       "label": "Regulation-driven",
       "desc": "Created by new EU obligations (NIS2, DORA, CRA, eIDAS 2, MDR, EASA Part-IS and others). Other frameworks cover it only partly or not at all.",
-      "stat": "roles driven by new EU regulation"
+      "stat": "roles driven by new EU regulation",
+      "short": "Created by new EU obligations."
     },
     "emerging": {
       "label": "Emerging role",
       "desc": "Comes from technology shifts and hiring demand seen in job ads and practitioner discussions. No framework defines it as a dedicated role yet; expect it in future framework updates.",
-      "stat": "emerging roles"
+      "stat": "emerging roles",
+      "short": "No framework defines it yet."
     }
   },
   "frameworkKeys": [
