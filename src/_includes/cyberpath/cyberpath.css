@@ -186,6 +186,8 @@ a.cp-issuer:hover { border-color: var(--cp-accent); }
 .cp-matcher-actions button { font: inherit; cursor: pointer; border: 2px solid var(--cp-accent); }
 .cp-matcher-actions button[hidden] { display: none; }
 .cp-hold { width: 1.5rem; height: 1.5rem; margin: 0 .2rem 0 0; accent-color: var(--cp-accent); flex: none; align-self: center; cursor: pointer; }
+/* The site-wide 44px touch rule draws a native checkbox as a huge square over the name; 24px is enough here. */
+.cp .cp-hold { min-width: 1.5rem; min-height: 1.5rem; padding: 0; }
 .cp-certindex li.cp-held > a { font-weight: 700; }
 .cp-certindex li:has(.cp-hold) { display: grid; grid-template-columns: 1.5rem 1fr; column-gap: .6rem; align-items: start; }
 .cp-certindex li:has(.cp-hold) > .cp-count { grid-column: 2; }
