@@ -714,6 +714,10 @@ html.dark .hp-mentor { background: #1e293b; }
 
 .hp-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
 .hp-contact .hp-actions { margin-top: 0; }
+.hp-contact-card { flex-direction: column; align-items: flex-start; margin-top: 3rem; padding: 1.75rem; border: 1px solid var(--hp-line); border-radius: 1rem; background: var(--hp-soft); }
+.hp-contact-card h2 { margin: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.015em; color: var(--hp-ink); }
+.hp-contact-card p { margin: 0.5rem 0 0; color: var(--hp-body); }
+html.dark .hp-contact-card { background: var(--hp-soft); } /* beats ".dark section { transparent }" */
 
 @media (min-width: 48rem) {
   .hp-cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

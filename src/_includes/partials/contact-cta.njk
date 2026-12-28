@@ -1,0 +1,13 @@
+{# Contact block at the bottom of inner pages. Matches "Get in touch" on the home page.
+   Set ctaTitle and ctaText before the include to change the wording.
+   not-prose and the h2 classes keep the page layout's prose styles off it. #}
+<section id="contact" class="hp-contact hp-contact-card not-prose" aria-labelledby="contact-title">
+    <div>
+        <h2 id="contact-title">{{ ctaTitle or "Get in touch" }}</h2>
+        <p>{{ ctaText or "Questions about mentoring, compliance or Unicis? Write to me." }}</p>
+    </div>
+    <div class="hp-actions">
+        <a class="btn hp-btn hp-btn-primary" href="mailto:pece@predragtasevski.com">Email me</a>
+        <a class="btn hp-btn hp-btn-secondary" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+</section>
