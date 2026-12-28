@@ -79,5 +79,6 @@ eleventyNavigation:
 </div>
 {% endfor %}
 
-<h2>Invite me</h2>
-<p>For a talk or a training for your team, <a href="mailto:pece@predragtasevski.com">write me an email</a>.</p>
+{% set ctaTitle = "Invite me" %}
+{% set ctaText = "For a talk or a training for your team, write to me." %}
+{% include "partials/contact-cta.njk" %}
