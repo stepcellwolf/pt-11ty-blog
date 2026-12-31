@@ -1,8 +1,8 @@
 ---
 title: Running 2026 results
-date: 2026-10-12
+date: 2026-12-31
 author: Predrag Tasevski
-draft: true
+draft: false
 tags:
   - running
   - challenge
@@ -17,23 +17,23 @@ In 2026 I finished two marathon, and a company race.
 | Date       | Location             | Distance | Title                          | Time       | Pace      |
 | ---------- | -------------------- | -------: | ------------------------------ | ---------- | --------- |
 | 22.03.2026 | Rome, Italy    |      42.1k | ACEA Run Rome The Marathon 2026 | 3h 32m 50s | 5:02 / km |
-| 04.10.2026 | Cologne, Germany |    42.1k | Generali Köln marathon 2026   | 3h 43m 37s | 5:17 / km |
+| 04.10.2026 | Cologne, Germany |    42.1k | Generali Köln Marathon 2026   | 3h 43m 37s | 5:17 / km |
 
-![Brighton Marathon Weekend 2025](https://dgtzuqphqg23d.cloudfront.net/SFoVbAwWZbps_Zv2pCKz50EYacSicSHDhnrBhObhrIM-1153x2048.jpg 'Brighton Marathon Weekend 2025')
+![Rome Marathon 2026](https://dgtzuqphqg23d.cloudfront.net/2O5GD1PytQPosSzpGc-od6O-tXxaYI678mSRLqYc1kg-1536x2048.jpg 'ACEA Run Rome The Marathon 2026')
 
 ## Running 2026 statistic
 
 | Year | Hours |      Km | Runs |
 | ---- | ----: | ------: | ---: |
-| 2026 |   TBD |     TBD |  TBD |
+| 2026 |   190 | 2,100.1 |  219 |
 
 The results from the previous year are accessible in this [blog post](/tags/running/).
 
-![Bangkok Marathon 2025 ](https://dgtzuqphqg23d.cloudfront.net/49YJctlQN5zhxuay1ZJbPszlH7Hqbqno7V78UYSLHM4-1536x2048.jpg 'Bangkok Marathon 2025 ')
+![Cologne Marathon 2026](https://dgtzuqphqg23d.cloudfront.net/3p62PPckbHDy1NwoI-VjAxSmDnw1W8Xu2Dl9Z3v1mRg-1152x2048.jpg 'Generali Köln Marathon 2026')
 
 # 2027 Challenge
 
-- March 22, 2026 Rome Marathon, Italy
-- Oct 4, 2026 Generali Köln Marathon
+- TBA
+- September 26, 2027 Generali Berlin Marathon
 
 "Running 🏃🏻‍♂️ is my drug 💊, cooking 👨🏻‍🍳 is my yoga 🧘🏻‍♂️"
